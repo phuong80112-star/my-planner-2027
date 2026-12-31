@@ -351,7 +351,7 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
                       y={lbl.y}
                       textAnchor="middle"
                       dominantBaseline="middle"
-                      className={`text-[14px] select-none ${isHl ? 'opacity-100' : 'opacity-90'}`}
+                      className={`text-[12px] select-none ${isHl ? 'opacity-100' : 'opacity-90'}`}
                     >
                       {m.icon}
                     </text>
@@ -359,7 +359,7 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
               );
               })}
             </svg>
-              <div className="flex flex-wrap items-center justify-center gap-3 text-[13.5px] text-[#526071] dark:text-[#A0AEC0] mt-1">
+              <div className="flex flex-wrap items-center justify-center gap-3 text-[11.5px] text-[#526071] dark:text-[#A0AEC0] mt-1">
                 <span className="flex items-center gap-1">
                   <i className="inline-block w-2.5 h-2 rounded-sm bg-[#6488B4]/40 border border-[#6488B4]" />
                   Tỷ lệ hoàn thành
@@ -369,7 +369,7 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
                   Tỷ trọng phân bổ
                 </span>
               </div>
-              <div className="mt-3 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-[#EEF2F6] dark:bg-[#2A323D] text-[#6488B4] dark:text-[#7CA0CC] text-[14.5px] font-semibold tabular-nums shadow-xs">
+              <div className="mt-3 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-[#EEF2F6] dark:bg-[#2A323D] text-[#6488B4] dark:text-[#7CA0CC] text-[12.5px] font-semibold tabular-nums shadow-xs">
                 <span>🎯 Mục tiêu năm:</span>
                 <span>
                   {metrics.reduce((acc, m) => acc + m.yearGoalDone, 0)}/
@@ -382,7 +382,7 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
               <div className="w-full space-y-2 min-w-0 md:block xl:hidden">
                 {metrics.map((m) => (
                   <div key={m.id} className="space-y-1">
-                    <div className="flex items-center justify-between gap-2 text-[14.5px]">
+                    <div className="flex items-center justify-between gap-2 text-[12.5px]">
                       <span className="font-medium text-[#1F2937] dark:text-[#F3F4F6] whitespace-normal break-words">
                         {m.icon} {m.name}
                       </span>
@@ -457,7 +457,7 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
                               style={{
                                 fontFamily: '"Playfair Display", Georgia, serif',
                                 fontStyle: 'italic',
-                                fontSize: '22px',
+                                fontSize: '18px',
                                 lineHeight: 1,
                                 color: 'rgba(45, 58, 74, 0.55)',
                                 marginRight: '2px',
@@ -469,7 +469,7 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
                               {String(idx + 1).padStart(2, '0')}
                             </span>
                             <span
-                              className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[16.5px] font-semibold whitespace-normal break-words max-w-full ${m.colClass}`}
+                              className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[14px] font-semibold whitespace-normal break-words max-w-full ${m.colClass}`}
                             >
                               <span
                                 className="w-2.5 h-2.5 rounded-full shrink-0"
@@ -484,7 +484,7 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
                               />
                               <span>{m.icon} {m.name}</span>
                             </span>
-                            <span className="text-[16.5px] font-bold text-[#1F2937] dark:text-[#F3F4F6] tabular-nums shrink-0 ml-auto">
+                            <span className="text-[14px] font-bold text-[#1F2937] dark:text-[#F3F4F6] tabular-nums shrink-0 ml-auto">
                               {m.yearStepsPct}
                               <span
                                 style={{
@@ -506,7 +506,7 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
                                 style={{ width: `${m.yearStepsPct}%` }}
                               />
                             </div>
-                            <span className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-normal break-words">
+                            <span className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-normal break-words">
                               {m.yearGoalDone}/{m.yearGoalTotal} mục tiêu · {m.yearStepsDone}/
                               {m.yearStepsTotal} mốc
                             </span>
@@ -539,7 +539,7 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
                       isHl ? '!bg-zinc-50 dark:!bg-zinc-800/60' : ''
                     }`}
                   >
-                    <div className="flex flex-wrap items-center justify-between gap-2 text-[14.5px] mb-1">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-[12.5px] mb-1">
                       <div className="flex flex-wrap items-center gap-2 min-w-0">
                         <span
                           className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full font-medium shrink-0 ${m.colClass}`}
@@ -557,7 +557,7 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
                           />
                           <span>{m.icon} {m.name}</span>
                         </span>
-                        <span className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0] whitespace-normal break-words hidden sm:inline">
+                        <span className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0] whitespace-normal break-words hidden sm:inline">
                           {m.taskDone}/{m.taskTotal} việc · {m.habitDone} thói quen
                           {m.yearGoalTotal > 0
                             ? ` · ${m.yearGoalDone}/${m.yearGoalTotal} MT`
@@ -567,7 +567,7 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
                         </span>
                       </div>
                       <div className="flex items-center gap-2 shrink-0 tabular-nums">
-                        <span className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0]">
+                        <span className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0]">
                           {m.share}% quỹ
                         </span>
                         <span className="font-semibold text-zinc-800 dark:text-zinc-100 w-10 text-right">
@@ -586,12 +586,12 @@ export const WheelOfLifeCard: React.FC<WheelOfLifeCardProps> = ({
               })}
 
               {totalCompletedAll === 0 ? (
-                <div className="text-[14px] text-[#526071] dark:text-[#A0AEC0] pt-1">
+                <div className="text-[12px] text-[#526071] dark:text-[#A0AEC0] pt-1">
                   Chưa có hoạt động nào hoàn thành trong giai đoạn này. Khi bạn đánh dấu việc Daily,
                   thói quen hoặc mục tiêu tháng, vòng tròn cân bằng sẽ tự động cập nhật.
                 </div>
               ) : (
-                <div className="flex flex-wrap gap-2 pt-2 border-t border-zinc-200/70 dark:border-zinc-800 text-[14px]">
+                <div className="flex flex-wrap gap-2 pt-2 border-t border-zinc-200/70 dark:border-zinc-800 text-[12px]">
                   {strongest && (
                     <span className="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">
                       ✨ Nổi bật: <b>{strongest.icon} {strongest.name}</b> ({strongest.doneUnits})

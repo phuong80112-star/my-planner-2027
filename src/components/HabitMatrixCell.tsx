@@ -42,7 +42,7 @@ export const HabitMatrixCell: React.FC<HabitMatrixCellProps> = ({
 
   let style: React.CSSProperties | undefined;
   let cls =
-    'habit-grid-cell w-full h-[34px] rounded-[7px] flex items-center justify-center text-[14px] font-semibold transition-all cursor-pointer select-none ';
+    'habit-grid-cell w-full h-[34px] rounded-[7px] flex items-center justify-center text-[12px] font-semibold transition-all cursor-pointer select-none ';
 
   if (isMulti) {
     const bg = buildMoodColorBackground(matchedItems);
@@ -193,14 +193,14 @@ export const HabitMatrixCell: React.FC<HabitMatrixCellProps> = ({
       className={cls}
     >
       {isMulti ? (
-        <span className="inline-flex items-center gap-0.5 text-[13.5px] font-bold drop-shadow-[0_1px_1px_rgba(0,0,0,0.2)]">
+        <span className="inline-flex items-center gap-0.5 text-[11.5px] font-bold drop-shadow-[0_1px_1px_rgba(0,0,0,0.2)]">
           <Check className="w-3.5 h-3.5 stroke-[2.5]" />
           <span>{matchedItems.length}</span>
         </span>
       ) : isBuiltinHalf ? (
-        <span className="text-[14px] leading-none">½</span>
+        <span className="text-[12px] leading-none">½</span>
       ) : isBuiltinRest ? (
-        <span className="text-[13.5px] leading-none font-medium">—</span>
+        <span className="text-[11.5px] leading-none font-medium">—</span>
       ) : isCheckEffect && resolved ? (
         <Check className="w-4 h-4 stroke-[2.5]" />
       ) : null}

@@ -5573,7 +5573,7 @@ export default function App() {
             </button>
             <span
               role="tooltip"
-              className={`pointer-events-none select-none absolute z-40 whitespace-nowrap rounded-lg px-2.5 py-1 text-[13.5px] font-medium bg-zinc-900/92 text-white dark:bg-zinc-100 dark:text-zinc-900 shadow-md opacity-0 invisible group-hover/sbtog:opacity-100 group-hover/sbtog:visible group-focus-within/sbtog:opacity-100 group-focus-within/sbtog:visible transition-opacity duration-150 delay-300 ${
+              className={`pointer-events-none select-none absolute z-40 whitespace-nowrap rounded-lg px-2.5 py-1 text-[11.5px] font-medium bg-zinc-900/92 text-white dark:bg-zinc-100 dark:text-zinc-900 shadow-md opacity-0 invisible group-hover/sbtog:opacity-100 group-hover/sbtog:visible group-focus-within/sbtog:opacity-100 group-focus-within/sbtog:visible transition-opacity duration-150 delay-300 ${
                 isSidebarCollapsed
                   ? 'left-full ml-3 -top-1.5'
                   : 'right-0 top-full mt-1.5'
@@ -5591,7 +5591,7 @@ export default function App() {
               <button
                 key={t.id}
                 onClick={() => switchTab(i)}
-                className={`flex items-center gap-2.5 whitespace-nowrap shrink-0 md:w-full md:text-left px-3 py-2 rounded-xl text-[15px] transition cursor-pointer ${
+                className={`flex items-center gap-2.5 whitespace-nowrap shrink-0 md:w-full md:text-left px-3 py-2 rounded-xl text-[13px] transition cursor-pointer ${
                   isSidebarCollapsed ? 'md:justify-center md:px-0' : ''
                 } ${
                   active
@@ -5674,7 +5674,7 @@ export default function App() {
                     fontVariantNumeric: 'tabular-nums',
                     letterSpacing: pomoRunning ? '0.03em' : undefined,
                     transition: 'letter-spacing 0.25s ease',
-                    fontSize: isSidebarCollapsed ? undefined : '20px',
+                    fontSize: isSidebarCollapsed ? undefined : '16px',
                     fontWeight: isSidebarCollapsed ? undefined : 600,
                     position: 'relative',
                     zIndex: 1,
@@ -5745,10 +5745,10 @@ export default function App() {
           )}
 
           {nextFocusSuggestion && !pomoRunning && !isSidebarCollapsed && (
-            <div className="hidden md:flex flex-col gap-1.5 px-2.5 py-2 rounded-[10px] bg-[#FFFFFF] dark:bg-[#21262E] border border-[#6488B4]/50 text-[14px] whitespace-normal shadow-xs">
+            <div className="hidden md:flex flex-col gap-1.5 px-2.5 py-2 rounded-[10px] bg-[#FFFFFF] dark:bg-[#21262E] border border-[#6488B4]/50 text-[12px] whitespace-normal shadow-xs">
               <div className="flex items-start justify-between gap-1.5">
                 <div className="min-w-0 flex-1">
-                  <div className="text-[13.5px] font-medium text-[#526071] dark:text-[#A0AEC0]">
+                  <div className="text-[11.5px] font-medium text-[#526071] dark:text-[#A0AEC0]">
                     Tiếp theo
                   </div>
                   <div
@@ -5775,7 +5775,7 @@ export default function App() {
                   setPomoSec(1500);
                   setPomoRunning(true);
                 }}
-                className="w-full py-1.5 rounded-[7px] bg-[#6488B4] hover:bg-[#52749E] text-white text-[13.5px] font-semibold cursor-pointer transition-colors"
+                className="w-full py-1.5 rounded-[7px] bg-[#6488B4] hover:bg-[#52749E] text-white text-[11.5px] font-semibold cursor-pointer transition-colors"
               >
                 Bắt đầu
               </button>
@@ -5817,12 +5817,12 @@ export default function App() {
                 )?.pomodoroCount || 0;
             }
             return (
-              <div className="hidden md:flex items-start gap-1.5 px-2.5 py-2 rounded-[10px] bg-[#EEF2F6] dark:bg-[#2A323D] border border-[#E2E5EA] dark:border-[#333B47] text-[14px] whitespace-normal">
+              <div className="hidden md:flex items-start gap-1.5 px-2.5 py-2 rounded-[10px] bg-[#EEF2F6] dark:bg-[#2A323D] border border-[#E2E5EA] dark:border-[#333B47] text-[12px] whitespace-normal">
                 <Clock className="w-4 h-4 text-[#6488B4] dark:text-[#7CA0CC] shrink-0 mt-0.5" />
                 <div className="flex-1 min-w-0">
                   <div
                     style={{
-                      fontSize: '14px',
+                      fontSize: '12px',
                       color: '#475569',
                     }}
                     className="block w-full text-left font-medium dark:!text-[#E5E7EB] leading-snug break-words line-clamp-2"
@@ -5831,7 +5831,7 @@ export default function App() {
                     {effectiveFocusTask.title}
                   </div>
                   {liveCount > 0 && (
-                    <div className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0] tabular-nums mt-0.5">
+                    <div className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0] tabular-nums mt-0.5">
                       {liveCount} phiên
                     </div>
                   )}
@@ -5872,7 +5872,7 @@ export default function App() {
 
           {!isSidebarCollapsed && (
             <div
-              className={`hidden md:block text-[13.5px] px-1 ${
+              className={`hidden md:block text-[11.5px] px-1 ${
                 backupOld ? 'text-amber-600' : 'text-zinc-500'
               }`}
             >
@@ -7391,12 +7391,12 @@ export default function App() {
               <h3 className="text-lg font-semibold font-serif italic text-[#1F2937] dark:text-[#F3F4F6]">
                 Xác nhận khôi phục dữ liệu
               </h3>
-              <p className="text-[14px] text-[#526071] dark:text-[#A0AEC0] leading-relaxed">
+              <p className="text-[12px] text-[#526071] dark:text-[#A0AEC0] leading-relaxed">
                 Dữ liệu hiện tại sẽ được thay thế bằng bản sao lưu này. Hãy kiểm tra thông tin bên dưới trước khi ghi đè:
               </p>
             </div>
 
-            <div className="rounded-xl bg-[#EEF2F6] dark:bg-[#2A323D] border border-[#E2E5EA] dark:border-[#333B47] p-3.5 space-y-2 text-[14px]">
+            <div className="rounded-xl bg-[#EEF2F6] dark:bg-[#2A323D] border border-[#E2E5EA] dark:border-[#333B47] p-3.5 space-y-2 text-[12px]">
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[#526071] dark:text-[#A0AEC0]">Ngày xuất file</span>
                 <span className="font-semibold text-[#1F2937] dark:text-[#F3F4F6] tabular-nums">
@@ -7421,7 +7421,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setPendingRestore(null)}
-                className="px-3.5 py-2 rounded-xl border border-[#E2E5EA] dark:border-[#333B47] bg-[#F7F5F0] dark:bg-[#181C22] text-[14px] font-medium text-[#526071] dark:text-[#A0AEC0] hover:text-[#1F2937] cursor-pointer transition"
+                className="px-3.5 py-2 rounded-xl border border-[#E2E5EA] dark:border-[#333B47] bg-[#F7F5F0] dark:bg-[#181C22] text-[12px] font-medium text-[#526071] dark:text-[#A0AEC0] hover:text-[#1F2937] cursor-pointer transition"
               >
                 Hủy
               </button>
@@ -7430,7 +7430,7 @@ export default function App() {
                 onClick={() =>
                   applyBackupRestore(pendingRestore.preview, pendingRestore.closeModal)
                 }
-                className="px-4 py-2 rounded-xl bg-[#6488B4] hover:bg-[#5375A0] text-white text-[14px] font-semibold cursor-pointer transition shadow-xs"
+                className="px-4 py-2 rounded-xl bg-[#6488B4] hover:bg-[#5375A0] text-white text-[12px] font-semibold cursor-pointer transition shadow-xs"
               >
                 Khôi phục ngay
               </button>

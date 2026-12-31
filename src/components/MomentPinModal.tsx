@@ -140,7 +140,7 @@ export const MomentPinModal: React.FC<MomentPinModalProps> = ({
       <div className="w-full max-w-lg rounded-[16px] border border-[#E2E5EA] dark:border-[#333B47] bg-[#FFFFFF] dark:bg-[#21262E] shadow-2xl overflow-hidden">
         <div className="flex items-start justify-between gap-3 px-5 py-4 bg-[#F7F5F0] dark:bg-[#181C22] border-b border-[#E2E5EA] dark:border-[#333B47]">
           <div className="min-w-0">
-            <div className="flex items-center gap-2 text-[#6488B4] dark:text-[#7CA0CC] text-[14px] font-medium">
+            <div className="flex items-center gap-2 text-[#6488B4] dark:text-[#7CA0CC] text-[12px] font-medium">
               <Camera className="w-4 h-4 shrink-0" />
               <span>Ghim khoảnh khắc hoàn thành</span>
             </div>
@@ -165,13 +165,13 @@ export const MomentPinModal: React.FC<MomentPinModalProps> = ({
         <form onSubmit={handleSave} className="p-5 space-y-4">
           <div className="grid grid-cols-1 sm:grid-cols-[136px_minmax(0,1fr)] gap-3 items-start">
             <div>
-              <label className="block text-[13.5px] font-medium text-[#526071] dark:text-[#A0AEC0] mb-1">
+              <label className="block text-[11.5px] font-medium text-[#526071] dark:text-[#A0AEC0] mb-1">
                 Tháng ({activeYear})
               </label>
               <select
                 value={month}
                 onChange={(e) => setMonth(Number(e.target.value))}
-                className="inp w-full !text-[14px] tabular-nums"
+                className="inp w-full !text-[12px] tabular-nums"
               >
                 {Array.from({ length: 12 }, (_, idx) => (
                   <option key={idx + 1} value={idx + 1}>
@@ -182,7 +182,7 @@ export const MomentPinModal: React.FC<MomentPinModalProps> = ({
             </div>
 
             <div>
-              <label className="block text-[13.5px] font-medium text-[#526071] dark:text-[#A0AEC0] mb-1">
+              <label className="block text-[11.5px] font-medium text-[#526071] dark:text-[#A0AEC0] mb-1">
                 Dán URL ảnh hoặc tải ảnh từ máy
               </label>
               <div className="flex items-center gap-1.5">
@@ -200,10 +200,10 @@ export const MomentPinModal: React.FC<MomentPinModalProps> = ({
                         ? 'Đã nén ảnh tải từ máy'
                         : 'https://…'
                     }
-                    className="inp w-full !pl-9 !text-[14px]"
+                    className="inp w-full !pl-9 !text-[12px]"
                   />
                 </div>
-                <label className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6] dark:bg-[#2A323D] hover:border-[#6488B4] text-[14px] font-medium text-[#1F2937] dark:text-[#E5E7EB] cursor-pointer whitespace-nowrap shrink-0 transition">
+                <label className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6] dark:bg-[#2A323D] hover:border-[#6488B4] text-[12px] font-medium text-[#1F2937] dark:text-[#E5E7EB] cursor-pointer whitespace-nowrap shrink-0 transition">
                   <Upload className="w-4 h-4 text-[#6488B4]" />
                   <span>{compressing ? 'Đang nén…' : 'Tải ảnh'}</span>
                   <input
@@ -230,7 +230,7 @@ export const MomentPinModal: React.FC<MomentPinModalProps> = ({
               <button
                 type="button"
                 onClick={() => setImageUrl('')}
-                className="absolute top-2 right-2 px-2.5 py-1 rounded-md bg-black/60 hover:bg-black/80 text-white text-[13.5px] cursor-pointer"
+                className="absolute top-2 right-2 px-2.5 py-1 rounded-md bg-black/60 hover:bg-black/80 text-white text-[11.5px] cursor-pointer"
               >
                 Bỏ ảnh
               </button>
@@ -239,7 +239,7 @@ export const MomentPinModal: React.FC<MomentPinModalProps> = ({
 
           {/* Vision Board Quick Pick */}
           <div>
-            <div className="flex items-center justify-between text-[13.5px] text-[#526071] dark:text-[#A0AEC0] mb-1.5">
+            <div className="flex items-center justify-between text-[11.5px] text-[#526071] dark:text-[#A0AEC0] mb-1.5">
               <span className="inline-flex items-center gap-1.5 font-medium">
                 <ImageIcon className="w-3.5 h-3.5 text-[#6488B4]" />
                 Chọn nhanh từ Vision Board {activeYear}
@@ -278,7 +278,7 @@ export const MomentPinModal: React.FC<MomentPinModalProps> = ({
                 })}
               </div>
             ) : (
-              <p className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0] italic">
+              <p className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0] italic">
                 Chưa có ảnh nào trong Vision Board {activeYear}.
               </p>
             )}
@@ -286,7 +286,7 @@ export const MomentPinModal: React.FC<MomentPinModalProps> = ({
 
           {/* 1-line Short Note (max 140 chars) */}
           <div>
-            <div className="flex items-center justify-between text-[13.5px] text-[#526071] dark:text-[#A0AEC0] mb-1">
+            <div className="flex items-center justify-between text-[11.5px] text-[#526071] dark:text-[#A0AEC0] mb-1">
               <label className="font-medium">Ghi chú ngắn (tối đa 140 ký tự)</label>
               <span className="tabular-nums">
                 {note.length}/{MAX_NOTE_LEN}
@@ -301,30 +301,30 @@ export const MomentPinModal: React.FC<MomentPinModalProps> = ({
                 setNote(e.target.value.slice(0, MAX_NOTE_LEN));
               }}
               placeholder="Cảm xúc hoặc dấu mốc bạn muốn nhớ lại cuối năm…"
-              className="inp w-full !text-[14.5px]"
+              className="inp w-full !text-[12.5px]"
             />
           </div>
 
           {errorMsg && (
-            <p className="text-[14px] text-rose-600 dark:text-rose-400">{errorMsg}</p>
+            <p className="text-[12px] text-rose-600 dark:text-rose-400">{errorMsg}</p>
           )}
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-            <span className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0]">
+            <span className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0]">
               Ảnh tải lên được nén ≤520px để giữ nhẹ localStorage.
             </span>
             <div className="flex items-center gap-2 shrink-0 ml-auto">
               <button
                 type="button"
                 onClick={onClose}
-                className="px-3.5 py-1.5 rounded-lg border border-[#E2E5EA] dark:border-[#333B47] text-[14px] text-[#526071] dark:text-[#A0AEC0] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] cursor-pointer"
+                className="px-3.5 py-1.5 rounded-lg border border-[#E2E5EA] dark:border-[#333B47] text-[12px] text-[#526071] dark:text-[#A0AEC0] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] cursor-pointer"
               >
                 Đóng
               </button>
               <button
                 type="submit"
                 disabled={compressing}
-                className="px-4 py-1.5 rounded-lg bg-[#6488B4] hover:bg-[#5375A0] text-white text-[14px] font-medium cursor-pointer transition disabled:opacity-60"
+                className="px-4 py-1.5 rounded-lg bg-[#6488B4] hover:bg-[#5375A0] text-white text-[12px] font-medium cursor-pointer transition disabled:opacity-60"
               >
                 Lưu khoảnh khắc
               </button>
@@ -335,7 +335,7 @@ export const MomentPinModal: React.FC<MomentPinModalProps> = ({
         {/* Saved moments list on this goal */}
         {moments.length > 0 && (
           <div className="px-5 py-3.5 bg-[#F7F5F0]/70 dark:bg-[#181C22]/70 border-t border-[#E2E5EA] dark:border-[#333B47] space-y-2 max-h-52 overflow-y-auto">
-            <div className="text-[14px] font-semibold text-[#526071] dark:text-[#A0AEC0] tabular-nums">
+            <div className="text-[12px] font-semibold text-[#526071] dark:text-[#A0AEC0] tabular-nums">
               Khoảnh khắc đã ghim ({moments.length})
             </div>
             <div className="space-y-1.5">
@@ -352,15 +352,15 @@ export const MomentPinModal: React.FC<MomentPinModalProps> = ({
                       className="w-10 h-10 rounded-[8px] object-cover shrink-0 border border-[#E2E5EA] dark:border-[#333B47]"
                     />
                   ) : (
-                    <div className="w-10 h-10 rounded-[8px] bg-[#EEF2F6] dark:bg-[#2A323D] flex items-center justify-center text-[13.5px] font-semibold text-[#6488B4] shrink-0 tabular-nums">
+                    <div className="w-10 h-10 rounded-[8px] bg-[#EEF2F6] dark:bg-[#2A323D] flex items-center justify-center text-[11.5px] font-semibold text-[#6488B4] shrink-0 tabular-nums">
                       T{m.month}
                     </div>
                   )}
                   <div className="min-w-0 flex-1">
-                    <div className="flex items-center gap-1.5 text-[13.5px] text-[#6488B4] dark:text-[#7CA0CC] font-semibold tabular-nums">
+                    <div className="flex items-center gap-1.5 text-[11.5px] text-[#6488B4] dark:text-[#7CA0CC] font-semibold tabular-nums">
                       <span>Tháng {m.month}</span>
                     </div>
-                    <p className="text-[14.5px] text-[#1F2937] dark:text-[#E5E7EB] whitespace-normal break-words">
+                    <p className="text-[12.5px] text-[#1F2937] dark:text-[#E5E7EB] whitespace-normal break-words">
                       {m.note || 'Khoảnh khắc không có ghi chú'}
                     </p>
                   </div>

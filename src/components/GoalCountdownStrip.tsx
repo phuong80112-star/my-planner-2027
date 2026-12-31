@@ -137,7 +137,7 @@ export const GoalCountdownStrip: React.FC<GoalCountdownStripProps> = ({
               })
             }
             title={tooltipParts.join(' · ')}
-            className="min-h-[34px] py-1.5 px-3 rounded-full inline-flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[15px] leading-snug text-left bg-[#EEF2F6] dark:bg-[#2A323D] border border-[#E2E5EA] dark:border-[#333B47] text-[#526071] dark:text-[#CBD5E1] hover:border-[#6488B4] hover:text-[#1F2937] dark:hover:text-[#F3F4F6] tabular-nums whitespace-normal break-words max-w-full cursor-pointer transition-colors"
+            className="min-h-[34px] py-1.5 px-3 rounded-full inline-flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[13px] leading-snug text-left bg-[#EEF2F6] dark:bg-[#2A323D] border border-[#E2E5EA] dark:border-[#333B47] text-[#526071] dark:text-[#CBD5E1] hover:border-[#6488B4] hover:text-[#1F2937] dark:hover:text-[#F3F4F6] tabular-nums whitespace-normal break-words max-w-full cursor-pointer transition-colors"
           >
             <AreaDot areas={store.areas} areaId={item.areaId} />
             <span className="font-medium shrink-0">{dayLabel}</span>

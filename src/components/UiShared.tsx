@@ -59,7 +59,7 @@ export const GoalViewModeBar: React.FC<{
                 role="tab"
                 aria-selected={active}
                 onClick={() => onChangeMode(m.key)}
-                className={`px-4 py-1.5 rounded-full text-[15px] whitespace-normal break-words max-w-full cursor-pointer transition-colors ${
+                className={`px-4 py-1.5 rounded-full text-[13px] whitespace-normal break-words max-w-full cursor-pointer transition-colors ${
                   active
                     ? 'bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5]'
                     : 'bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] font-medium hover:bg-[#E2E8F0] dark:hover:bg-[#333B47]'
@@ -90,7 +90,7 @@ export const GoalViewModeBar: React.FC<{
           onChange={(e) => onChangeSearch(e.target.value)}
           placeholder={placeholder}
           aria-label={placeholder}
-          className="flex-1 min-w-0 bg-transparent text-[15px] text-[#1F2937] dark:text-[#F3F4F6] placeholder:text-[#526071]/70 dark:placeholder:text-[#A0AEC0]/70 outline-none"
+          className="flex-1 min-w-0 bg-transparent text-[13px] text-[#1F2937] dark:text-[#F3F4F6] placeholder:text-[#526071]/70 dark:placeholder:text-[#A0AEC0]/70 outline-none"
         />
         {searchQuery && (
           <button
@@ -194,7 +194,7 @@ export const ParentBreadcrumb: React.FC<{
   return (
     <nav
       aria-label="Chuỗi liên kết mục tiêu cha"
-      className={`flex items-center gap-1.5 flex-wrap text-[13.5px] leading-snug text-[#526071] dark:text-[#A0AEC0] min-w-0 ${className}`}
+      className={`flex items-center gap-1.5 flex-wrap text-[11.5px] leading-snug text-[#526071] dark:text-[#A0AEC0] min-w-0 ${className}`}
     >
       {items.map((item, idx) => (
         <React.Fragment key={`${item.target.kind}-${item.target.id}-${idx}`}>
@@ -263,7 +263,7 @@ export const AreaBadge: React.FC<{ areas: AreaItem[]; areaId: string }> = ({ are
   return (
     <span
       title={a.n}
-      className={`inline-flex items-center gap-1 text-[13.5px] px-2 py-0.5 rounded-full whitespace-nowrap ${
+      className={`inline-flex items-center gap-1 text-[11.5px] px-2 py-0.5 rounded-full whitespace-nowrap ${
         spec.colClass || COL[a.c] || COL.blue
       }`}
     >
@@ -310,7 +310,7 @@ export const GooglePill: React.FC<{
           ? 'Phiên Google đã hết hạn — bấm để kết nối lại'
           : 'Cài đặt Google Calendar'
       }
-      className={`text-[14px] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0 cursor-pointer transition ${s.cls}`}
+      className={`text-[12px] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0 cursor-pointer transition ${s.cls}`}
     >
       📅 Google: {s.txt}
     </button>

@@ -1670,7 +1670,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
           }}
           className={`relative group flex items-baseline gap-2 px-1.5 py-[7px] ${
             isFirstUnscheduledNote ? 'rounded-[10px] daily-sticky-note' : 'rounded-[10px]'
-          } border text-[15.5px] leading-[1.38] select-none transition ${
+          } border text-[13.5px] leading-[1.38] select-none transition ${
             isEveningWrapped && !d.done ? 'opacity-[0.65] hover:opacity-100 transition-opacity' : ''
           } ${
             isRibbonHighlighted
@@ -1751,7 +1751,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
             <div className="flex-1 min-w-0 flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
               <input
                 autoFocus
-                className="inp !py-1 !px-2 !text-[15px] flex-1 min-w-0"
+                className="inp !py-1 !px-2 !text-[13px] flex-1 min-w-0"
                 value={editTaskValue}
                 placeholder="vd: 9h-10h30 Học Speaking"
                 onChange={(e) => setEditTaskValue(e.target.value)}
@@ -1784,11 +1784,11 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 <ParentBreadcrumb items={breadcrumbs} onJump={onJumpToParent} />
               )}
               {(quadrant || linkedGoal || subtasks.length > 0) && (
-                <div className="text-[13px] flex items-center gap-1.5 flex-wrap">
+                <div className="text-[11.5px] flex items-center gap-1.5 flex-wrap">
                   {quadrant && (
                     <span
                       title={`Nguồn từ ma trận Weekly ô ${quadrant}`}
-                      className={`inline-flex items-center justify-center w-5 h-5 rounded text-[13px] font-bold shrink-0 ${QUADRANT_STYLES[quadrant].badgeCls}`}
+                      className={`inline-flex items-center justify-center w-5 h-5 rounded text-[11.5px] font-bold shrink-0 ${QUADRANT_STYLES[quadrant].badgeCls}`}
                     >
                       {quadrant}
                     </span>
@@ -1800,7 +1800,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                         e.stopPropagation();
                         setOpenGoalPickerTaskId(openGoalPickerTaskId === d.id ? null : d.id);
                       }}
-                      className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[13px] font-medium bg-[#EEF2F6] text-[#3E5A7E] cursor-pointer"
+                      className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[11.5px] font-medium bg-[#EEF2F6] text-[#3E5A7E] cursor-pointer"
                     >
                       <span
                         className="w-2 h-2 rounded-full shrink-0"
@@ -1816,7 +1816,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                         e.stopPropagation();
                         setExpandedSubtasksTaskId(isSubOpen ? null : d.id);
                       }}
-                      className="px-1.5 py-0.5 rounded bg-[#EEF2F6] text-[#526071] text-[13px] tabular-nums cursor-pointer"
+                      className="px-1.5 py-0.5 rounded bg-[#EEF2F6] text-[#526071] text-[11.5px] tabular-nums cursor-pointer"
                     >
                       ☑ {subDone}/{subtasks.length}
                     </button>
@@ -1828,7 +1828,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                   style={{
                     flex: '1 1 0%',
                     minWidth: 0,
-                    fontSize: '15.5px',
+                    fontSize: '13.5px',
                     lineHeight: 1.38,
                     whiteSpace: 'normal',
                     overflowWrap: 'break-word',
@@ -1849,7 +1849,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 {st && (
                   <span
                     style={{
-                      fontSize: '13.5px',
+                      fontSize: '11.5px',
                       fontVariantNumeric: 'tabular-nums',
                       color: '#566170',
                       whiteSpace: 'nowrap',
@@ -2021,7 +2021,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
               onClick={(e) => e.stopPropagation()}
               className="absolute right-0 top-full z-20 mt-1 w-56 p-2 rounded-xl border border-[#E2E5EA] dark:border-[#333B47] bg-white dark:bg-[#21262E] shadow-lg space-y-1 cursor-default"
             >
-              <div className="text-[13.5px] uppercase tracking-wider text-zinc-400 px-1">
+              <div className="text-[11.5px] uppercase tracking-wider text-zinc-400 px-1">
                 Gắn mục tiêu tuần
               </div>
               {weekGoals.map((wg) => (
@@ -2032,7 +2032,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     onLinkTaskWeeklyGoal(d.id, linkedGoalId === wg.id ? null : wg.id);
                     setOpenGoalPickerTaskId(null);
                   }}
-                  className={`w-full flex items-center gap-1.5 px-2 py-1.5 rounded-lg text-[14px] text-left cursor-pointer ${
+                  className={`w-full flex items-center gap-1.5 px-2 py-1.5 rounded-lg text-[12px] text-left cursor-pointer ${
                     linkedGoalId === wg.id
                       ? 'bg-[#E6EEF7] text-[#3E5A7E] font-medium'
                       : 'hover:bg-[#EEF2F6]'
@@ -2052,7 +2052,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     onLinkTaskWeeklyGoal(d.id, null);
                     setOpenGoalPickerTaskId(null);
                   }}
-                  className="w-full text-left px-2 py-1.5 rounded-lg text-[14px] text-zinc-500 hover:bg-[#EEF2F6] cursor-pointer"
+                  className="w-full text-left px-2 py-1.5 rounded-lg text-[12px] text-zinc-500 hover:bg-[#EEF2F6] cursor-pointer"
                 >
                   ✕ Bỏ gắn nhãn
                 </button>
@@ -2065,7 +2065,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
         {isSubOpen && (
           <div className="ml-5 pl-2.5 pr-1 py-1.5 mb-1 border-l-2 border-[#E2E5EA] dark:border-[#333B47] space-y-1.5">
             {subtasks.map((stItem) => (
-              <div key={stItem.id} className="group/st flex items-center gap-1.5 text-[14.5px]">
+              <div key={stItem.id} className="group/st flex items-center gap-1.5 text-[12.5px]">
                 <input
                   type="checkbox"
                   checked={stItem.done}
@@ -2090,7 +2090,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
             ))}
             <input
               autoFocus={subtasks.length === 0}
-              className="w-full bg-transparent border-0 border-b border-[#E2E5EA] focus:border-[#6488B4] focus:outline-none py-1 px-1 text-[14.5px]"
+              className="w-full bg-transparent border-0 border-b border-[#E2E5EA] focus:border-[#6488B4] focus:outline-none py-1 px-1 text-[12.5px]"
               placeholder="+ Thêm việc con, Enter…"
               value={subInputVal}
               onChange={(e) =>
@@ -2191,7 +2191,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
             <button
               type="button"
               onClick={() => setSelectedDate(today)}
-              className={`px-3 py-1 rounded-full text-[14.5px] font-medium cursor-pointer transition whitespace-nowrap ${
+              className={`px-3 py-1 rounded-full text-[12.5px] font-medium cursor-pointer transition whitespace-nowrap ${
                 isViewingToday
                   ? 'bg-[#EEF2F6] dark:bg-[#2A323D] text-[#3E5A7E] dark:text-[#9EC0E2] font-semibold'
                   : 'text-[#526071] hover:text-[#1F2937] dark:text-[#A0AEC0]'
@@ -2209,7 +2209,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
             </button>
           </div>
 
-          <span className="text-[15.5px] font-medium text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-nowrap">
+          <span className="text-[13.5px] font-medium text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-nowrap">
             {weekdayLabel}, {dmFull(selectedDate)}
           </span>
         </div>
@@ -2243,7 +2243,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
             <button
               type="button"
               onClick={() => setToolsMenuOpen((p) => !p)}
-              className={`btn text-[14px] whitespace-nowrap flex items-center gap-1.5 font-medium ${
+              className={`btn text-[12px] whitespace-nowrap flex items-center gap-1.5 font-medium ${
                 toolsMenuOpen
                   ? 'border-[#6488B4] bg-[#EEF2F6] text-[#3E5A7E]'
                   : ''
@@ -2273,11 +2273,11 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 ) : null;
               })()}
               {overdueCount > 0 && (
-                <span className="text-[13.5px] px-1.5 py-0 rounded-full bg-amber-100 text-amber-700 font-semibold tabular-nums">
+                <span className="text-[11.5px] px-1.5 py-0 rounded-full bg-amber-100 text-amber-700 font-semibold tabular-nums">
                   {overdueCount}
                 </span>
               )}
-              <span className="text-[13.5px] opacity-70">{toolsMenuOpen ? '▴' : '▾'}</span>
+              <span className="text-[11.5px] opacity-70">{toolsMenuOpen ? '▴' : '▾'}</span>
             </button>
           <div className="inline-flex flex-col items-center shrink-0">
             <span
@@ -2289,7 +2289,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 borderRadius: '3px',
                 fontFamily: '"Playfair Display", Georgia, serif',
                 fontStyle: 'italic',
-                fontSize: '14px',
+                fontSize: '12px',
                 color: '#6E665C',
                 fontVariantNumeric: 'tabular-nums',
                 pointerEvents: 'none',
@@ -2312,7 +2312,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 style={{
                   fontFamily: '"Playfair Display", Georgia, serif',
                   fontStyle: 'italic',
-                  fontSize: '13.5px',
+                  fontSize: '11.5px',
                   color: '#9C9386',
                   textAlign: 'center',
                   marginTop: '2px',
@@ -2333,10 +2333,10 @@ export const DailyView: React.FC<DailyViewProps> = ({
                       setToolsMenuOpen(false);
                       onOpenMorningPlan();
                     }}
-                    className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[14px] font-medium text-left text-amber-700 bg-amber-50/70 hover:bg-amber-100/80 cursor-pointer transition"
+                    className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[12px] font-medium text-left text-amber-700 bg-amber-50/70 hover:bg-amber-100/80 cursor-pointer transition"
                   >
                     <span>☀️ Lập kế hoạch đầu ngày</span>
-                    <span className="text-[13.5px] opacity-75">3 bước</span>
+                    <span className="text-[11.5px] opacity-75">3 bước</span>
                   </button>
                 )}
                 <button
@@ -2346,7 +2346,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     onMoveOverdueToToday();
                     setToolsMenuOpen(false);
                   }}
-                  className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[14px] text-left transition ${
+                  className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[12px] text-left transition ${
                     overdueCount > 0
                       ? 'text-amber-700 hover:bg-amber-50 cursor-pointer'
                       : 'text-zinc-400 opacity-60 cursor-not-allowed'
@@ -2354,7 +2354,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 >
                   <span>↳ Dời việc chưa xong sang hôm nay</span>
                   {overdueCount > 0 && (
-                    <span className="px-1.5 py-0.5 rounded-full bg-amber-100 text-[13.5px] font-semibold tabular-nums">
+                    <span className="px-1.5 py-0.5 rounded-full bg-amber-100 text-[11.5px] font-semibold tabular-nums">
                       {overdueCount}
                     </span>
                   )}
@@ -2367,11 +2367,11 @@ export const DailyView: React.FC<DailyViewProps> = ({
                       setToolsMenuOpen(false);
                       onOpenRecurringModal();
                     }}
-                    className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[14px] text-left text-[#1F2937] dark:text-[#E5E7EB] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] cursor-pointer transition"
+                    className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[12px] text-left text-[#1F2937] dark:text-[#E5E7EB] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] cursor-pointer transition"
                   >
                     <span>🔄 Lặp việc &amp; Mẫu thói quen</span>
                     {activeRecurringCount > 0 && (
-                      <span className="px-1.5 py-0.5 rounded-full bg-[#E6EEF7] text-[#3E5A7E] text-[13.5px] font-semibold tabular-nums">
+                      <span className="px-1.5 py-0.5 rounded-full bg-[#E6EEF7] text-[#3E5A7E] text-[11.5px] font-semibold tabular-nums">
                         {activeRecurringCount}
                       </span>
                     )}
@@ -2385,11 +2385,11 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     if (onOpenWeeklyReview) onOpenWeeklyReview(weekStart);
                     else setWeeklySummaryOpen(true);
                   }}
-                  className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[14px] text-left text-[#1F2937] dark:text-[#E5E7EB] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] cursor-pointer transition"
+                  className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[12px] text-left text-[#1F2937] dark:text-[#E5E7EB] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] cursor-pointer transition"
                 >
                   <span>🏆 Tổng kết tuần &amp; Điểm</span>
                   {hasWeeklyReview && (
-                    <span className="text-[13.5px] px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700 font-medium">
+                    <span className="text-[11.5px] px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700 font-medium">
                       Đã lưu
                     </span>
                   )}
@@ -2401,7 +2401,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     setToolsMenuOpen(false);
                     setCloseDayOpen(true);
                   }}
-                  className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[14px] text-left text-[#1F2937] dark:text-[#E5E7EB] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] cursor-pointer transition"
+                  className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[12px] text-left text-[#1F2937] dark:text-[#E5E7EB] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] cursor-pointer transition"
                 >
                   <span>🌙 Khép lại ngày hôm nay</span>
                 </button>
@@ -2412,7 +2412,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     setToolsMenuOpen(false);
                     onOpenRewards();
                   }}
-                  className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[14px] text-left text-amber-700 hover:bg-amber-50 cursor-pointer transition"
+                  className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[12px] text-left text-amber-700 hover:bg-amber-50 cursor-pointer transition"
                 >
                   <span>🎁 Phần thưởng tự chọn</span>
                   <span className="font-semibold tabular-nums">{rewardPoints}đ</span>
@@ -2422,7 +2422,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
 
                 {(onExportFullJson || onImportFullJson) && (
                   <div className="space-y-1.5 pb-1">
-                    <div className="px-2 pt-1 text-[13.5px] font-semibold uppercase tracking-wider text-[#526071]">
+                    <div className="px-2 pt-1 text-[11.5px] font-semibold uppercase tracking-wider text-[#526071]">
                       Sao lưu &amp; Khôi phục
                     </div>
                     <div className="grid grid-cols-2 gap-1.5 px-1">
@@ -2433,7 +2433,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                             setToolsMenuOpen(false);
                             onExportFullJson();
                           }}
-                          className="flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-xl border border-[#E2E5EA] bg-[#EEF2F6] hover:border-[#6488B4] text-[14px] font-medium text-[#1F2937] hover:text-[#6488B4] cursor-pointer transition"
+                          className="flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-xl border border-[#E2E5EA] bg-[#EEF2F6] hover:border-[#6488B4] text-[12px] font-medium text-[#1F2937] hover:text-[#6488B4] cursor-pointer transition"
                         >
                           <Download className="w-3.5 h-3.5 text-[#6488B4] shrink-0" />
                           <span>Xuất JSON</span>
@@ -2446,14 +2446,14 @@ export const DailyView: React.FC<DailyViewProps> = ({
                             setToolsMenuOpen(false);
                             restoreInputRef.current?.click();
                           }}
-                          className="flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-xl border border-[#E2E5EA] bg-[#FFFFFF] hover:border-[#6488B4] text-[14px] font-medium text-[#1F2937] hover:text-[#6488B4] cursor-pointer transition"
+                          className="flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-xl border border-[#E2E5EA] bg-[#FFFFFF] hover:border-[#6488B4] text-[12px] font-medium text-[#1F2937] hover:text-[#6488B4] cursor-pointer transition"
                         >
                           <Upload className="w-3.5 h-3.5 text-[#6488B4] shrink-0" />
                           <span>Nhập JSON</span>
                         </button>
                       )}
                     </div>
-                    <div className="px-2 text-[13.5px] text-[#526071] tabular-nums">
+                    <div className="px-2 text-[11.5px] text-[#526071] tabular-nums">
                       Sao lưu gần nhất: {formatBackupDateDMY(lastBackupAt)}
                     </div>
                     <div className="my-1 border-t border-[#E2E5EA] dark:border-[#333B47]" />
@@ -2462,14 +2462,14 @@ export const DailyView: React.FC<DailyViewProps> = ({
 
                 {onChangeActiveYear && (
                   <div className="px-2 py-1.5 flex items-center justify-between gap-2">
-                    <span className="text-[13.5px] font-medium text-[#526071] dark:text-[#A0AEC0]">
+                    <span className="text-[11.5px] font-medium text-[#526071] dark:text-[#A0AEC0]">
                       Năm kế hoạch
                     </span>
                     <select
                       value={activeYear}
                       onChange={(e) => onChangeActiveYear(+e.target.value)}
                       aria-label="Chọn năm kế hoạch"
-                      className="inp !w-auto !py-1 !px-2 !text-[14px] font-semibold tabular-nums cursor-pointer"
+                      className="inp !w-auto !py-1 !px-2 !text-[12px] font-semibold tabular-nums cursor-pointer"
                     >
                       {[2025, 2026, 2027, 2028, 2029, 2030].map((yr) => (
                         <option key={yr} value={yr}>
@@ -2481,7 +2481,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 )}
 
                 <div className="px-2 py-1.5">
-                  <div className="text-[13.5px] uppercase tracking-wider text-zinc-400 mb-1.5">
+                  <div className="text-[11.5px] uppercase tracking-wider text-zinc-400 mb-1.5">
                     Lĩnh vực khi thêm việc
                   </div>
                   <div className="flex flex-wrap gap-1.5">
@@ -2494,7 +2494,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                           setSelArea(a.id);
                           setHasManualArea(true);
                         }}
-                        className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[14px] border cursor-pointer transition ${
+                        className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[12px] border cursor-pointer transition ${
                           activeArea === a.id
                             ? 'border-[#6488B4] bg-[#E6EEF7] text-[#3E5A7E] font-medium'
                             : 'border-[#E2E5EA] text-[#526071] opacity-75 hover:opacity-100'
@@ -2541,7 +2541,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 style={{
                   background: '#6488B4',
                   color: '#FFFFFF',
-                  fontSize: '13.5px',
+                  fontSize: '11.5px',
                   fontWeight: 600,
                   letterSpacing: '0.06em',
                   padding: '4px 0',
@@ -2555,7 +2555,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                   padding: '4px 0 6px',
                   fontFamily: '"Playfair Display", Georgia, serif',
                   fontStyle: 'italic',
-                  fontSize: '34px',
+                  fontSize: '28px',
                   lineHeight: 1.05,
                   fontVariantNumeric: 'tabular-nums',
                 }}
@@ -2566,7 +2566,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
             </div>
             <div className="flex-1 min-w-0 pt-0.5 space-y-1">
               <div className="flex items-center gap-1.5 flex-wrap">
-                <h2 className="font-semibold text-[20px] leading-snug text-[#1E2530] dark:text-[#F3F4F6]">
+                <h2 className="font-semibold text-[16px] leading-snug text-[#1E2530] dark:text-[#F3F4F6]">
                   {weekdayLabel}, {dm(selectedDate)}
                 </h2>
                 {dayMood?.color && (
@@ -2581,7 +2581,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     title={formatMoodLabel(dayMood.label)}
                   />
                 )}
-                <span className="text-[14px] font-medium text-[#6488B4] dark:text-[#7CA0CC] tabular-nums">
+                <span className="text-[12px] font-medium text-[#6488B4] dark:text-[#7CA0CC] tabular-nums">
                   {isViewingToday ? '· Hôm nay' : selectedDate < today ? '· Đã qua' : '· Sắp tới'}
                 </span>
               </div>
@@ -2601,7 +2601,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     </svg>
                   )}
                 </span>
-                <p className="reading-measure font-serif italic text-[16px] text-[#566170] dark:text-[#A0AEC0]">
+                <p className="reading-measure font-serif italic text-[13.5px] text-[#566170] dark:text-[#A0AEC0]">
                   {dailyGreeting}
                 </p>
               </div>
@@ -2651,7 +2651,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
               return (
                 <div className="flex items-center justify-between gap-2 pb-2 border-b border-[#E2E5EA]/80 dark:border-[#333B47] flex-wrap">
                   <div className="flex items-center gap-1.5 min-w-0 flex-wrap">
-                    <h2 className="font-semibold text-[19px] leading-tight text-[#1F2937] dark:text-[#F3F4F6]">
+                    <h2 className="font-semibold text-[15.5px] leading-tight text-[#1F2937] dark:text-[#F3F4F6]">
                       <span
                         aria-hidden="true"
                         style={{
@@ -2665,7 +2665,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                       />
                       Việc hôm nay
                     </h2>
-                    <span className="text-[14px] font-medium text-[#566170] dark:text-[#A0AEC0] tabular-nums shrink-0">
+                    <span className="text-[12px] font-medium text-[#566170] dark:text-[#A0AEC0] tabular-nums shrink-0">
                       {dayDoneCount}/{dayTasks.length}
                     </span>
                     {diceCandidates.length >= 3 && (
@@ -2709,7 +2709,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                       type="button"
                       onClick={() => setOnlyUnscheduled((p) => !p)}
                       title="Lọc chỉ hiện việc chưa hoàn thành và chưa lên trục giờ"
-                      style={{ fontSize: '13.5px', fontVariantNumeric: 'tabular-nums' }}
+                      style={{ fontSize: '11.5px', fontVariantNumeric: 'tabular-nums' }}
                       className={`px-2.5 py-0.5 rounded-full whitespace-nowrap shrink-0 cursor-pointer transition ${
                         onlyUnscheduled
                           ? 'bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5]'
@@ -2730,7 +2730,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                   <button
                     type="button"
                     onClick={() => setOverdueExpanded((p) => !p)}
-                    className="inline-flex items-center gap-1 text-[14px] font-medium text-[#526071] dark:text-[#CBD5E1] hover:text-[#1F2937] dark:hover:text-white cursor-pointer tabular-nums"
+                    className="inline-flex items-center gap-1 text-[12px] font-medium text-[#526071] dark:text-[#CBD5E1] hover:text-[#1F2937] dark:hover:text-white cursor-pointer tabular-nums"
                   >
                     {overdueExpanded ? (
                       <ChevronDown className="w-3.5 h-3.5 shrink-0" />
@@ -2745,7 +2745,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                       onMoveOverdueToToday();
                       setOverdueExpanded(false);
                     }}
-                    className="px-2.5 py-0.5 rounded-full bg-[#EEF2F6] dark:bg-[#2A323D] hover:bg-[#E6EEF7] text-[#3B6291] dark:text-[#9EC0E2] text-[13.5px] font-medium whitespace-nowrap shrink-0 cursor-pointer transition"
+                    className="px-2.5 py-0.5 rounded-full bg-[#EEF2F6] dark:bg-[#2A323D] hover:bg-[#E6EEF7] text-[#3B6291] dark:text-[#9EC0E2] text-[11.5px] font-medium whitespace-nowrap shrink-0 cursor-pointer transition"
                   >
                     Kéo về hôm nay
                   </button>
@@ -2755,10 +2755,10 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     {overdueTasks.map((ot) => (
                       <div
                         key={ot.id}
-                        className="flex items-center justify-between gap-2 text-[14px] text-[#526071] dark:text-[#A0AEC0]"
+                        className="flex items-center justify-between gap-2 text-[12px] text-[#526071] dark:text-[#A0AEC0]"
                       >
                         <span className="truncate">{ot.t}</span>
-                        <span className="text-[13.5px] tabular-nums shrink-0 opacity-80">
+                        <span className="text-[11.5px] tabular-nums shrink-0 opacity-80">
                           {dm(ot.date)}
                         </span>
                       </div>
@@ -2774,7 +2774,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 <span
                   aria-hidden="true"
                   style={{
-                    fontSize: '17px',
+                    fontSize: '14.5px',
                     color: '#B8AFA2',
                     display: 'inline-block',
                     transition: 'transform 0.2s ease',
@@ -2786,7 +2786,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 </span>
                 <input
                   type="text"
-                  className="w-full bg-transparent border-0 border-b border-[#E2E5EA] dark:border-[#333B47] focus:border-[#6488B4] focus:outline-none rounded-none px-0.5 py-2 text-[15.5px] text-[#1F2937] dark:text-[#F3F4F6] placeholder:text-[#526071]/65 transition-colors"
+                  className="w-full bg-transparent border-0 border-b border-[#E2E5EA] dark:border-[#333B47] focus:border-[#6488B4] focus:outline-none rounded-none px-0.5 py-2 text-[13.5px] text-[#1F2937] dark:text-[#F3F4F6] placeholder:text-[#526071]/65 transition-colors"
                   placeholder="+ Thêm việc hôm nay..."
                   title="Gõ kèm giờ nếu muốn: 9h-10h30 Họp team"
                   autoComplete="off"
@@ -2800,7 +2800,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 />
               </div>
               {rawPreview && !rawPreview.err && rawPreview.start && (
-                <div className="mt-1 text-[13.5px]">
+                <div className="mt-1 text-[11.5px]">
                   <span className="px-1.5 py-0.5 rounded bg-[#E6EEF7] text-[#3E5A7E] font-medium tabular-nums">
                     {rawPreview.start} – {rawPreview.end}
                   </span>{' '}
@@ -2818,7 +2818,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
               className="space-y-0.5"
             >
               {dayTasks.length === 0 ? (
-                <p className="py-3 text-[14.5px] text-[#526071]/70 dark:text-[#A0AEC0]/70">
+                <p className="py-3 text-[12.5px] text-[#526071]/70 dark:text-[#A0AEC0]/70">
                   Thêm việc ở trên hoặc chia từ Weekly Tasks.
                 </p>
               ) : (() => {
@@ -2845,7 +2845,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     )}
                     {activeMitTasks.length > 0 && (
                       <div className="rounded-xl bg-[#FBF9F4] dark:bg-[#1B2027] p-1.5 mb-2 border border-amber-200/70">
-                        <div className="text-[13.5px] font-semibold uppercase tracking-wide text-amber-700 mb-1 px-1">
+                        <div className="text-[11.5px] font-semibold uppercase tracking-wide text-amber-700 mb-1 px-1">
                           ★ Trọng tâm (MIT)
                         </div>
                         {activeMitTasks.map(renderTaskRow)}
@@ -2856,7 +2856,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                       activeStarredTasks.length === 0 &&
                       activeMitTasks.length === 0 &&
                       activeNormalTasks.length === 0 && (
-                        <p className="py-2 text-[14.5px] text-[#6B7686] dark:text-[#8A94A3]">
+                        <p className="py-2 text-[12.5px] text-[#6B7686] dark:text-[#8A94A3]">
                           Tất cả việc chưa xong đã được xếp giờ.
                         </p>
                       )}
@@ -2864,7 +2864,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                       activeMitTasks.length === 0 &&
                       activeNormalTasks.length === 0 &&
                       settledDoneTasks.length > 0 && (
-                        <p className="py-2 text-[14.5px] text-[#6B7686] dark:text-[#8A94A3]">
+                        <p className="py-2 text-[12.5px] text-[#6B7686] dark:text-[#8A94A3]">
                           Đã hoàn thành hết việc hôm nay.
                         </p>
                       )}
@@ -2874,7 +2874,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                           type="button"
                           onClick={() => setDoneSectionOpen((prev) => !prev)}
                           aria-expanded={doneSectionOpen}
-                          className="w-full flex items-center justify-between gap-2 px-1.5 py-1.5 rounded-[8px] text-[14px] font-medium text-[#526071] dark:text-[#A0AEC0] hover:bg-[#EEF2F6]/80 dark:hover:bg-[#2A323D] cursor-pointer transition"
+                          className="w-full flex items-center justify-between gap-2 px-1.5 py-1.5 rounded-[8px] text-[12px] font-medium text-[#526071] dark:text-[#A0AEC0] hover:bg-[#EEF2F6]/80 dark:hover:bg-[#2A323D] cursor-pointer transition"
                         >
                           <span className="inline-flex items-center gap-1.5 tabular-nums">
                             {doneSectionOpen ? (
@@ -2903,10 +2903,10 @@ export const DailyView: React.FC<DailyViewProps> = ({
         <section className="daily-timeline-sticky bg-[#FFFFFF] dark:bg-[#21262E] border border-[#E2E5EA] dark:border-[#333B47] rounded-[16px] p-[16px] shadow-[var(--shadow-soft)] min-w-0 order-1">
           <div className="flex items-center justify-between gap-2 pb-3 mb-2 border-b border-[#E2E5EA]/80 dark:border-[#333B47] flex-wrap">
             <div className="min-w-0">
-              <h2 className="font-semibold text-[19px] leading-tight text-[#1E2530] dark:text-[#F3F4F6]">
+              <h2 className="font-semibold text-[15.5px] leading-tight text-[#1E2530] dark:text-[#F3F4F6]">
                 Lịch theo khung giờ
               </h2>
-              <div className="text-[14px] text-[#566170] dark:text-[#A0AEC0] mt-0.5 flex items-center gap-2">
+              <div className="text-[12px] text-[#566170] dark:text-[#A0AEC0] mt-0.5 flex items-center gap-2">
                 <span className="tabular-nums">06:00 – 23:00</span>
                 {gLoading && <span className="text-[#6488B4]">· Đang tải lịch Google…</span>}
               </div>
@@ -2920,7 +2920,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     ? `Quỹ giờ trống (${formatFreeHours(freeMinutes)}g) ít hơn tổng việc chưa xếp (${formatFreeHours(unscheduledMinutes)}g) — cân nhắc dời bớt sang ngày mai`
                     : `Tổng quỹ giờ còn trống đến 22:00`
                 }
-                className={`px-2.5 py-0.5 rounded-full text-[14px] font-medium tabular-nums whitespace-nowrap transition ${
+                className={`px-2.5 py-0.5 rounded-full text-[12px] font-medium tabular-nums whitespace-nowrap transition ${
                   isOverbooked
                     ? 'bg-[#F6F0E4] text-[#9A743B]'
                     : 'text-[#566170] dark:text-[#A0AEC0]'
@@ -2931,7 +2931,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
               <button
                 type="button"
                 onClick={handleCopyFreeSlots}
-                className="text-[14px] font-medium text-[#566170] dark:text-[#A0AEC0] hover:text-[#1E2530] dark:hover:text-[#F3F4F6] underline decoration-dotted decoration-[#C8BFAE] underline-offset-4 cursor-pointer whitespace-nowrap transition"
+                className="text-[12px] font-medium text-[#566170] dark:text-[#A0AEC0] hover:text-[#1E2530] dark:hover:text-[#F3F4F6] underline decoration-dotted decoration-[#C8BFAE] underline-offset-4 cursor-pointer whitespace-nowrap transition"
               >
                 {copiedFreeSlots ? 'Đã chép lịch trống' : 'Copy lịch trống'}
               </button>
@@ -2941,7 +2941,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
           {/* All-day Google Calendar Events */}
           {allDayEvents.length > 0 && (
             <div className="flex flex-wrap items-center gap-1.5 mb-2.5 pb-2 border-b border-[#E2E5EA]/60 dark:border-[#333B47]">
-              <span className="text-[13.5px] font-semibold uppercase tracking-wider text-[#526071] mr-1">
+              <span className="text-[11.5px] font-semibold uppercase tracking-wider text-[#526071] mr-1">
                 Cả ngày
               </span>
               {allDayEvents.map((ev) => (
@@ -2954,7 +2954,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     backgroundColor: ev.colorHex,
                     color: ev.darkText ? '#1F2937' : '#FFFFFF',
                   }}
-                  className="px-2.5 py-0.5 rounded-md text-[14px] font-medium truncate max-w-[240px] hover:brightness-95 transition"
+                  className="px-2.5 py-0.5 rounded-md text-[12px] font-medium truncate max-w-[240px] hover:brightness-95 transition"
                   title={`${ev.title}${ev.location ? ` · ${ev.location}` : ''}`}
                 >
                   {ev.title}
@@ -3270,7 +3270,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                         >
                           <span
                             style={{
-                              fontSize: '14px',
+                              fontSize: '12px',
                               color: isNowRow ? undefined : '#566170',
                             }}
                             className={`leading-none font-medium tabular-nums ${
@@ -3284,7 +3284,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                           {hour === 6 && (
                             <span
                               style={{
-                                fontSize: '13.5px',
+                                fontSize: '11.5px',
                                 color: '#9E9487',
                                 marginLeft: '1px',
                                 pointerEvents: 'none',
@@ -3297,7 +3297,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                           {hour === 12 && (
                             <span
                               style={{
-                                fontSize: '13.5px',
+                                fontSize: '11.5px',
                                 color: '#9E9487',
                                 marginLeft: '1px',
                                 pointerEvents: 'none',
@@ -3320,7 +3320,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                         {showHalfLabel ? (
                           <div
                             style={{ top: HALF_HOUR_HEIGHT - 6 }}
-                            className="absolute right-2 text-[13.5px] leading-none tabular-nums text-[#566170] dark:text-[#A0AEC0] pointer-events-none"
+                            className="absolute right-2 text-[11.5px] leading-none tabular-nums text-[#566170] dark:text-[#A0AEC0] pointer-events-none"
                           >
                             {halfStr}
                           </div>
@@ -3360,7 +3360,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                           }`}
                         >
                           {isDrop00 && (
-                            <span className="text-[13.5px] font-medium text-[#6488B4] pl-2 leading-[24px] tabular-nums pointer-events-none">
+                            <span className="text-[11.5px] font-medium text-[#6488B4] pl-2 leading-[24px] tabular-nums pointer-events-none">
                               Thả vào {hourStr}
                             </span>
                           )}
@@ -3392,7 +3392,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                             className="dark:!border-t-[#333B47]/45"
                           />
                           {isDrop30 && (
-                            <span className="text-[13.5px] font-medium text-[#6488B4] pl-2 leading-[24px] tabular-nums pointer-events-none">
+                            <span className="text-[11.5px] font-medium text-[#6488B4] pl-2 leading-[24px] tabular-nums pointer-events-none">
                               Thả vào {halfStr}
                             </span>
                           )}
@@ -3428,7 +3428,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     >
                       <span
                         style={{
-                          fontSize: '13.5px',
+                          fontSize: '11.5px',
                           fontVariantNumeric: 'tabular-nums',
                           padding: '1px 4px',
                           color: '#6488B4',
@@ -3609,7 +3609,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                           <span
                             style={{
                               color: isEndedGcal ? '#566170' : textColor,
-                              fontSize: '13px',
+                              fontSize: '11.5px',
                               whiteSpace: 'nowrap',
                               flexShrink: 0,
                             }}
@@ -3620,7 +3620,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                           <span
                             style={{
                               color: textColor,
-                              fontSize: '14.5px',
+                              fontSize: '12.5px',
                               fontWeight: 500,
                               lineHeight: 1.2,
                               ...(allowTwoLines
@@ -3920,7 +3920,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                         <span
                           style={{
                             color: timeTextColor,
-                            fontSize: '13px',
+                            fontSize: '11.5px',
                             whiteSpace: 'nowrap',
                             flexShrink: 0,
                           }}
@@ -3949,7 +3949,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                               <span
                                 style={{
                                   color: textColor,
-                                  fontSize: '14.5px',
+                                  fontSize: '12.5px',
                                   fontWeight: 500,
                                   lineHeight: 1.2,
                                   ...(allowTwoLines
@@ -4097,14 +4097,14 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     className="absolute z-30 rounded-xl border border-[#6488B4]/70 bg-[#FBF9F4] dark:bg-[#1B2027] p-2.5 space-y-2 shadow-md"
                   >
                     <div className="flex items-center gap-1.5">
-                      <span className="text-[14px] font-semibold tabular-nums text-[#6488B4] shrink-0">
+                      <span className="text-[12px] font-semibold tabular-nums text-[#6488B4] shrink-0">
                         {activeSlotTime}
                       </span>
                       <input
                         ref={slotInputRef}
                         autoFocus
                         type="text"
-                        className="flex-1 min-w-0 bg-transparent border-0 border-b border-[#6488B4] px-1 py-1 text-[14.5px] focus:outline-none text-[#1F2937] dark:text-[#F3F4F6]"
+                        className="flex-1 min-w-0 bg-transparent border-0 border-b border-[#6488B4] px-1 py-1 text-[12.5px] focus:outline-none text-[#1F2937] dark:text-[#F3F4F6]"
                         placeholder={`Thêm việc mới lúc ${activeSlotTime} (45p), Enter…`}
                         value={slotInput}
                         onChange={(e) => setSlotInput(e.target.value)}
@@ -4128,7 +4128,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
 
                     {unscheduledTasks.length > 0 && onScheduleDailyTask && (
                       <div className="space-y-1">
-                        <div className="text-[13.5px] font-medium text-[#526071]">
+                        <div className="text-[11.5px] font-medium text-[#526071]">
                           Hoặc gán nhanh việc hôm nay vào {activeSlotTime}:
                         </div>
                         <div className="flex flex-wrap gap-1.5">
@@ -4140,7 +4140,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                                 onScheduleDailyTask(ut.id, activeSlotTime, ut.durationMinutes || 45);
                                 setActiveSlotTime(null);
                               }}
-                              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-white dark:bg-[#21262E] border border-[#E2E5EA] dark:border-[#333B47] hover:border-[#6488B4] text-[13.5px] text-[#1F2937] dark:text-[#F3F4F6] cursor-pointer max-w-[220px]"
+                              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-white dark:bg-[#21262E] border border-[#E2E5EA] dark:border-[#333B47] hover:border-[#6488B4] text-[11.5px] text-[#1F2937] dark:text-[#F3F4F6] cursor-pointer max-w-[220px]"
                             >
                               <Plus className="w-3 h-3 text-[#6488B4] shrink-0" />
                               <span className="truncate">{ut.t}</span>
@@ -4166,7 +4166,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     className="w-[236px] rounded-[14px] border border-[#E2E5EA] dark:border-[#333B47] bg-[#FFFFFF] dark:bg-[#21262E] p-3 shadow-xl space-y-2.5 pointer-events-auto"
                   >
                     <div className="flex items-center justify-between">
-                      <span className="text-[14px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
+                      <span className="text-[12px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
                         {colorPickerTarget.type === 'google' ? 'Màu sự kiện Google' : 'Màu khối việc'}
                       </span>
                       <button
@@ -4227,7 +4227,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     <button
                       type="button"
                       onClick={handleResetColor}
-                      className="w-full py-1.5 px-2 rounded-[8px] border border-[#E2E5EA] dark:border-[#333B47] text-[13.5px] font-medium text-[#526071] dark:text-[#CBD5E1] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] hover:text-[#1F2937] cursor-pointer transition text-center"
+                      className="w-full py-1.5 px-2 rounded-[8px] border border-[#E2E5EA] dark:border-[#333B47] text-[11.5px] font-medium text-[#526071] dark:text-[#CBD5E1] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] hover:text-[#1F2937] cursor-pointer transition text-center"
                     >
                       Mặc định
                     </button>
@@ -4279,10 +4279,10 @@ export const DailyView: React.FC<DailyViewProps> = ({
           >
             <div className="flex items-center justify-between gap-2 pb-2 border-b border-[#EAE2D4]/75 dark:border-[#333B47]">
               <div className="flex items-center gap-2 min-w-0">
-                <h2 className="font-semibold text-[19px] leading-tight text-[#1F2937] dark:text-[#F3F4F6] whitespace-nowrap">
+                <h2 className="font-semibold text-[15.5px] leading-tight text-[#1F2937] dark:text-[#F3F4F6] whitespace-nowrap">
                   Habit Tracker
                 </h2>
-                <span className="text-[14px] font-medium text-[#6488B4] tabular-nums shrink-0">
+                <span className="text-[12px] font-medium text-[#6488B4] tabular-nums shrink-0">
                   {dayHabitsDone === 0 ? (
                     <span style={{ opacity: 0.78 }}>0</span>
                   ) : (
@@ -4295,7 +4295,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                 <button
                   type="button"
                   onClick={onOpenHabitTracker}
-                  className="text-[13.5px] font-semibold text-[#6488B4] hover:underline underline-offset-2 whitespace-nowrap shrink-0 cursor-pointer"
+                  className="text-[11.5px] font-semibold text-[#6488B4] hover:underline underline-offset-2 whitespace-nowrap shrink-0 cursor-pointer"
                 >
                   Habit Tracker →
                 </button>
@@ -4303,7 +4303,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
             </div>
 
             {scoredHabits.length === 0 ? (
-              <p className="py-2 text-[14.5px] text-[#526071]/75">
+              <p className="py-2 text-[12.5px] text-[#526071]/75">
                 Chưa có thói quen nào. Hãy thêm tại Habit Tracker.
               </p>
             ) : (
@@ -4324,7 +4324,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                       <div className="flex items-center gap-2 min-w-0 flex-1">
                         {h.area && <AreaDot areas={store.areas} areaId={h.area} />}
                         <span
-                          className="text-[15px] leading-[1.55] font-medium text-[#1E2530] dark:text-[#F3F4F6] truncate"
+                          className="text-[13px] leading-[1.55] font-medium text-[#1E2530] dark:text-[#F3F4F6] truncate"
                           title={h.n}
                         >
                           {h.n}
@@ -4343,7 +4343,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                           borderColor: vis.border,
                         }}
                         aria-expanded={isBarOpen}
-                        className={`shrink-0 max-w-[168px] px-2.5 py-1 rounded-[8px] border text-[13.5px] font-medium cursor-pointer transition hover:brightness-95 flex items-center gap-1 ${
+                        className={`shrink-0 max-w-[168px] px-2.5 py-1 rounded-[8px] border text-[11.5px] font-medium cursor-pointer transition hover:brightness-95 flex items-center gap-1 ${
                           isBounced ? 'tick-bounce' : ''
                         }`}
                       >
@@ -4392,7 +4392,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                                     color: fg,
                                     ...(isSuggested ? { border: '1.5px dashed #6488B4' } : {}),
                                   }}
-                                  className={`shrink-0 px-2.5 py-1 rounded-[8px] text-[13.5px] font-semibold tabular-nums whitespace-nowrap cursor-pointer transition hover:brightness-95 flex items-center gap-1 ${
+                                  className={`shrink-0 px-2.5 py-1 rounded-[8px] text-[11.5px] font-semibold tabular-nums whitespace-nowrap cursor-pointer transition hover:brightness-95 flex items-center gap-1 ${
                                     isSelected
                                       ? 'ring-2 ring-offset-1 ring-[#6488B4] shadow-xs'
                                       : isSuggested
@@ -4457,7 +4457,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                   <polygon points="0,0 0,14 14,14" fill="#EAE5DA" />
                 </svg>
                 <div className="flex items-center justify-between gap-2 pr-3">
-                  <label className="block text-[13.5px] font-bold uppercase tracking-wider text-[#526071] dark:text-[#A0AEC0]">
+                  <label className="block text-[11.5px] font-bold uppercase tracking-wider text-[#526071] dark:text-[#A0AEC0]">
                     <span
                       aria-hidden="true"
                       style={{
@@ -4523,7 +4523,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                       left: '8px',
                       fontFamily: '"Playfair Display", Georgia, serif',
                       fontStyle: 'italic',
-                      fontSize: '42px',
+                      fontSize: '34px',
                       lineHeight: 1,
                       color: '#EAE3D6',
                       opacity: 0.55,
@@ -4536,7 +4536,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                   </span>
                   <textarea
                     style={{ position: 'relative', zIndex: 1, backgroundColor: 'transparent' }}
-                    className="reading-measure w-full min-h-[112px] resize-none rounded-t-xl rounded-b-none px-3 py-2.5 text-[15.5px] leading-[1.6] text-[#1E2530] dark:text-[#F3F4F6] placeholder:text-[#8E8579] border-0 border-b border-[#E2E5EA] dark:border-[#333B47] focus:border-[#6488B4] focus:outline-none transition"
+                    className="reading-measure w-full min-h-[112px] resize-none rounded-t-xl rounded-b-none px-3 py-2.5 text-[13.5px] leading-[1.6] text-[#1E2530] dark:text-[#F3F4F6] placeholder:text-[#8E8579] border-0 border-b border-[#E2E5EA] dark:border-[#333B47] focus:border-[#6488B4] focus:outline-none transition"
                     placeholder="Điều gì diễn ra tốt đẹp hôm nay, bài học hoặc điều cần điều chỉnh…"
                     value={reflectionText}
                     onChange={(e) => {
@@ -4556,7 +4556,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
                       textAlign: 'right',
                       fontFamily: '"Playfair Display", Georgia, serif',
                       fontStyle: 'italic',
-                      fontSize: '14px',
+                      fontSize: '12px',
                       color: '#8A8175',
                       opacity: 0.85,
                     }}
@@ -4582,17 +4582,17 @@ export const DailyView: React.FC<DailyViewProps> = ({
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div>
                 <div className="lbl !mb-0">Tổng kết Reflection theo tuần</div>
-                <div className="text-[15px] text-zinc-500 tabular-nums">
+                <div className="text-[13px] text-zinc-500 tabular-nums">
                   {dmFull(weekDays[0])} – {dmFull(weekDays[6])}
                 </div>
               </div>
               <div className="flex items-center gap-2">
-                <button type="button" className="btn text-[14px]" onClick={copyWeeklySummary}>
+                <button type="button" className="btn text-[12px]" onClick={copyWeeklySummary}>
                   Sao chép tuần
                 </button>
                 <button
                   type="button"
-                  className="btn-p text-[14px]"
+                  className="btn-p text-[12px]"
                   onClick={() => setWeeklySummaryOpen(false)}
                 >
                   Đóng
@@ -4611,18 +4611,18 @@ export const DailyView: React.FC<DailyViewProps> = ({
                     className="p-3 rounded-xl border border-[#E2E5EA] dark:border-[#333B47] bg-[#FBF9F4] dark:bg-[#1B2027]"
                   >
                     <div className="flex items-center justify-between mb-1.5">
-                      <span className="text-[15px] font-semibold">
+                      <span className="text-[13px] font-semibold">
                         {getWeekdayLabel(d)} · {dmFull(d)}
                         {d === today && (
-                          <span className="ml-1.5 text-[14px] font-normal text-[#6488B4]">Hôm nay</span>
+                          <span className="ml-1.5 text-[12px] font-normal text-[#6488B4]">Hôm nay</span>
                         )}
                       </span>
-                      <span className="text-[14px] text-zinc-500 tabular-nums">
+                      <span className="text-[12px] text-zinc-500 tabular-nums">
                         {doneCnt}/{tasks.length} việc xong
                       </span>
                     </div>
                     <textarea
-                      className="inp min-h-[60px] text-[15px] resize-y"
+                      className="inp min-h-[60px] text-[13px] resize-y"
                       placeholder="Chưa có ghi chú Reflection cho ngày này…"
                       value={val}
                       onChange={(e) => onUpdateReflection(d, e.target.value)}
@@ -4647,13 +4647,13 @@ export const DailyView: React.FC<DailyViewProps> = ({
             <div className="flex items-center justify-between gap-2">
               <div>
                 <div className="lbl !mb-0">Khép lại ngày</div>
-                <div className="text-[15px] text-zinc-500 tabular-nums">
+                <div className="text-[13px] text-zinc-500 tabular-nums">
                   Hôm nay · {dmFull(today)}
                 </div>
               </div>
               <button
                 type="button"
-                className="btn-p text-[14px]"
+                className="btn-p text-[12px]"
                 onClick={() => setCloseDayOpen(false)}
               >
                 Xong
@@ -4661,16 +4661,16 @@ export const DailyView: React.FC<DailyViewProps> = ({
             </div>
 
             <div className="p-3 rounded-xl bg-emerald-50/60 border border-emerald-200/60">
-              <div className="text-[14px] font-semibold text-emerald-700 mb-1.5 tabular-nums">
+              <div className="text-[12px] font-semibold text-emerald-700 mb-1.5 tabular-nums">
                 ✓ Đã hoàn thành hôm nay ({todayDoneTasks.length}/{todayTasks.length})
               </div>
               {todayDoneTasks.length === 0 ? (
-                <p className="text-[14px] text-zinc-500">Chưa có việc nào hoàn thành hôm nay.</p>
+                <p className="text-[12px] text-zinc-500">Chưa có việc nào hoàn thành hôm nay.</p>
               ) : (
-                <ul className="space-y-1 text-[15px]">
+                <ul className="space-y-1 text-[13px]">
                   {todayDoneTasks.map((t) => (
                     <li key={t.id} className="flex items-center gap-1.5 text-zinc-700">
-                      <span className="text-emerald-500 text-[14px]">✓</span>
+                      <span className="text-emerald-500 text-[12px]">✓</span>
                       <span className="truncate">{t.t}</span>
                     </li>
                   ))}
@@ -4680,26 +4680,26 @@ export const DailyView: React.FC<DailyViewProps> = ({
 
             <div className="p-3 rounded-xl bg-amber-50/60 border border-amber-200/60">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                <span className="text-[14px] font-semibold text-amber-700 tabular-nums">
+                <span className="text-[12px] font-semibold text-amber-700 tabular-nums">
                   ⏳ Việc chưa xong hôm nay ({todayPendingTasks.length})
                 </span>
                 {todayPendingTasks.length > 0 && (
                   <button
                     type="button"
                     onClick={onMoveTodayPendingToTomorrow}
-                    className="btn !py-1 !px-2.5 text-[14px] border-amber-300 text-amber-700"
+                    className="btn !py-1 !px-2.5 text-[12px] border-amber-300 text-amber-700"
                   >
                     → Dời hết sang ngày mai ({todayPendingTasks.length})
                   </button>
                 )}
               </div>
               {todayPendingTasks.length === 0 ? (
-                <p className="text-[14px] text-zinc-500">Bạn đã hoàn thành sạch việc hôm nay!</p>
+                <p className="text-[12px] text-zinc-500">Bạn đã hoàn thành sạch việc hôm nay!</p>
               ) : (
-                <ul className="space-y-1 text-[15px]">
+                <ul className="space-y-1 text-[13px]">
                   {todayPendingTasks.map((t) => (
                     <li key={t.id} className="flex items-center gap-1.5 text-zinc-700">
-                      <span className="text-amber-500 text-[14px]">•</span>
+                      <span className="text-amber-500 text-[12px]">•</span>
                       <span className="truncate">{t.t}</span>
                     </li>
                   ))}
@@ -4710,7 +4710,7 @@ export const DailyView: React.FC<DailyViewProps> = ({
             <div>
               <div className="lbl">Ghi chú tổng kết ngày (đồng bộ với Reflection hôm nay)</div>
               <textarea
-                className="inp min-h-[88px] text-[15px] resize-y"
+                className="inp min-h-[88px] text-[13px] resize-y"
                 placeholder="Hôm nay điều gì diễn ra tốt đẹp? Cần điều chỉnh gì cho ngày mai…"
                 value={store.refl[today] || ''}
                 onChange={(e) => onUpdateReflection(today, e.target.value)}

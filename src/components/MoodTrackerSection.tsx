@@ -270,7 +270,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
     return (
       <div className="mt-2 p-3 rounded-xl bg-[#EEF2F6]/85 dark:bg-[#2A323D] border border-[#E2E5EA] dark:border-[#333B47] space-y-2">
         <div className="flex items-center justify-between gap-2">
-          <span className="text-[13.5px] font-semibold uppercase tracking-wider text-[#526071] dark:text-[#A0AEC0]">
+          <span className="text-[11.5px] font-semibold uppercase tracking-wider text-[#526071] dark:text-[#A0AEC0]">
             {editingOptionId ? 'Sửa mục Mood' : 'Thêm mục mới vào Mood'}
           </span>
           <button
@@ -286,7 +286,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
           <input
             autoFocus
             type="text"
-            className="inp !py-1.5 !px-3 !text-[15px] flex-1 min-w-[160px]"
+            className="inp !py-1.5 !px-3 !text-[13px] flex-1 min-w-[160px]"
             placeholder="Tên cảm xúc / mức độ (vd: Bình an, Tập trung…)"
             value={optLabel}
             onChange={(e) => setOptLabel(e.target.value)}
@@ -300,7 +300,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
             }}
           />
           <select
-            className="inp !w-auto !py-1.5 !px-2.5 !text-[14.5px]"
+            className="inp !w-auto !py-1.5 !px-2.5 !text-[12.5px]"
             value={optEffect}
             onChange={(e) => setOptEffect(e.target.value as LegendEffect)}
             title="Điểm số (tùy chọn)"
@@ -353,17 +353,17 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
             }}
             maxLength={7}
             placeholder="#A7F3D0"
-            className="inp !w-24 !py-1 !px-2 !text-[13.5px] font-mono uppercase"
+            className="inp !w-24 !py-1 !px-2 !text-[11.5px] font-mono uppercase"
           />
           <div className="flex items-center gap-1.5 ml-auto">
-            <button type="button" onClick={closeForm} className="btn !py-1 !px-3 !text-[14px]">
+            <button type="button" onClick={closeForm} className="btn !py-1 !px-3 !text-[12px]">
               Hủy
             </button>
             <button
               type="button"
               onClick={handleSaveOption}
               disabled={!optLabel.trim()}
-              className="btn-p !py-1 !px-3.5 !text-[14px]"
+              className="btn-p !py-1 !px-3.5 !text-[12px]"
             >
               Lưu
             </button>
@@ -391,7 +391,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
           }}
         />
         <div className="flex items-center justify-between gap-2">
-          <span className="text-[16px] font-semibold text-[#1F2937] dark:text-[#F3F4F6] leading-snug">
+          <span className="text-[13.5px] font-semibold text-[#1F2937] dark:text-[#F3F4F6] leading-snug">
             Hôm nay của bạn mang màu gì?
           </span>
           <div className="flex items-center gap-1 shrink-0">
@@ -441,7 +441,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
                     type="button"
                     onClick={() => handleToggleOption(item)}
                     title={displayLabel}
-                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[15px] font-medium transition cursor-pointer border ${
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[13px] font-medium transition cursor-pointer border ${
                       isSelected
                         ? 'border-[#6488B4] ring-1 ring-[#6488B4]/50 font-semibold shadow-xs'
                         : 'border-black/10 hover:border-[#6488B4]/70'
@@ -524,7 +524,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
               );
             })
           ) : (
-            <span className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0]">
+            <span className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0]">
               Chưa có mục Mood nào
             </span>
           )}
@@ -549,17 +549,17 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
         />
         <div className="flex flex-wrap items-center gap-2.5">
           <div className="flex items-center gap-2 flex-wrap shrink-0">
-            <span className="text-[16px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
+            <span className="text-[13.5px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
               Hôm nay của bạn mang màu gì?
             </span>
-            <span className="text-[14px] text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-nowrap">
+            <span className="text-[12px] text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-nowrap">
               ({activeDate === today ? `Hôm nay ${dm(activeDate)}` : dm(activeDate)})
             </span>
             <button
               type="button"
               onClick={openAddForm}
               title="Thêm mục Mood mới"
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6] dark:bg-[#2A323D] text-[13.5px] font-medium text-[#3E5A7E] dark:text-[#9EC0E2] hover:bg-[#E6EEF7] cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6] dark:bg-[#2A323D] text-[11.5px] font-medium text-[#3E5A7E] dark:text-[#9EC0E2] hover:bg-[#E6EEF7] cursor-pointer whitespace-nowrap"
             >
               <Plus className="w-3.5 h-3.5" />
               <span>Thêm mục</span>
@@ -592,7 +592,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
                       type="button"
                       onClick={() => handleToggleOption(item)}
                       title={displayLabel}
-                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[8px] text-[15px] font-medium transition cursor-pointer border ${
+                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[8px] text-[13px] font-medium transition cursor-pointer border ${
                         isSelected
                           ? 'border-[#6488B4] ring-1 ring-[#6488B4]/50 font-semibold shadow-xs'
                           : 'border-[#E2E5EA] dark:border-[#333B47] hover:border-[#6488B4]/70'
@@ -649,7 +649,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
                 );
               })
             ) : (
-              <span className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0]">
+              <span className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0]">
                 Chưa có mục Mood nào · bấm &quot;+ Thêm mục&quot; để thêm
               </span>
             )}
@@ -658,7 +658,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
           <div className="flex items-center gap-1.5 flex-1 min-w-[180px]">
             <input
               type="text"
-              className="inp !py-1.5 !px-3 !text-[15px] flex-1 !bg-[#EEF2F6]/60 dark:!bg-[#2A323D]"
+              className="inp !py-1.5 !px-3 !text-[13px] flex-1 !bg-[#EEF2F6]/60 dark:!bg-[#2A323D]"
               placeholder={
                 selectedOptions.length > 0
                   ? `Ghi chú cho ${selectedOptions.map((x) => formatMoodLabel(x.label)).join(', ')}…`
@@ -711,7 +711,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
             >
               <ChevronLeft className="w-3.5 h-3.5" />
             </button>
-            <span className="text-[15px] font-semibold text-[#1F2937] dark:text-[#F3F4F6] px-1.5 tabular-nums">
+            <span className="text-[13px] font-semibold text-[#1F2937] dark:text-[#F3F4F6] px-1.5 tabular-nums">
               Tháng {viewMonth + 1} / {viewYear}
             </span>
             <button
@@ -737,13 +737,13 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
               setViewMonth(Number(today.slice(5, 7)) - 1);
               setViewYear(Number(today.slice(0, 4)));
             }}
-            className="text-[13.5px] font-medium px-2.5 py-1 rounded-md bg-[#EEF2F6] dark:bg-[#2A323D] text-[#3E5A7E] dark:text-[#9EC0E2] hover:bg-[#E6EEF7] cursor-pointer"
+            className="text-[11.5px] font-medium px-2.5 py-1 rounded-md bg-[#EEF2F6] dark:bg-[#2A323D] text-[#3E5A7E] dark:text-[#9EC0E2] hover:bg-[#E6EEF7] cursor-pointer"
           >
             Hôm nay
           </button>
         </div>
 
-        <div className="grid grid-cols-7 gap-1 text-center text-[13.5px] font-semibold text-[#526071] dark:text-[#A0AEC0] mb-1">
+        <div className="grid grid-cols-7 gap-1 text-center text-[11.5px] font-semibold text-[#526071] dark:text-[#A0AEC0] mb-1">
           {DN.map((d) => (
             <div key={d}>{d}</div>
           ))}
@@ -787,7 +787,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
                       }
                     : undefined
                 }
-                className={`h-8 rounded-[7px] text-[14px] font-medium tabular-nums transition cursor-pointer flex items-center justify-center ${
+                className={`h-8 rounded-[7px] text-[12px] font-medium tabular-nums transition cursor-pointer flex items-center justify-center ${
                   hasColor
                     ? 'font-semibold shadow-xs'
                     : 'bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] hover:bg-[#E6EEF7]'
@@ -811,13 +811,13 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
         <div className="flex flex-wrap items-start justify-between gap-2">
           <div>
             <div className="flex flex-wrap items-center gap-2">
-              <h2 className="text-[20px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
+              <h2 className="text-[16px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
                 Hôm nay của bạn mang màu gì?
               </h2>
               <button
                 type="button"
                 onClick={openAddForm}
-                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6] dark:bg-[#2A323D] text-[13.5px] font-medium text-[#3E5A7E] dark:text-[#9EC0E2] hover:bg-[#E6EEF7] cursor-pointer"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6] dark:bg-[#2A323D] text-[11.5px] font-medium text-[#3E5A7E] dark:text-[#9EC0E2] hover:bg-[#E6EEF7] cursor-pointer"
                 title="Thêm mục con mới vào Mood"
               >
                 <Plus className="w-3.5 h-3.5" />
@@ -827,7 +827,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
                 <button
                   type="button"
                   onClick={() => setManageMode((p) => !p)}
-                  className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border text-[13.5px] transition cursor-pointer ${
+                  className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border text-[11.5px] transition cursor-pointer ${
                     manageMode
                       ? 'border-[#B8CCE3] bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:border-[#7CA0CC]/45 dark:text-[#DCE8F5]'
                       : 'border-[#E2E5EA] dark:border-[#333B47] font-medium text-[#526071] dark:text-[#A0AEC0] hover:bg-[#EEF2F6]'
@@ -839,7 +839,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
                 </button>
               )}
             </div>
-            <p className="text-[14px] text-[#526071] dark:text-[#A0AEC0] mt-0.5 tabular-nums">
+            <p className="text-[12px] text-[#526071] dark:text-[#A0AEC0] mt-0.5 tabular-nums">
               {activeDate === today
                 ? `Hôm nay (${dmFull(activeDate)}) · Có thể chọn một hoặc nhiều mục trong cùng ngày`
                 : `Đang chọn ngày ${dmFull(activeDate)} · Bấm vào ô lịch bên trái để đổi ngày`}
@@ -849,7 +849,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
             <button
               type="button"
               onClick={handleClearDateMood}
-              className="text-[13.5px] text-[#526071] hover:text-rose-500 px-2.5 py-1 rounded-lg hover:bg-[#EEF2F6] cursor-pointer"
+              className="text-[11.5px] text-[#526071] hover:text-rose-500 px-2.5 py-1 rounded-lg hover:bg-[#EEF2F6] cursor-pointer"
             >
               Bỏ chọn ngày này
             </button>
@@ -888,10 +888,10 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
                     >
                       <Check className="w-3 h-3 stroke-[3]" />
                     </span>
-                    <span className="text-[15px] font-semibold whitespace-nowrap">{displayLabel}</span>
+                    <span className="text-[13px] font-semibold whitespace-nowrap">{displayLabel}</span>
                     {typeof item.points === 'number' && item.points !== 0 && (
                       <span
-                        className={`text-[13.5px] tabular-nums px-1.5 py-0.5 rounded bg-black/10 ${
+                        className={`text-[11.5px] tabular-nums px-1.5 py-0.5 rounded bg-black/10 ${
                           lightBg ? 'text-[#1F2937]' : 'text-white'
                         }`}
                       >
@@ -943,7 +943,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
             })}
           </div>
         ) : (
-          <div className="rounded-xl border border-dashed border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6]/60 dark:bg-[#2A323D]/60 px-3.5 py-3 text-[14.5px] text-[#526071] dark:text-[#A0AEC0]">
+          <div className="rounded-xl border border-dashed border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6]/60 dark:bg-[#2A323D]/60 px-3.5 py-3 text-[12.5px] text-[#526071] dark:text-[#A0AEC0]">
             Chưa có mục con nào trong thói quen <strong>Mood</strong>. Hãy bấm nút{' '}
             <button
               type="button"
@@ -975,7 +975,7 @@ export const MoodTrackerSection: React.FC<MoodTrackerSectionProps> = ({
             )}
             <input
               type="text"
-              className="inp !py-2 !px-3 !text-[15px] flex-1 !bg-[#EEF2F6]/65 dark:!bg-[#2A323D]"
+              className="inp !py-2 !px-3 !text-[13px] flex-1 !bg-[#EEF2F6]/65 dark:!bg-[#2A323D]"
               placeholder={
                 selectedOptions.length > 0
                   ? `Ghi chú ngắn 1 dòng cho "${selectedOptions.map((o) => formatMoodLabel(o.label)).join(', ')}" (${dm(activeDate)})…`

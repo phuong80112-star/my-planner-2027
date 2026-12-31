@@ -625,7 +625,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
             height: '22px',
             padding: '0 10px',
             borderRadius: '7px 7px 0 0',
-            fontSize: '13.5px',
+            fontSize: '11.5px',
             fontWeight: 500,
             letterSpacing: '0.02em',
             display: 'inline-flex',
@@ -804,7 +804,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                 value={meta.deadline || undefined}
                 activeYear={activeYear}
                 title="Đặt hoặc sửa hạn hoàn thành mục tiêu"
-                buttonClassName={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[13.5px] tabular-nums cursor-pointer transition shrink-0 ${
+                buttonClassName={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11.5px] tabular-nums cursor-pointer transition shrink-0 ${
                   meta.deadline
                     ? 'bg-[#E6EEF7] text-[#3E5A7E] dark:bg-[#7CA0CC]/20 dark:text-[#9EC0E2] font-medium'
                     : 'bg-[#EEF2F6]/80 dark:bg-[#2A323D]/80 text-[#526071] dark:text-[#A0AEC0] hover:text-[#1F2937]'
@@ -855,14 +855,14 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                     }))
                   }
                   title="Cộng nhanh +1 vào tiến độ số lượng"
-                  className="px-2 py-0.5 rounded-md border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6] dark:bg-[#2A323D] text-[13.5px] font-semibold text-[#1F2937] dark:text-[#E5E7EB] hover:border-[#6488B4] hover:text-[#6488B4] cursor-pointer tabular-nums leading-tight shrink-0"
+                  className="px-2 py-0.5 rounded-md border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6] dark:bg-[#2A323D] text-[11.5px] font-semibold text-[#1F2937] dark:text-[#E5E7EB] hover:border-[#6488B4] hover:text-[#6488B4] cursor-pointer tabular-nums leading-tight shrink-0"
                 >
                   +1
                 </button>
               )}
 
               {prog.isStale14d && (
-                <span className="text-[13.5px] text-[#8A94A3] shrink-0">
+                <span className="text-[11.5px] text-[#8A94A3] shrink-0">
                   14 ngày chưa chạm
                 </span>
               )}
@@ -910,7 +910,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                   textDecoration: 'underline dotted #CFC7B9',
                   textUnderlineOffset: '3px',
                 }}
-                className="text-[14px] font-semibold text-[#566170] dark:text-[#CBD5E1] tabular-nums whitespace-nowrap shrink-0"
+                className="text-[12px] font-semibold text-[#566170] dark:text-[#CBD5E1] tabular-nums whitespace-nowrap shrink-0"
               >
                 {progressRatioText}
               </span>
@@ -1191,14 +1191,14 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                             setMsEditingTitle('');
                           }
                         }}
-                        className="inp flex-1 min-w-0 !py-0.5 !px-1.5 !text-[15.5px] border-[#6488B4] bg-white dark:bg-[#21262E]"
+                        className="inp flex-1 min-w-0 !py-0.5 !px-1.5 !text-[13.5px] border-[#6488B4] bg-white dark:bg-[#21262E]"
                       />
                     ) : (
                       <button
                         type="button"
                         onClick={() => startEditMilestone(ms)}
                         title={ms.text}
-                        className={`flex-1 min-w-0 text-left text-[16px] leading-[1.45] cursor-pointer hover:opacity-80 whitespace-normal break-words ${
+                        className={`flex-1 min-w-0 text-left text-[13.5px] leading-[1.45] cursor-pointer hover:opacity-80 whitespace-normal break-words ${
                           ms.done
                             ? 'line-through font-normal text-[#8E8579] dark:text-[#94A3B8]'
                             : 'action-step-short-title font-semibold text-[#1E2530] dark:text-[#F1F5F9]'
@@ -1276,7 +1276,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                         value={ms.dueDate || undefined}
                         activeYear={activeYear}
                         title="Chọn hoặc sửa hạn ngày cho bước này"
-                        buttonClassName={`px-2 py-0.5 rounded text-[14px] font-medium tabular-nums shrink-0 cursor-pointer transition ${
+                        buttonClassName={`px-2 py-0.5 rounded text-[12px] font-medium tabular-nums shrink-0 cursor-pointer transition ${
                           ms.dueDate
                             ? 'bg-[#EEF2F6] text-[#334155] dark:bg-[#2A323D] dark:text-[#E2E8F0]'
                             : 'bg-[#EEF2F6] dark:bg-[#2A323D] text-[#334155] dark:text-[#CBD5E1] hover:opacity-85'
@@ -1326,7 +1326,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                         <span
                           key={inkStampedMs[ms.id] ? `stamp-${inkStampedMs[ms.id]}` : 'done'}
                           style={{ borderColor: accentColor, color: accentDarkText }}
-                          className={`inline-flex items-center px-2 py-0.5 rounded-full border text-[13.5px] font-semibold leading-tight whitespace-nowrap shrink-0 bg-white dark:bg-[#21262E] ${
+                          className={`inline-flex items-center px-2 py-0.5 rounded-full border text-[11.5px] font-semibold leading-tight whitespace-nowrap shrink-0 bg-white dark:bg-[#21262E] ${
                             inkStampedMs[ms.id] ? 'ink-stamp' : ''
                           }`}
                         >
@@ -1336,7 +1336,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
 
                       {pomoCount > 0 && (
                         <span
-                          className="inline-flex items-center px-2 py-0.5 rounded-[5px] bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] text-[13.5px] font-medium tabular-nums whitespace-nowrap shrink-0"
+                          className="inline-flex items-center px-2 py-0.5 rounded-[5px] bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] text-[11.5px] font-medium tabular-nums whitespace-nowrap shrink-0"
                         >
                           {pomoCount}p
                         </span>
@@ -1353,7 +1353,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                             [ms.id]: !prev[ms.id],
                           }));
                         }}
-                        className={`px-2 py-0.5 rounded text-[13.5px] cursor-pointer transition shrink-0 ${
+                        className={`px-2 py-0.5 rounded text-[11.5px] cursor-pointer transition shrink-0 ${
                           isExpanded
                             ? 'bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5]'
                             : 'bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] font-medium hover:text-[#284A70]'
@@ -1372,7 +1372,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                       className="relative mt-1.5 w-full rounded-[10px] dark:!bg-[#1A1F26] border border-[#E2E5EA] dark:border-[#333B47] px-3 py-2.5 space-y-2"
                     >
                       <div className="flex items-center justify-between gap-2">
-                        <span className="text-[13.5px] font-bold uppercase tracking-wider text-[#526071] dark:text-[#A0AEC0]">
+                        <span className="text-[11.5px] font-bold uppercase tracking-wider text-[#526071] dark:text-[#A0AEC0]">
                           Chi tiết bước
                         </span>
                         <button
@@ -1386,7 +1386,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                         </button>
                       </div>
                       {parsed.bullets.length > 0 && (
-                        <ul className="reading-measure space-y-1.5 text-[15.5px] leading-[1.6] text-[#526071] dark:text-[#CBD5E1]">
+                        <ul className="reading-measure space-y-1.5 text-[13.5px] leading-[1.6] text-[#526071] dark:text-[#CBD5E1]">
                         {parsed.bullets.map((b, bi) => {
                           const bKey = `${ms.id}:${bi}`;
                           const isBulletEditing = editingBulletKey === bKey;
@@ -1434,7 +1434,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                           return (
                             <li key={bi} className="group/bullet flex items-start gap-2 break-words">
                               <span
-                                style={{ color: accentColor, fontSize: '13.5px', opacity: 0.85 }}
+                                style={{ color: accentColor, fontSize: '11.5px', opacity: 0.85 }}
                                 className="shrink-0 leading-snug select-none"
                               >
                                 ◊
@@ -1460,7 +1460,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                                       setEditingBulletText('');
                                     }
                                   }}
-                                  className="inp flex-1 min-w-0 !py-0.5 !px-1.5 !text-[15px] bg-white dark:bg-[#181C22] border-[#6488B4]"
+                                  className="inp flex-1 min-w-0 !py-0.5 !px-1.5 !text-[13px] bg-white dark:bg-[#181C22] border-[#6488B4]"
                                 />
                               ) : (
                                 <button
@@ -1519,7 +1519,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                             setExpandedSteps((prev) => ({ ...prev, [ms.id]: false }));
                           }
                         }}
-                        className="inp w-full !py-1 !px-2 !text-[14px] bg-white/85 dark:bg-[#181C22]/70 border-[#E2E5EA] dark:border-[#333B47]"
+                        className="inp w-full !py-1 !px-2 !text-[12px] bg-white/85 dark:bg-[#181C22]/70 border-[#E2E5EA] dark:border-[#333B47]"
                       />
                     </div>
                   )}
@@ -1532,7 +1532,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
         {/* Slim Bottom Quick-add Action Step Bar */}
         <div className="relative mt-2.5 flex items-center gap-2 min-w-0 group/action-input">
           <input
-            className="inp flex-1 min-w-0 !py-1.5 !px-3 !text-[15px] bg-[#F7F5F0]/60 dark:bg-[#181C22]/60 border-[#E2E5EA] dark:border-[#333B47]"
+            className="inp flex-1 min-w-0 !py-1.5 !px-3 !text-[13px] bg-[#F7F5F0]/60 dark:bg-[#181C22]/60 border-[#E2E5EA] dark:border-[#333B47]"
             placeholder="+ Thêm bước hành động, nhấn Enter…"
             value={msInputs[y.id] || ''}
             onChange={(e) =>
@@ -1580,7 +1580,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                 bottom: openAccentPicker.bottom,
                 left: openAccentPicker.left,
               }}
-              className="z-50 w-[236px] rounded-xl border border-[#E2E5EA] dark:border-[#333B47] bg-white dark:bg-[#21262E] shadow-xl p-3 space-y-2.5 text-[14px]"
+              className="z-50 w-[236px] rounded-xl border border-[#E2E5EA] dark:border-[#333B47] bg-white dark:bg-[#21262E] shadow-xl p-3 space-y-2.5 text-[12px]"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="font-semibold text-[#182230] dark:text-[#F3F4F6]">
@@ -1596,7 +1596,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                       }));
                       setOpenAccentPicker(null);
                     }}
-                    className="text-[13.5px] text-[#526071] hover:text-[#111827] dark:hover:text-white cursor-pointer"
+                    className="text-[11.5px] text-[#526071] hover:text-[#111827] dark:hover:text-white cursor-pointer"
                   >
                     Tự động
                   </button>
@@ -1648,7 +1648,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                 bottom: openCoverPicker.bottom,
                 left: openCoverPicker.left,
               }}
-              className="z-50 w-[280px] rounded-xl border border-[#E2E5EA] dark:border-[#333B47] bg-white dark:bg-[#21262E] shadow-xl p-3 space-y-2.5 text-[14px]"
+              className="z-50 w-[280px] rounded-xl border border-[#E2E5EA] dark:border-[#333B47] bg-white dark:bg-[#21262E] shadow-xl p-3 space-y-2.5 text-[12px]"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
@@ -1661,7 +1661,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                       onUpdateYearGoalMeta(y.id, (prev) => ({ ...prev, coverImage: undefined }));
                       setOpenCoverPicker(null);
                     }}
-                    className="text-[13.5px] text-[#526071] hover:text-rose-500 cursor-pointer"
+                    className="text-[11.5px] text-[#526071] hover:text-rose-500 cursor-pointer"
                   >
                     Mặc định
                   </button>
@@ -1695,7 +1695,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                   ))}
                 </div>
               ) : (
-                <p className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0]">
+                <p className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0]">
                   Chưa có ảnh nào trong Vision Board {activeYear}.
                 </p>
               )}
@@ -1715,10 +1715,10 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                 bottom: openMenu.bottom,
                 right: openMenu.right,
               }}
-              className="z-50 w-80 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 shadow-xl p-3.5 space-y-3 text-[14px] text-zinc-700 dark:text-zinc-200"
+              className="z-50 w-80 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 shadow-xl p-3.5 space-y-3 text-[12px] text-zinc-700 dark:text-zinc-200"
             >
               <div className="flex items-center justify-between gap-2">
-                <span className="text-[13.5px] text-zinc-500">Cấp độ</span>
+                <span className="text-[11.5px] text-zinc-500">Cấp độ</span>
                 <div className="inline-flex rounded-md border border-zinc-200 dark:border-zinc-700 overflow-hidden bg-zinc-50 dark:bg-zinc-800">
                   {(['major', 'minor'] as const).map((lv) => {
                     const active = level === lv;
@@ -1743,7 +1743,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                             });
                           }
                         }}
-                        className={`px-2.5 py-0.5 text-[13.5px] cursor-pointer transition ${
+                        className={`px-2.5 py-0.5 text-[11.5px] cursor-pointer transition ${
                           active
                             ? 'bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5]'
                             : 'text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-100'
@@ -1758,7 +1758,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
 
               {isMinor && parentCandidates.length > 0 && (
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-[13.5px] text-zinc-500 shrink-0">Mục tiêu cha</span>
+                  <span className="text-[11.5px] text-zinc-500 shrink-0">Mục tiêu cha</span>
                   <select
                     value={
                       meta.parentGoalId && parentCandidates.some((p) => p.id === meta.parentGoalId)
@@ -1769,7 +1769,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                       const pid = e.target.value || undefined;
                       onUpdateYearGoalMeta(y.id, (prev) => ({ ...prev, parentGoalId: pid }));
                     }}
-                    className="inp !py-1 !px-2 !text-[13.5px] w-44 cursor-pointer"
+                    className="inp !py-1 !px-2 !text-[11.5px] w-44 cursor-pointer"
                   >
                     <option value="">↳ Độc lập</option>
                     {parentCandidates.map((p) => (
@@ -1782,14 +1782,14 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
               )}
 
               <div className="flex items-center justify-between gap-2">
-                <span className="text-[13.5px] text-zinc-500 shrink-0">Trạng thái</span>
+                <span className="text-[11.5px] text-zinc-500 shrink-0">Trạng thái</span>
                 <select
                   value={meta.status}
                   onChange={(e) => {
                     const nextStatus = e.target.value as YearGoalStatus;
                     onUpdateYearGoalMeta(y.id, (prev) => ({ ...prev, status: nextStatus }));
                   }}
-                  className="inp !py-1 !px-2 !text-[13.5px] w-44 cursor-pointer"
+                  className="inp !py-1 !px-2 !text-[11.5px] w-44 cursor-pointer"
                 >
                   {(Object.keys(STATUS_LABEL) as YearGoalStatus[]).map((st) => (
                     <option key={st} value={st}>
@@ -1800,7 +1800,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
               </div>
 
               <div className="flex items-center justify-between gap-2">
-                <span className="text-[13.5px] text-zinc-500 shrink-0">Đổi lĩnh vực</span>
+                <span className="text-[11.5px] text-zinc-500 shrink-0">Đổi lĩnh vực</span>
                 <select
                   value={getArea(store.areas, y.area).id}
                   onChange={(e) => {
@@ -1818,7 +1818,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                       }
                     });
                   }}
-                  className="inp !py-1 !px-2 !text-[13.5px] w-44 cursor-pointer"
+                  className="inp !py-1 !px-2 !text-[11.5px] w-44 cursor-pointer"
                 >
                   {store.areas.map((ar) => (
                     <option key={ar.id} value={ar.id}>
@@ -1829,7 +1829,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
               </div>
 
               <div className="flex items-center justify-between gap-2">
-                <span className="text-[13.5px] text-zinc-500 shrink-0">Hạn mục tiêu</span>
+                <span className="text-[11.5px] text-zinc-500 shrink-0">Hạn mục tiêu</span>
                 <input
                   type="date"
                   value={meta.deadline || ''}
@@ -1840,12 +1840,12 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                       deadline: nextVal,
                     }));
                   }}
-                  className="inp !py-1 !px-2 !text-[13.5px] w-44 cursor-pointer tabular-nums"
+                  className="inp !py-1 !px-2 !text-[11.5px] w-44 cursor-pointer tabular-nums"
                 />
               </div>
 
               <div className="flex items-center justify-between gap-2">
-                <span className="text-[13.5px] text-zinc-500 shrink-0">Ảnh bìa</span>
+                <span className="text-[11.5px] text-zinc-500 shrink-0">Ảnh bìa</span>
                 <button
                   type="button"
                   data-goal-cover-trigger={y.id}
@@ -1854,7 +1854,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                     setOpenMenu(null);
                     toggleCoverPicker(y.id, el);
                   }}
-                  className="inline-flex items-center justify-center gap-1.5 w-44 px-2.5 py-1 rounded-lg border border-zinc-200 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 hover:border-[#6488B4] text-[13.5px] font-medium text-zinc-700 dark:text-zinc-200 cursor-pointer transition"
+                  className="inline-flex items-center justify-center gap-1.5 w-44 px-2.5 py-1 rounded-lg border border-zinc-200 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 hover:border-[#6488B4] text-[11.5px] font-medium text-zinc-700 dark:text-zinc-200 cursor-pointer transition"
                 >
                   <ImageIcon className="w-4 h-4 text-[#6488B4]" />
                   <span>{displayCoverImg ? 'Đổi ảnh bìa' : 'Chọn ảnh bìa'}</span>
@@ -1862,9 +1862,9 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
               </div>
 
               <div className="flex items-center justify-between gap-2">
-                <span className="text-[13.5px] text-zinc-500 shrink-0">Gắn thói quen</span>
+                <span className="text-[11.5px] text-zinc-500 shrink-0">Gắn thói quen</span>
                 <select
-                  className="inp !py-1 !px-2 !text-[13.5px] w-44 cursor-pointer"
+                  className="inp !py-1 !px-2 !text-[11.5px] w-44 cursor-pointer"
                   value={meta.linkedHabitId || ''}
                   onChange={(e) => {
                     const hid = e.target.value;
@@ -1882,7 +1882,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
 
               <div className="pt-2 border-t border-zinc-200/70 dark:border-zinc-800 space-y-2">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-[13.5px] text-zinc-500">Kiểu đo</span>
+                  <span className="text-[11.5px] text-zinc-500">Kiểu đo</span>
                   <div className="inline-flex rounded-md border border-zinc-200 dark:border-zinc-700 overflow-hidden bg-zinc-50 dark:bg-zinc-800">
                     {(['checklist', 'counter', 'habit'] as TrackingMode[]).map((modeOpt) => {
                       const active = getYearTrackingMode(meta) === modeOpt;
@@ -1896,7 +1896,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                               trackingMode: modeOpt,
                             }))
                           }
-                          className={`px-2 py-0.5 text-[13.5px] cursor-pointer transition ${
+                          className={`px-2 py-0.5 text-[11.5px] cursor-pointer transition ${
                             active
                               ? 'bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5]'
                               : 'text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-100'
@@ -1911,7 +1911,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
 
                 {getYearTrackingMode(meta) === 'habit' && (
                   <div className="space-y-1">
-                    <div className="text-[13.5px] text-zinc-500">Liên kết thói quen (chọn nhiều)</div>
+                    <div className="text-[11.5px] text-zinc-500">Liên kết thói quen (chọn nhiều)</div>
                     <div className="max-h-28 overflow-y-auto space-y-0.5 pr-1">
                       {store.habits.map((h) => {
                         const curIds = getYearLinkedHabitIds(meta);
@@ -1919,7 +1919,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                         return (
                           <label
                             key={h.id}
-                            className="flex items-center gap-1.5 px-1.5 py-1 rounded hover:bg-zinc-100 dark:hover:bg-zinc-800 cursor-pointer text-[13.5px]"
+                            className="flex items-center gap-1.5 px-1.5 py-1 rounded hover:bg-zinc-100 dark:hover:bg-zinc-800 cursor-pointer text-[11.5px]"
                           >
                             <input
                               type="checkbox"
@@ -1938,7 +1938,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                               className="accent-indigo-600 cursor-pointer"
                             />
                             <span className="truncate flex-1">{h.n}</span>
-                            <span className="text-[13.5px] text-zinc-400 tabular-nums shrink-0">
+                            <span className="text-[11.5px] text-zinc-400 tabular-nums shrink-0">
                               {countDoneInYear(h, activeYear)}d
                             </span>
                           </label>
@@ -1951,7 +1951,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                 {getYearTrackingMode(meta) === 'counter' && (
                   <div className="space-y-1">
                     <div className="flex items-center justify-between">
-                      <span className="text-[13.5px] text-zinc-500">Số đo</span>
+                      <span className="text-[11.5px] text-zinc-500">Số đo</span>
                       {(meta.metricCurrent !== undefined ||
                         meta.metricTarget !== undefined ||
                         meta.metricUnit) && (
@@ -1965,7 +1965,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                               metricUnit: undefined,
                             }));
                           }}
-                          className="text-[13.5px] text-zinc-400 hover:text-rose-500 cursor-pointer"
+                          className="text-[11.5px] text-zinc-400 hover:text-rose-500 cursor-pointer"
                         >
                           Xóa số đo
                         </button>
@@ -1975,7 +1975,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                       <input
                         type="number"
                         step="any"
-                        className="inp !py-1 !px-1.5 !text-[13.5px] w-16 tabular-nums"
+                        className="inp !py-1 !px-1.5 !text-[11.5px] w-16 tabular-nums"
                         placeholder="Hiện tại"
                         value={meta.metricCurrent ?? ''}
                         onChange={(e) => {
@@ -1993,7 +1993,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                       <input
                         type="number"
                         step="any"
-                        className="inp !py-1 !px-1.5 !text-[13.5px] w-16 tabular-nums"
+                        className="inp !py-1 !px-1.5 !text-[11.5px] w-16 tabular-nums"
                         placeholder="Đích"
                         value={meta.metricTarget ?? ''}
                         onChange={(e) => {
@@ -2009,7 +2009,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                       />
                       <input
                         type="text"
-                        className="inp !py-1 !px-1.5 !text-[13.5px] flex-1 min-w-0"
+                        className="inp !py-1 !px-1.5 !text-[11.5px] flex-1 min-w-0"
                         placeholder="đơn vị"
                         value={meta.metricUnit ?? ''}
                         onChange={(e) => {
@@ -2213,16 +2213,16 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
     return (
       <div className="rounded-[14px] border border-[#E2E5EA] dark:border-[#333B47] bg-[#F7F5F0]/75 dark:bg-[#181C22]/55 p-4 space-y-3 min-w-0">
         <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[#E2E5EA]/85 dark:border-[#333B47]">
-          <span className="text-[15.5px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
+          <span className="text-[13.5px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
             Tất cả bước hành động
           </span>
-          <span className="text-[14.5px] font-medium text-[#526071] dark:text-[#A0AEC0] tabular-nums">
+          <span className="text-[12.5px] font-medium text-[#526071] dark:text-[#A0AEC0] tabular-nums">
             {doneCount}/{rows.length} hoàn thành
           </span>
         </div>
 
         {rows.length === 0 ? (
-          <p className="text-[15px] text-[#526071] dark:text-[#A0AEC0] italic py-4 text-center">
+          <p className="text-[13px] text-[#526071] dark:text-[#A0AEC0] italic py-4 text-center">
             {normalizedQuery
               ? 'Không tìm thấy bước hành động phù hợp.'
               : `Chưa có bước hành động nào trong ACTION PLAN năm ${activeYear}.`}
@@ -2279,7 +2279,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                     <div className="min-w-0 flex-1">
                       <div className="flex items-baseline gap-1.5 flex-wrap">
                         <span
-                          className={`text-[15.5px] font-medium break-words leading-snug ${
+                          className={`text-[13.5px] font-medium break-words leading-snug ${
                             ms.done
                               ? 'line-through text-[#526071] dark:text-[#A0AEC0]'
                               : 'text-[#1F2937] dark:text-[#F3F4F6]'
@@ -2288,7 +2288,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                           {ms.text}
                         </span>
                         {pomoCount > 0 && (
-                          <span className="inline-flex items-center px-2 py-0.5 rounded-[6px] bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] text-[13.5px] font-medium tabular-nums whitespace-nowrap shrink-0">
+                          <span className="inline-flex items-center px-2 py-0.5 rounded-[6px] bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] text-[11.5px] font-medium tabular-nums whitespace-nowrap shrink-0">
                             {pomoCount} phiên
                           </span>
                         )}
@@ -2303,7 +2303,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                               ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
                           }, 60);
                         }}
-                        className="mt-1 inline-flex items-center gap-1.5 text-[14px] text-[#526071] dark:text-[#A0AEC0] hover:text-[#6488B4] cursor-pointer max-w-full text-left"
+                        className="mt-1 inline-flex items-center gap-1.5 text-[12px] text-[#526071] dark:text-[#A0AEC0] hover:text-[#6488B4] cursor-pointer max-w-full text-left"
                       >
                         <AreaDot areas={store.areas} areaId={area.id} />
                         <span className="whitespace-normal break-words">{goal.t}</span>
@@ -2344,7 +2344,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                       value={ms.dueDate || undefined}
                       activeYear={activeYear}
                       title="Chọn hoặc sửa hạn ngày"
-                      buttonClassName={`px-2.5 py-0.5 rounded-full text-[14px] tabular-nums whitespace-nowrap cursor-pointer transition hover:opacity-85 ${
+                      buttonClassName={`px-2.5 py-0.5 rounded-full text-[12px] tabular-nums whitespace-nowrap cursor-pointer transition hover:opacity-85 ${
                         ms.dueDate
                           ? 'bg-[#E6EEF7] text-[#3E5A7E] dark:bg-[#7CA0CC]/20 dark:text-[#9EC0E2] font-medium'
                           : 'bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0]'
@@ -2405,18 +2405,18 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
         >
           <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-[#E2E5EA]/85 dark:border-[#333B47]">
             <div className="flex items-center gap-2.5">
-              <span className="inline-flex items-center px-3 py-0.5 rounded-full bg-[#DCE7F3] text-[#284A70] dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5] text-[15px] font-semibold tracking-wide">
+              <span className="inline-flex items-center px-3 py-0.5 rounded-full bg-[#DCE7F3] text-[#284A70] dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5] text-[13px] font-semibold tracking-wide">
                 {title}
               </span>
-              <span className="text-[14.5px] text-[#526071] dark:text-[#A0AEC0]">{subtitle}</span>
+              <span className="text-[12.5px] text-[#526071] dark:text-[#A0AEC0]">{subtitle}</span>
             </div>
-            <span className="px-3 py-0.5 rounded-full bg-[#EEF2F6] dark:bg-[#2A323D] text-[14.5px] font-semibold text-[#1F2937] dark:text-[#F3F4F6] tabular-nums">
+            <span className="px-3 py-0.5 rounded-full bg-[#EEF2F6] dark:bg-[#2A323D] text-[12.5px] font-semibold text-[#1F2937] dark:text-[#F3F4F6] tabular-nums">
               {ratioText}
             </span>
           </div>
 
           {goalsInBlock.length === 0 ? (
-            <p className="text-[14.5px] text-[#526071] dark:text-[#A0AEC0] italic py-1">
+            <p className="text-[12.5px] text-[#526071] dark:text-[#A0AEC0] italic py-1">
               {normalizedQuery
                 ? 'Không có mục tiêu khớp từ khóa trong quý này.'
                 : 'Chưa có mục tiêu nào được gán vào quý này.'}
@@ -2483,12 +2483,12 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
           <div className="relative z-[1] flex flex-wrap items-center gap-2.5">
             <h1 className="page-title editorial-masthead text-[#1E2530] dark:text-zinc-100">{activeYear}&apos;s Goals</h1>
           </div>
-          <p className="relative z-[1] text-[15px] text-[#566170] dark:text-[#A0AEC0] whitespace-normal break-words max-w-full mt-1">Tầm nhìn và mục tiêu năm — kim chỉ nam cho mọi thứ bên dưới.</p>
+          <p className="relative z-[1] text-[13px] text-[#566170] dark:text-[#A0AEC0] whitespace-normal break-words max-w-full mt-1">Tầm nhìn và mục tiêu năm — kim chỉ nam cho mọi thứ bên dưới.</p>
         </div>
         <div className="relative z-[1] flex flex-wrap items-center gap-3 max-w-full">
           <button
             type="button"
-            className="btn !text-[14.5px] font-medium whitespace-normal break-words max-w-full"
+            className="btn !text-[12.5px] font-medium whitespace-normal break-words max-w-full"
             onClick={() => setReviewOpen(true)}
           >
             Nhìn lại cả năm (Year in Review)
@@ -2643,13 +2643,13 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
             <h2 className="page-title text-xl font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
               Vision Board {activeYear}
             </h2>
-            <span className="text-[14px] text-[#526071] dark:text-[#A0AEC0] tabular-nums shrink-0">
+            <span className="text-[12px] text-[#526071] dark:text-[#A0AEC0] tabular-nums shrink-0">
               {visionForActive.filter((v) => v.img).length}/12 ảnh
             </span>
           </div>
 
           <div className="space-y-1">
-            <label className="text-[14px] font-medium text-[#526071] dark:text-[#A0AEC0]">
+            <label className="text-[12px] font-medium text-[#526071] dark:text-[#A0AEC0]">
               Từ khóa của năm {activeYear}
             </label>
             <input
@@ -2661,11 +2661,11 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
           </div>
 
           <div className="space-y-1 flex flex-col flex-1 min-h-0">
-            <label className="text-[14px] font-medium text-[#526071] dark:text-[#A0AEC0]">
+            <label className="text-[12px] font-medium text-[#526071] dark:text-[#A0AEC0]">
               Gửi mình, (lời nhắc đầu năm)
             </label>
             <textarea
-              className="vision-reflection-textarea inp !py-2 !text-[15px] font-normal resize-y min-h-[76px] flex-1 leading-relaxed"
+              className="vision-reflection-textarea inp !py-2 !text-[13px] font-normal resize-y min-h-[76px] flex-1 leading-relaxed"
               placeholder="Viết vài dòng tâm sự, lời nhắc nhở cho bản thân trong năm nay..."
               value={yearlyExtra.notes || ''}
               onChange={(e) => onUpdateYearlyNotes(e.target.value)}
@@ -2676,7 +2676,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
             <button
               type="button"
               onClick={() => setVisionOpen((prev) => !prev)}
-              className="btn !py-1.5 !px-3 !text-[14.5px] w-full text-center"
+              className="btn !py-1.5 !px-3 !text-[12.5px] w-full text-center"
             >
               {visionOpen ? 'Thu gọn Vision Board' : 'Mở rộng Vision Board'}
             </button>
@@ -2734,7 +2734,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                     ) : (
                       <div className="flex flex-col items-center justify-center w-full h-full text-[#526071] p-3 bg-[#EEF2F6]/60 dark:bg-[#2A323D]/50 hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] transition">
                         <span className="text-xl mb-1">+</span>
-                        <span className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0]">Ảnh {i + 1}</span>
+                        <span className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0]">Ảnh {i + 1}</span>
                       </div>
                     )}
 
@@ -2782,10 +2782,10 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                           <AreaDot areas={store.areas} areaId={linkedGoal.area} />
                         </div>
                         <div className="absolute inset-x-0 bottom-0 p-2 bg-gradient-to-t from-black/80 via-black/50 to-transparent text-white opacity-0 group-hover:opacity-100 transition-opacity duration-150 flex items-center justify-between gap-1">
-                          <span className="text-[13.5px] font-medium truncate">
+                          <span className="text-[11.5px] font-medium truncate">
                             🎯 {linkedGoal.t}
                           </span>
-                          <span className="text-[13.5px] bg-[#6488B4] text-white px-1.5 py-0.5 rounded shrink-0">
+                          <span className="text-[11.5px] bg-[#6488B4] text-white px-1.5 py-0.5 rounded shrink-0">
                             Xem
                           </span>
                         </div>
@@ -2793,7 +2793,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                     )}
 
                     {!linkedGoal && v.manifest && (
-                      <div className="absolute inset-x-0 bottom-0 p-1.5 bg-gradient-to-t from-black/75 to-transparent text-white text-[13.5px] font-medium truncate">
+                      <div className="absolute inset-x-0 bottom-0 p-1.5 bg-gradient-to-t from-black/75 to-transparent text-white text-[11.5px] font-medium truncate">
                         {v.manifest}
                       </div>
                     )}
@@ -2805,7 +2805,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                       e.stopPropagation();
                       onEditVision(i);
                     }}
-                    className="absolute top-1.5 right-1.5 w-7 h-7 rounded-lg bg-black/60 text-white flex items-center justify-center text-[14px] opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer hover:bg-black/80"
+                    className="absolute top-1.5 right-1.5 w-7 h-7 rounded-lg bg-black/60 text-white flex items-center justify-center text-[12px] opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer hover:bg-black/80"
                     title="Chỉnh sửa ảnh"
                     aria-label="Chỉnh sửa ảnh"
                   >
@@ -2832,7 +2832,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
               searchQuery={searchQuery}
               onChangeSearch={setSearchQuery}
               extraBadge={
-                <span className="inline-flex flex-wrap items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#EEF2F6] dark:bg-[#2A323D] text-[#3E5A7E] dark:text-[#9EC0E2] text-[15px] font-semibold tabular-nums whitespace-normal break-words leading-snug max-w-full">
+                <span className="inline-flex flex-wrap items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#EEF2F6] dark:bg-[#2A323D] text-[#3E5A7E] dark:text-[#9EC0E2] text-[13px] font-semibold tabular-nums whitespace-normal break-words leading-snug max-w-full">
                   <span>🎯 Mục tiêu năm:</span>
                   <span>
                     {summary.yearGoalDone}/{summary.yearGoalTotal} hoàn thành
@@ -2925,7 +2925,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
         renderAreaHeaderRight={(areaId) => (
           <div className="flex items-center gap-1.5 min-w-0">
             <input
-              className="inp flex-1 min-w-0 !py-1.5 !px-3 !text-[14.5px] bg-white dark:bg-[#21262E]"
+              className="inp flex-1 min-w-0 !py-1.5 !px-3 !text-[12.5px] bg-white dark:bg-[#21262E]"
               placeholder={`+ Mục tiêu ${activeYear}, Enter…`}
               value={inputs[areaId] || ''}
               onChange={(e) => setInputs((prev) => ({ ...prev, [areaId]: e.target.value }))}
@@ -2994,7 +2994,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
           return (
             <div className="min-w-0">
               {activeYs.length === 0 && pausedYs.length === 0 && (
-                <p className="text-[14.5px] text-[#526071] dark:text-[#A0AEC0] italic py-1">
+                <p className="text-[12.5px] text-[#526071] dark:text-[#A0AEC0] italic py-1">
                   {normalizedQuery && allInArea.length > 0
                     ? 'Không có mục tiêu khớp từ khóa trong lĩnh vực này.'
                     : 'Chưa có mục tiêu nào trong lĩnh vực này. Nhập tên mục tiêu ở góc trên bên phải và nhấn Enter.'}
@@ -3003,7 +3003,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
               {renderHierarchical(activeYs, 0)}
               {pausedYs.length > 0 && (
                 <div className="pt-2 mt-2 border-t border-dashed border-[#E2E5EA] dark:border-[#333B47]">
-                  <div className="text-[13.5px] font-semibold uppercase tracking-wide text-[#526071] dark:text-[#A0AEC0] mb-2">
+                  <div className="text-[11.5px] font-semibold uppercase tracking-wide text-[#526071] dark:text-[#A0AEC0] mb-2">
                     Tạm dừng ({pausedYs.length})
                   </div>
                   {renderHierarchical(pausedYs, activeMajorCount)}
@@ -3043,12 +3043,12 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
           <section className="mt-7 pt-5 pb-5 border-t border-b border-[#EAE2D4] dark:border-[#333B47]">
             <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3">
               <div className="flex items-baseline gap-2.5">
-                <h3 className="font-serif italic text-[20px] font-semibold text-[#1E2530] dark:text-[#F3F4F6] tracking-[-0.01em] m-0">
+                <h3 className="font-serif italic text-[16px] font-semibold text-[#1E2530] dark:text-[#F3F4F6] tracking-[-0.01em] m-0">
                   Wishlist
                 </h3>
                 <span
                   style={{ fontVariantNumeric: 'tabular-nums' }}
-                  className="text-[14px] text-[#566170] dark:text-[#A0AEC0]"
+                  className="text-[12px] text-[#566170] dark:text-[#A0AEC0]"
                 >
                   {unboughtWishlist.length} điều
                 </span>
@@ -3068,7 +3068,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                 }}
                 placeholder="+ Thêm điều muốn mua hoặc trải nghiệm, nhấn Enter..."
                 aria-label="Thêm điều muốn mua hoặc trải nghiệm"
-                className="w-full py-2 px-1 text-[15px] text-[#1E2530] dark:text-[#F3F4F6] placeholder:text-[#8E8579] dark:placeholder:text-[#7E8A9B] bg-transparent border-0 border-b border-dashed border-[#D6DCE4] dark:border-[#3A4352] focus:border-[#6488B4] dark:focus:border-[#7CA0CC] rounded-none outline-none transition-colors"
+                className="w-full py-2 px-1 text-[13px] text-[#1E2530] dark:text-[#F3F4F6] placeholder:text-[#8E8579] dark:placeholder:text-[#7E8A9B] bg-transparent border-0 border-b border-dashed border-[#D6DCE4] dark:border-[#3A4352] focus:border-[#6488B4] dark:focus:border-[#7CA0CC] rounded-none outline-none transition-colors"
               />
             </div>
 
@@ -3106,7 +3106,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                                 setEditingWishlistId(null);
                               }
                             }}
-                            className="w-full py-0.5 px-0 text-[15px] text-[#1E2530] dark:text-[#F3F4F6] bg-transparent border-0 border-b border-dashed border-[#6488B4] rounded-none outline-none"
+                            className="w-full py-0.5 px-0 text-[13px] text-[#1E2530] dark:text-[#F3F4F6] bg-transparent border-0 border-b border-dashed border-[#6488B4] rounded-none outline-none"
                           />
                         ) : (
                           <span
@@ -3126,7 +3126,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                               }
                             }}
                             title="Bấm để sửa"
-                            className="block text-[15px] leading-relaxed text-[#1E2530] dark:text-[#F3F4F6] break-words cursor-text"
+                            className="block text-[13px] leading-relaxed text-[#1E2530] dark:text-[#F3F4F6] break-words cursor-text"
                           >
                             {item.title}
                           </span>
@@ -3136,7 +3136,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                         <button
                           type="button"
                           onClick={() => onPushWishlistToToday?.(item)}
-                          className="text-[13.5px] text-[#566170] dark:text-[#A0AEC0] hover:text-[#284A70] dark:hover:text-[#93B4DC] bg-transparent border-0 p-0 cursor-pointer transition-colors whitespace-nowrap"
+                          className="text-[11.5px] text-[#566170] dark:text-[#A0AEC0] hover:text-[#284A70] dark:hover:text-[#93B4DC] bg-transparent border-0 p-0 cursor-pointer transition-colors whitespace-nowrap"
                         >
                           Sang hôm nay
                         </button>
@@ -3145,7 +3145,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                           onClick={() => onDeleteWishlistItem?.(item.id)}
                           aria-label={`Xóa ${item.title}`}
                           title="Xóa"
-                          className="text-[13.5px] text-[#566170] dark:text-[#A0AEC0] hover:text-rose-500 bg-transparent border-0 px-1 py-0 cursor-pointer transition-colors leading-none"
+                          className="text-[11.5px] text-[#566170] dark:text-[#A0AEC0] hover:text-rose-500 bg-transparent border-0 px-1 py-0 cursor-pointer transition-colors leading-none"
                         >
                           ×
                         </button>
@@ -3161,7 +3161,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                 <button
                   type="button"
                   onClick={() => setWishlistBoughtOpen((prev) => !prev)}
-                  className="text-[13.5px] font-medium text-[#566170] dark:text-[#A0AEC0] hover:text-[#1E2530] dark:hover:text-[#F3F4F6] bg-transparent border-0 p-0 cursor-pointer transition-colors"
+                  className="text-[11.5px] font-medium text-[#566170] dark:text-[#A0AEC0] hover:text-[#1E2530] dark:hover:text-[#F3F4F6] bg-transparent border-0 p-0 cursor-pointer transition-colors"
                 >
                   {wishlistBoughtOpen
                     ? `Thu gọn Đã có (${boughtWishlist.length})`
@@ -3182,7 +3182,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                           style={{ accentColor: '#B5ABA0' }}
                           className="w-[15px] h-[15px] shrink-0 cursor-pointer"
                         />
-                        <span className="flex-1 min-w-0 text-[15px] leading-relaxed break-words task-strike-done">
+                        <span className="flex-1 min-w-0 text-[13px] leading-relaxed break-words task-strike-done">
                           {item.title}
                         </span>
                         <button
@@ -3190,7 +3190,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
                           onClick={() => onDeleteWishlistItem?.(item.id)}
                           aria-label={`Xóa ${item.title}`}
                           title="Xóa"
-                          className="text-[13.5px] text-[#566170] dark:text-[#A0AEC0] hover:text-rose-500 bg-transparent border-0 px-1 py-0 cursor-pointer opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 max-sm:opacity-100 transition-opacity leading-none"
+                          className="text-[11.5px] text-[#566170] dark:text-[#A0AEC0] hover:text-rose-500 bg-transparent border-0 px-1 py-0 cursor-pointer opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 max-sm:opacity-100 transition-opacity leading-none"
                         >
                           ×
                         </button>
@@ -3253,13 +3253,13 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
         );
       })()}
 
-      <div className="mt-8 pt-4 pb-2 border-t border-[#E8E2D5] dark:border-[#2E3642] flex items-center justify-between text-[13.5px] text-[#A39988] select-none pointer-events-none">
+      <div className="mt-8 pt-4 pb-2 border-t border-[#E8E2D5] dark:border-[#2E3642] flex items-center justify-between text-[11.5px] text-[#A39988] select-none pointer-events-none">
         <div className="flex items-center gap-2">
           <span
             style={{
               fontFamily: '"Playfair Display", Georgia, serif',
               fontStyle: 'italic',
-              fontSize: '13.5px',
+              fontSize: '11.5px',
               letterSpacing: '0.14em',
               color: '#B8AFA2',
               marginRight: '10px',
@@ -3271,7 +3271,7 @@ export const GoalsView: React.FC<GoalsViewProps> = ({
           </span>
           <span>🌿 2027 Year Planner</span>
         </div>
-        <span className="font-serif italic text-[13.5px]">tr. 01</span>
+        <span className="font-serif italic text-[11.5px]">tr. 01</span>
       </div>
     </div>
   );

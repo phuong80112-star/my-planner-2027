@@ -95,7 +95,7 @@ export const DueDatePopover: React.FC<DueDatePopoverProps> = ({
       data-due-popover="1"
       onClick={(e) => e.stopPropagation()}
       style={{ position: 'fixed', top, bottom, left, width: `${popW}px`, zIndex: 80 }}
-      className="rounded-[12px] border border-[#E2E5EA] dark:border-[#333B47] bg-[#FFFFFF] dark:bg-[#21262E] shadow-xl p-3 space-y-2.5 text-[14.5px]"
+      className="rounded-[12px] border border-[#E2E5EA] dark:border-[#333B47] bg-[#FFFFFF] dark:bg-[#21262E] shadow-xl p-3 space-y-2.5 text-[12.5px]"
     >
       <div className="flex items-center justify-between gap-2 px-0.5">
         <span className="inline-flex items-center gap-1.5 font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
@@ -109,7 +109,7 @@ export const DueDatePopover: React.FC<DueDatePopoverProps> = ({
               onSelect(undefined);
               onClose();
             }}
-            className="inline-flex items-center gap-1 text-[13.5px] text-[#526071] dark:text-[#A0AEC0] hover:text-rose-500 cursor-pointer"
+            className="inline-flex items-center gap-1 text-[11.5px] text-[#526071] dark:text-[#A0AEC0] hover:text-rose-500 cursor-pointer"
           >
             <X className="w-3.5 h-3.5" />
             <span>Xóa hạn</span>
@@ -135,7 +135,7 @@ export const DueDatePopover: React.FC<DueDatePopoverProps> = ({
               }`}
             >
               <span>{p.label}</span>
-              <span className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0] tabular-nums">
+              <span className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0] tabular-nums">
                 {formatShortDM(p.date)}
               </span>
             </button>
@@ -152,7 +152,7 @@ export const DueDatePopover: React.FC<DueDatePopoverProps> = ({
             onSelect(nextVal);
             onClose();
           }}
-          className="inp w-full !py-1.5 !px-2.5 !text-[14px] tabular-nums cursor-pointer"
+          className="inp w-full !py-1.5 !px-2.5 !text-[12px] tabular-nums cursor-pointer"
           aria-label="Chọn ngày tùy chỉnh"
         />
       </div>

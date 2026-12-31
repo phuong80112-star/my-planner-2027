@@ -875,7 +875,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
             </h1>
           </div>
           <div className="flex flex-wrap items-center gap-3 max-w-full min-w-0">
-            <span className="text-[14.5px] leading-[1.5] text-[#566170] dark:text-[#A0AEC0] whitespace-normal break-words">
+            <span className="text-[12.5px] leading-[1.5] text-[#566170] dark:text-[#A0AEC0] whitespace-normal break-words">
               Đồng bộ 2 chiều với bảng THÓI QUEN ở trang Daily · Cảm xúc tách riêng
             </span>
             <svg
@@ -902,7 +902,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="min-w-0 flex-1">
               {sleepCorrelationInsight && (
-                <p className="habit-insight-callout text-[15.5px] leading-snug inline-block">
+                <p className="habit-insight-callout text-[13.5px] leading-snug inline-block">
                   {(() => {
                     const match = sleepCorrelationInsight.match(/([+-]?\d+\.\d+đ)/);
                     if (!match || match.index === undefined) return sleepCorrelationInsight;
@@ -984,7 +984,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
           <button
             type="button"
             onClick={() => setYear((y) => y - 1)}
-            className="px-2.5 py-1 rounded-lg text-[14px] text-[#526071] hover:bg-white dark:hover:bg-[#21262E] cursor-pointer"
+            className="px-2.5 py-1 rounded-lg text-[12px] text-[#526071] hover:bg-white dark:hover:bg-[#21262E] cursor-pointer"
             title="Năm trước"
           >
             ◀
@@ -992,7 +992,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
           <select
             value={year}
             onChange={(e) => setYear(+e.target.value)}
-            className="bg-transparent text-[14px] font-semibold px-1.5 outline-none tabular-nums cursor-pointer text-[#1F2937] dark:text-[#F3F4F6]"
+            className="bg-transparent text-[12px] font-semibold px-1.5 outline-none tabular-nums cursor-pointer text-[#1F2937] dark:text-[#F3F4F6]"
           >
             {yearsList.map((y) => (
               <option key={y} value={y}>
@@ -1003,14 +1003,14 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
           <button
             type="button"
             onClick={() => setYear((y) => y + 1)}
-            className="px-2.5 py-1 rounded-lg text-[14px] text-[#526071] hover:bg-white dark:hover:bg-[#21262E] cursor-pointer"
+            className="px-2.5 py-1 rounded-lg text-[12px] text-[#526071] hover:bg-white dark:hover:bg-[#21262E] cursor-pointer"
             title="Năm sau"
           >
             ▶
           </button>
         </div>
 
-        <span className="text-[14px] text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-nowrap shrink-0">
+        <span className="text-[12px] text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-nowrap shrink-0">
           Điểm {year}: <strong className="text-[#1F2937] dark:text-[#F3F4F6]">{totalYearHabitPoints}đ</strong> · {scoredHabits.length} thói quen
         </span>
 
@@ -1018,7 +1018,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
           <button
             type="button"
             onClick={onOpenRewards}
-            className="btn flex items-center gap-1.5 text-amber-700 dark:text-amber-300 border-amber-300/80 dark:border-amber-500/40 whitespace-nowrap !py-1.5 !px-3 !text-[14px] shrink-0"
+            className="btn flex items-center gap-1.5 text-amber-700 dark:text-amber-300 border-amber-300/80 dark:border-amber-500/40 whitespace-nowrap !py-1.5 !px-3 !text-[12px] shrink-0"
             title="Phần thưởng tự chọn"
           >
             <Gift className="w-4 h-4" />
@@ -1030,7 +1030,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
           <select
             value={newHabitArea}
             onChange={(e) => setNewHabitArea(e.target.value)}
-            className="inp !w-auto !py-1.5 !px-2.5 !text-[14px] shrink-0"
+            className="inp !w-auto !py-1.5 !px-2.5 !text-[12px] shrink-0"
             title="Lĩnh vực của thói quen mới"
           >
             {store.areas.map((a) => (
@@ -1040,7 +1040,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
             ))}
           </select>
           <input
-            className="inp flex-1 min-w-[150px] !py-1.5 !px-3 !text-[14px]"
+            className="inp flex-1 min-w-[150px] !py-1.5 !px-3 !text-[12px]"
             placeholder="+ Thêm thói quen mới…"
             value={newHabitName}
             onChange={(e) => setNewHabitName(e.target.value)}
@@ -1056,7 +1056,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
           />
           <button
             type="button"
-            className="btn-p whitespace-nowrap !py-1.5 !px-3.5 !text-[14px] shrink-0"
+            className="btn-p whitespace-nowrap !py-1.5 !px-3.5 !text-[12px] shrink-0"
             onClick={() => {
               const v = newHabitName.trim();
               if (v) {
@@ -1094,14 +1094,14 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
         >
           <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#E2E5EA] dark:border-[#333B47]">
             <div className="flex items-center gap-2.5">
-              <span className="text-[18px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
+              <span className="text-[15px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
                 Bảng tuần hiện tại (T2–CN)
               </span>
-              <span className="text-[14px] text-[#526071] dark:text-[#A0AEC0] tabular-nums">
+              <span className="text-[12px] text-[#526071] dark:text-[#A0AEC0] tabular-nums">
                 ({dm(currentWeekDaysList[0])} – {dm(currentWeekDaysList[6])})
               </span>
             </div>
-            <span className="text-[14px] text-[#526071] dark:text-[#A0AEC0]">
+            <span className="text-[12px] text-[#526071] dark:text-[#A0AEC0]">
               Bấm vào ô chữ nhật để chọn Hoàn thành (+1đ), Làm một nửa (+0.5đ) hoặc Nghỉ giữ streak
             </span>
           </div>
@@ -1109,16 +1109,16 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
           <div className="overflow-x-auto mt-1">
             <div className="min-w-[740px]">
               <div className="grid grid-cols-[minmax(240px,1.7fr)_78px_repeat(7,minmax(56px,1fr))] gap-2 items-center py-2.5 border-b border-[#E2E5EA] dark:border-[#333B47]">
-                <span className="habit-sticky-col text-[14px] font-semibold uppercase tracking-wider text-[#566170] dark:text-[#A0AEC0] pl-2 py-0.5">
+                <span className="habit-sticky-col text-[12px] font-semibold uppercase tracking-wider text-[#566170] dark:text-[#A0AEC0] pl-2 py-0.5">
                   Thói quen
                 </span>
-                <span className="text-[14px] font-semibold text-[#566170] dark:text-[#A0AEC0] text-right pr-1">
+                <span className="text-[12px] font-semibold text-[#566170] dark:text-[#A0AEC0] text-right pr-1">
                   Sức bền
                 </span>
                 {currentWeekDaysList.map((d, idx) => (
                   <div
                     key={d}
-                    className={`flex items-center justify-center gap-1.5 text-[14px] tabular-nums py-1 rounded-md ${
+                    className={`flex items-center justify-center gap-1.5 text-[12px] tabular-nums py-1 rounded-md ${
                       d === today
                         ? 'bg-[#E6EEF7] text-[#3E5A7E] dark:bg-[#7CA0CC]/20 dark:text-[#9EC0E2] font-semibold'
                         : 'text-[#566170] dark:text-[#A0AEC0] font-medium'
@@ -1136,7 +1136,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                             }
                           : undefined
                       }
-                      className={`text-[13.5px] ${d === today ? '' : 'opacity-85'}`}
+                      className={`text-[11.5px] ${d === today ? '' : 'opacity-85'}`}
                     >
                       {d.slice(8)}
                       {d === today && (
@@ -1212,7 +1212,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                         className="habit-sticky-col habit-name-wash flex items-center gap-2 min-w-0 pl-2 pr-2 py-1 rounded-md text-left cursor-pointer group"
                       >
                         <span className="text-base shrink-0">{getHabitIcon(h)}</span>
-                        <span className="habit-row-name text-[15.5px] leading-[1.5] font-medium text-[#1E2530] dark:text-[#F3F4F6] group-hover:text-[#6488B4] whitespace-normal break-words flex-1">
+                        <span className="habit-row-name text-[13.5px] leading-[1.5] font-medium text-[#1E2530] dark:text-[#F3F4F6] group-hover:text-[#6488B4] whitespace-normal break-words flex-1">
                           {h.n}
                         </span>
                         <span
@@ -1222,14 +1222,14 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                             borderRadius: '999px',
                             fontWeight: 600,
                           }}
-                          className="text-[13.5px] tabular-nums shrink-0 leading-tight"
+                          className="text-[11.5px] tabular-nums shrink-0 leading-tight"
                           title={`Điểm tháng ${curMonthIdx + 1}`}
                         >
                           {monthPtsRounded > 0 ? `+${monthPtsRounded}` : monthPtsRounded}
                         </span>
                       </button>
                       <span
-                        className={`text-[14.5px] text-right pr-1 tabular-nums ${
+                        className={`text-[12.5px] text-right pr-1 tabular-nums ${
                           strength >= 70
                             ? 'text-emerald-600 dark:text-emerald-400 font-semibold'
                             : 'text-[#566170] dark:text-[#A0AEC0] font-medium'
@@ -1259,7 +1259,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
 
       {/* Area Filter Bar */}
       <div className="flex flex-wrap items-center gap-2">
-        <span className="text-[14.5px] font-medium text-[#526071] dark:text-[#A0AEC0]">Lọc lĩnh vực:</span>
+        <span className="text-[12.5px] font-medium text-[#526071] dark:text-[#A0AEC0]">Lọc lĩnh vực:</span>
         <button
           type="button"
           onClick={() => {
@@ -1267,7 +1267,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
             setFocusedHabitId('all');
             setExpandedInAll({});
           }}
-          className={`px-3 py-1.5 rounded-lg text-[14.5px] border cursor-pointer transition tabular-nums ${
+          className={`px-3 py-1.5 rounded-lg text-[12.5px] border cursor-pointer transition tabular-nums ${
             areaFilter === 'all'
               ? 'border-[#B8CCE3] bg-[#DCE7F3] text-[#284A70] dark:bg-[#7CA0CC]/25 dark:border-[#7CA0CC]/45 dark:text-[#DCE8F5] font-semibold'
               : 'border-[#E2E5EA] dark:border-[#333B47] text-[#526071] dark:text-[#A0AEC0] hover:border-[#6488B4]/60'
@@ -1287,7 +1287,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                 setFocusedHabitId('all');
                 setExpandedInAll({});
               }}
-              className={`px-3 py-1.5 rounded-lg text-[14.5px] border cursor-pointer transition flex items-center gap-1.5 tabular-nums ${
+              className={`px-3 py-1.5 rounded-lg text-[12.5px] border cursor-pointer transition flex items-center gap-1.5 tabular-nums ${
                 areaFilter === a.id
                   ? 'border-[#B8CCE3] bg-[#DCE7F3] text-[#284A70] dark:bg-[#7CA0CC]/25 dark:border-[#7CA0CC]/45 dark:text-[#DCE8F5] font-semibold'
                   : 'border-[#E2E5EA] dark:border-[#333B47] text-[#526071] dark:text-[#A0AEC0] hover:border-[#6488B4]/60'
@@ -1296,7 +1296,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
               <AreaDot areas={store.areas} areaId={a.id} />
               <span>{a.ic}</span>
               <span className="hidden sm:inline">{a.n}</span>
-              <span className="text-[13.5px] opacity-85">({count})</span>
+              <span className="text-[11.5px] opacity-85">({count})</span>
             </button>
           );
         })}
@@ -1311,7 +1311,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
               setFocusedHabitId('all');
               setExpandedInAll({});
             }}
-            className={`px-3.5 py-1.5 rounded-xl text-[14.5px] transition cursor-pointer ${
+            className={`px-3.5 py-1.5 rounded-xl text-[12.5px] transition cursor-pointer ${
               focusedHabitId === 'all'
                 ? 'bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5]'
                 : 'bg-white dark:bg-[#21262E] border border-[#E2E5EA] dark:border-[#333B47] font-medium text-[#526071] dark:text-[#A0AEC0] hover:bg-[#EEF2F6]'
@@ -1334,7 +1334,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                     setFocusedHabitId(h.id);
                   }
                 }}
-                className={`px-3.5 py-1.5 rounded-xl text-[14.5px] transition flex items-center gap-1.5 cursor-pointer ${
+                className={`px-3.5 py-1.5 rounded-xl text-[12.5px] transition flex items-center gap-1.5 cursor-pointer ${
                   active
                     ? 'bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5]'
                     : 'bg-white dark:bg-[#21262E] border border-[#E2E5EA] dark:border-[#333B47] font-medium text-[#1F2937] dark:text-[#F3F4F6] hover:bg-[#EEF2F6]'
@@ -1354,7 +1354,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                   |
                 </span>
                 <span
-                  className={`tabular-nums text-[13.5px] ${
+                  className={`tabular-nums text-[11.5px] ${
                     active ? 'text-[#284A70]/90 dark:text-[#DCE8F5]/90' : 'text-[#526071] dark:text-[#A0AEC0]'
                   }`}
                 >
@@ -1369,7 +1369,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
       {/* Empty State */}
       {visibleHabits.length === 0 && (
         <div className="card text-center py-12">
-          <p className="text-[15.5px] text-[#526071] dark:text-[#A0AEC0]">
+          <p className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0]">
             {scoredHabits.length === 0
               ? 'Chưa có thói quen nào. Hãy thêm thói quen đầu tiên để bắt đầu theo dõi chuỗi ngày!'
               : 'Không có thói quen nào thuộc lĩnh vực đang lọc.'}
@@ -1455,7 +1455,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                     }
                   : undefined
               }
-              className={`px-2.5 py-1 rounded-lg text-[13.5px] font-medium border flex items-center gap-1 shrink-0 transition cursor-pointer whitespace-nowrap ${
+              className={`px-2.5 py-1 rounded-lg text-[11.5px] font-medium border flex items-center gap-1 shrink-0 transition cursor-pointer whitespace-nowrap ${
                 isTodayMatchedBrush
                   ? 'shadow-sm'
                   : 'border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 hover:bg-zinc-50 dark:hover:bg-zinc-800'
@@ -1492,14 +1492,14 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                     <span className="w-6 h-6 rounded-md bg-zinc-100 dark:bg-zinc-800 flex items-center justify-center text-sm shrink-0">
                       {icon}
                     </span>
-                    <span className="habit-row-name font-semibold text-[15.5px] leading-[1.5] text-[#1E2530] dark:text-zinc-100 whitespace-normal break-words">
+                    <span className="habit-row-name font-semibold text-[13.5px] leading-[1.5] text-[#1E2530] dark:text-zinc-100 whitespace-normal break-words">
                       {!isMoodHabit(habit) && (
                         <span
                           aria-hidden="true"
                           style={{
                             fontFamily: '"Playfair Display", Georgia, serif',
                             fontStyle: 'italic',
-                            fontSize: '13.5px',
+                            fontSize: '11.5px',
                             color: '#8E8579',
                             width: '20px',
                             display: 'inline-block',
@@ -1526,7 +1526,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                     >
                       |
                     </span>
-                    <span className="text-[14px] font-medium text-teal-600 dark:text-teal-400 tabular-nums whitespace-nowrap shrink-0">
+                    <span className="text-[12px] font-medium text-teal-600 dark:text-teal-400 tabular-nums whitespace-nowrap shrink-0">
                       {strength}%
                     </span>
                   </span>
@@ -1574,7 +1574,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                             }
                           : undefined
                       }
-                      className={`px-2 py-1 rounded-md text-[13.5px] font-medium border flex items-center gap-1 shrink-0 transition cursor-pointer whitespace-nowrap ${
+                      className={`px-2 py-1 rounded-md text-[11.5px] font-medium border flex items-center gap-1 shrink-0 transition cursor-pointer whitespace-nowrap ${
                         isTodayMatchedBrush
                           ? 'shadow-sm'
                           : 'border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 hover:bg-zinc-50 dark:hover:bg-zinc-800'
@@ -1586,7 +1586,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                     <button
                       type="button"
                       onClick={toggleCardExpand}
-                      className="px-2 py-1 rounded-md border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-[13.5px] text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-zinc-50 dark:hover:bg-zinc-800 flex items-center gap-1 cursor-pointer whitespace-nowrap"
+                      className="px-2 py-1 rounded-md border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-[11.5px] text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-zinc-50 dark:hover:bg-zinc-800 flex items-center gap-1 cursor-pointer whitespace-nowrap"
                       title="Mở rộng toàn bộ lưới năm"
                     >
                       <span>Mở</span>
@@ -1689,14 +1689,14 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                   </div>
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
-                      <h2 className="habit-row-name text-[16px] leading-[1.45] font-semibold text-[#1E2530] dark:text-zinc-100 break-words max-w-[340px]">
+                      <h2 className="habit-row-name text-[13.5px] leading-[1.45] font-semibold text-[#1E2530] dark:text-zinc-100 break-words max-w-[340px]">
                         {!isMoodHabit(habit) && (
                           <span
                             aria-hidden="true"
                             style={{
                               fontFamily: '"Playfair Display", Georgia, serif',
                               fontStyle: 'italic',
-                              fontSize: '13.5px',
+                              fontSize: '11.5px',
                               color: '#8E8579',
                               width: '20px',
                               display: 'inline-block',
@@ -1716,13 +1716,13 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                       {tickTodayBtn}
                     </div>
                     <div className="flex flex-wrap items-center gap-x-3 gap-y-0.5 mt-1">
-                      <p className="text-[14px] text-[#566170] dark:text-[#A0AEC0] tabular-nums">
+                      <p className="text-[12px] text-[#566170] dark:text-[#A0AEC0] tabular-nums">
                         {pointsInYear} điểm · {doneInYear} ngày năm {year}
                         {curStreak > 0 && ` · 🔥 ${curStreak} ngày`}
                         {` · Nghỉ tối đa ${restLimit}/tuần`}
                       </p>
                       <div className="flex items-center gap-1.5">
-                        <span className="text-[14px] font-medium text-[#6488B4] dark:text-[#7CA0CC] tabular-nums">
+                        <span className="text-[12px] font-medium text-[#6488B4] dark:text-[#7CA0CC] tabular-nums">
                           Sức bền: {strength}%
                         </span>
                         <div className="w-16 h-1.5 rounded-full bg-zinc-200/80 dark:bg-zinc-800 overflow-hidden">
@@ -1777,14 +1777,14 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                             }
                             onDoubleClick={() => openEditLegend(habit.id, item)}
                             title={`${item.label} (${effectTag(item)}) · Phím ${lIdx + 1} · Nhấp đúp để sửa`}
-                            className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-[13.5px] rounded-lg transition cursor-pointer whitespace-nowrap ${
+                            className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-[11.5px] rounded-lg transition cursor-pointer whitespace-nowrap ${
                               isSelected || isEditingThis
                                 ? 'bg-[#EEF2F6] dark:bg-[#2A323D] font-semibold text-[#1F2937] dark:text-[#F3F4F6] ring-1 ring-[#6488B4]/60'
                                 : 'text-[#526071] dark:text-[#A0AEC0] hover:bg-[#EEF2F6]/70 dark:hover:bg-[#2A323D]/70'
                             }`}
                           >
                             {lIdx < 5 && (
-                              <span className="text-[13.5px] font-mono opacity-65 tabular-nums">
+                              <span className="text-[11.5px] font-mono opacity-65 tabular-nums">
                                 {lIdx + 1}
                               </span>
                             )}
@@ -1795,7 +1795,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                             <span className="max-w-[160px] truncate">{item.label}</span>
                             <span
                               style={effectTag(item) === '0đ' ? { fontStyle: 'italic' } : undefined}
-                              className={`text-[13.5px] tabular-nums shrink-0 ${
+                              className={`text-[11.5px] tabular-nums shrink-0 ${
                                 isNeg
                                   ? 'text-rose-500 dark:text-rose-400 font-semibold'
                                   : 'opacity-80'
@@ -1827,7 +1827,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                       type="button"
                       onClick={() => openAddLegend(habit.id)}
                       title="Thêm nhãn chú giải"
-                      className="inline-flex items-center gap-0.5 px-2 py-1 rounded-lg text-[13.5px] text-[#526071] hover:text-[#1F2937] dark:hover:text-[#F3F4F6] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] cursor-pointer transition"
+                      className="inline-flex items-center gap-0.5 px-2 py-1 rounded-lg text-[11.5px] text-[#526071] hover:text-[#1F2937] dark:hover:text-[#F3F4F6] hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] cursor-pointer transition"
                     >
                       <Plus className="w-3.5 h-3.5" />
                     </button>
@@ -1836,14 +1836,14 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                         type="button"
                         onClick={() => onApplyLegendToAllHabits(habit)}
                         title="Áp dụng bảng màu chú giải của thói quen này cho tất cả thói quen"
-                        className="ml-auto px-2.5 py-1 rounded-lg border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6]/70 dark:bg-[#2A323D] text-[13.5px] font-medium text-[#3E5A7E] dark:text-[#9EC0E2] hover:bg-[#E6EEF7] transition cursor-pointer whitespace-nowrap"
+                        className="ml-auto px-2.5 py-1 rounded-lg border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6]/70 dark:bg-[#2A323D] text-[11.5px] font-medium text-[#3E5A7E] dark:text-[#9EC0E2] hover:bg-[#E6EEF7] transition cursor-pointer whitespace-nowrap"
                       >
                         Áp dụng cho tất cả
                       </button>
                     )}
                   </div>
                 ) : (
-                  <div className="flex items-center gap-2 text-[14px] text-[#526071]/80 dark:text-[#A0AEC0]/80">
+                  <div className="flex items-center gap-2 text-[12px] text-[#526071]/80 dark:text-[#A0AEC0]/80">
                     {activeBrushItem && (
                       <span
                         className="w-3 h-3 rounded-[3px] shrink-0 shadow-[inset_0_0_0_1px_rgba(0,0,0,0.08)]"
@@ -1860,13 +1860,13 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
               {(addingLegendFor === habit.id || editingLegend?.habitId === habit.id) && (
                 <div className="mb-3 p-3 rounded-xl bg-zinc-50 dark:bg-zinc-800/70 border border-zinc-200/80 dark:border-zinc-700 space-y-2.5">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-[13.5px] font-semibold uppercase tracking-wide text-[#526071]">
+                    <span className="text-[11.5px] font-semibold uppercase tracking-wide text-[#526071]">
                       {editingLegend?.habitId === habit.id ? 'Sửa nhãn chú giải' : 'Thêm nhãn mới'}
                     </span>
                     <button
                       type="button"
                       onClick={() => handleResetDefaultLegend(habit)}
-                      className="text-[13.5px] text-[#526071] hover:text-[#1F2937] dark:hover:text-[#F3F4F6] hover:underline underline-offset-2 cursor-pointer"
+                      className="text-[11.5px] text-[#526071] hover:text-[#1F2937] dark:hover:text-[#F3F4F6] hover:underline underline-offset-2 cursor-pointer"
                     >
                       Khôi phục mặc định
                     </button>
@@ -1874,7 +1874,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                   <div className="flex flex-wrap items-center gap-2">
                     <input
                       autoFocus
-                      className="inp !py-1.5 !px-2.5 !text-[14px] flex-1 min-w-[160px]"
+                      className="inp !py-1.5 !px-2.5 !text-[12px] flex-1 min-w-[160px]"
                       placeholder="Tên nhãn (vd: Amazing day)"
                       value={newLegendLabel}
                       onChange={(e) => setNewLegendLabel(e.target.value)}
@@ -1887,7 +1887,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                       }}
                     />
                     <select
-                      className="inp !py-1.5 !px-2.5 !text-[14px] !w-auto"
+                      className="inp !py-1.5 !px-2.5 !text-[12px] !w-auto"
                       value={newLegendEffect}
                       onChange={(e) => setNewLegendEffect(e.target.value as LegendEffect)}
                     >
@@ -1926,20 +1926,20 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                       onChange={(e) => handleLegendHexChange(e.target.value)}
                       placeholder="#F472B6"
                       maxLength={7}
-                      className="inp !py-1 !px-2 !text-[13.5px] font-mono uppercase !w-24"
+                      className="inp !py-1 !px-2 !text-[11.5px] font-mono uppercase !w-24"
                     />
                     <div className="ml-auto flex items-center gap-1.5">
                       <button
                         type="button"
                         onClick={closeLegendForm}
-                        className="btn !px-3 !py-1 !text-[14px]"
+                        className="btn !px-3 !py-1 !text-[12px]"
                       >
                         Hủy
                       </button>
                       <button
                         type="button"
                         onClick={() => handleSaveLegend(habit)}
-                        className="btn-p !px-3 !py-1 !text-[14px]"
+                        className="btn-p !px-3 !py-1 !text-[12px]"
                       >
                         Lưu
                       </button>
@@ -1976,7 +1976,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                                 <span
                                   key={dayNum}
                                   style={isPastDay ? { color: '#7D7468' } : undefined}
-                                  className="w-[32px] flex flex-col items-center justify-end text-center text-[14px] font-medium text-zinc-500 dark:text-zinc-400 tabular-nums leading-none select-none shrink-0"
+                                  className="w-[32px] flex flex-col items-center justify-end text-center text-[12px] font-medium text-zinc-500 dark:text-zinc-400 tabular-nums leading-none select-none shrink-0"
                                 >
                                   <span>{dayNum}</span>
                                   {(dayNum === 10 || dayNum === 20 || dayNum === 30) && (
@@ -2134,7 +2134,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                                       setMonthFocusByHabit((prev) => ({ ...prev, [habit.id]: mIdx }));
                                       setViewModeByHabit((prev) => ({ ...prev, [habit.id]: 'month' }));
                                     }}
-                                    className="habit-sticky-col w-[26px] h-[22px] leading-[22px] text-right text-[14px] font-semibold text-zinc-500 dark:text-zinc-400 hover:text-indigo-500 cursor-pointer shrink-0"
+                                    className="habit-sticky-col w-[26px] h-[22px] leading-[22px] text-right text-[12px] font-semibold text-zinc-500 dark:text-zinc-400 hover:text-indigo-500 cursor-pointer shrink-0"
                                   >
                                     {letter}
                                   </button>
@@ -2173,11 +2173,11 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                               [habit.id]: (focusedMonth + 11) % 12,
                             }))
                           }
-                          className="btn !px-3 !py-1.5 !text-[14px]"
+                          className="btn !px-3 !py-1.5 !text-[12px]"
                         >
                           ◀
                         </button>
-                        <span className="text-[16px] font-semibold">
+                        <span className="text-[13.5px] font-semibold">
                           {MONTH_NAMES[focusedMonth]} / {year}
                         </span>
                         <button
@@ -2188,13 +2188,13 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                               [habit.id]: (focusedMonth + 1) % 12,
                             }))
                           }
-                          className="btn !px-3 !py-1.5 !text-[14px]"
+                          className="btn !px-3 !py-1.5 !text-[12px]"
                         >
                           ▶
                         </button>
                       </div>
 
-                      <div className="grid grid-cols-7 gap-1.5 text-center text-[14px] font-medium text-zinc-500 dark:text-zinc-400 mb-2">
+                      <div className="grid grid-cols-7 gap-1.5 text-center text-[12px] font-medium text-zinc-500 dark:text-zinc-400 mb-2">
                         {DN.map((d) => (
                           <div key={d}>{d}</div>
                         ))}
@@ -2244,7 +2244,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                                     }
                                   : undefined
                               }
-                              className={`h-10 rounded-lg text-[14.5px] font-medium tabular-nums transition hover:scale-105 cursor-pointer ${
+                              className={`h-10 rounded-lg text-[12.5px] font-medium tabular-nums transition hover:scale-105 cursor-pointer ${
                                 isBouncing ? 'ink-absorb-cell tick-bounce' : ''
                               } ${
                                 matched
@@ -2277,24 +2277,24 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                     } text-center`}
                   >
                     <div className={`${isShowAllMulti ? 'p-2 rounded-lg' : 'p-2.5 rounded-xl'} bg-zinc-50 dark:bg-zinc-800/50`}>
-                      <div className="text-[13.5px] text-zinc-500">Chuỗi hiện tại</div>
-                      <div className={`${isShowAllMulti ? 'text-[15px]' : 'text-[17px]'} font-semibold tabular-nums`}>{curStreak} ngày</div>
+                      <div className="text-[11.5px] text-zinc-500">Chuỗi hiện tại</div>
+                      <div className={`${isShowAllMulti ? 'text-[13px]' : 'text-[14.5px]'} font-semibold tabular-nums`}>{curStreak} ngày</div>
                     </div>
                     <div className={`${isShowAllMulti ? 'p-2 rounded-lg' : 'p-2.5 rounded-xl'} bg-zinc-50 dark:bg-zinc-800/50`}>
-                      <div className="text-[13.5px] text-zinc-500">Kỷ lục ({year})</div>
-                      <div className={`${isShowAllMulti ? 'text-[15px]' : 'text-[17px]'} font-semibold tabular-nums`}>{bestStreak} ngày</div>
+                      <div className="text-[11.5px] text-zinc-500">Kỷ lục ({year})</div>
+                      <div className={`${isShowAllMulti ? 'text-[13px]' : 'text-[14.5px]'} font-semibold tabular-nums`}>{bestStreak} ngày</div>
                     </div>
                     <div className={`${isShowAllMulti ? 'p-2 rounded-lg' : 'p-2.5 rounded-xl'} bg-zinc-50 dark:bg-zinc-800/50`}>
-                      <div className="text-[13.5px] text-zinc-500">Tổng điểm</div>
-                      <div className={`${isShowAllMulti ? 'text-[15px]' : 'text-[17px]'} font-semibold tabular-nums`}>{pointsInYear} đ</div>
+                      <div className="text-[11.5px] text-zinc-500">Tổng điểm</div>
+                      <div className={`${isShowAllMulti ? 'text-[13px]' : 'text-[14.5px]'} font-semibold tabular-nums`}>{pointsInYear} đ</div>
                     </div>
                     <div className={`${isShowAllMulti ? 'p-2 rounded-lg' : 'p-2.5 rounded-xl'} bg-zinc-50 dark:bg-zinc-800/50`}>
-                      <div className="text-[13.5px] text-zinc-500">Tỷ lệ năm</div>
-                      <div className={`${isShowAllMulti ? 'text-[15px]' : 'text-[17px]'} font-semibold tabular-nums`}>{ratePct}%</div>
+                      <div className="text-[11.5px] text-zinc-500">Tỷ lệ năm</div>
+                      <div className={`${isShowAllMulti ? 'text-[13px]' : 'text-[14.5px]'} font-semibold tabular-nums`}>{ratePct}%</div>
                     </div>
                   </div>
 
-                  <div className="text-[13.5px] text-zinc-500 dark:text-zinc-400 mb-2">
+                  <div className="text-[11.5px] text-zinc-500 dark:text-zinc-400 mb-2">
                     {isShowAllMulti
                       ? `Tổng điểm theo tháng (${year})`
                       : `Tổng điểm hoàn thành theo từng tháng (${year}) · Bảo vệ tối đa ${restLimit} ngày nghỉ/tuần`}
@@ -2305,7 +2305,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                       const hPct = Math.round((pts / dim) * 100);
                       return (
                         <div key={mi} className="flex flex-col items-center gap-1 h-full justify-end">
-                          <span className="text-[13.5px] text-zinc-500 dark:text-zinc-400 tabular-nums leading-none">
+                          <span className="text-[11.5px] text-zinc-500 dark:text-zinc-400 tabular-nums leading-none">
                             {pts > 0 ? pts : ''}
                           </span>
                           <div className="w-full flex-1 flex items-end bg-zinc-100 dark:bg-zinc-800/60 rounded-t-md overflow-hidden">
@@ -2317,7 +2317,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                               }}
                             />
                           </div>
-                          <span className="text-[13.5px] text-zinc-500 dark:text-zinc-400">{MONTH_LETTERS[mi]}</span>
+                          <span className="text-[11.5px] text-zinc-500 dark:text-zinc-400">{MONTH_LETTERS[mi]}</span>
                         </div>
                       );
                     })}
@@ -2332,7 +2332,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
       {/* Floating Tooltip */}
       {tooltip && (
         <div
-          className="fixed z-50 pointer-events-none -translate-x-1/2 -translate-y-full px-3 py-1.5 rounded-lg bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 text-[14px] shadow-lg whitespace-nowrap flex items-center gap-1.5"
+          className="fixed z-50 pointer-events-none -translate-x-1/2 -translate-y-full px-3 py-1.5 rounded-lg bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 text-[12px] shadow-lg whitespace-nowrap flex items-center gap-1.5"
           style={{ left: tooltip.x, top: tooltip.y - 8 }}
         >
           <span
@@ -2376,7 +2376,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
 
             <div className="grid grid-cols-2 gap-2 mb-3">
               <div>
-                <div className="text-[14px] text-zinc-500 mb-1">Lĩnh vực</div>
+                <div className="text-[12px] text-zinc-500 mb-1">Lĩnh vực</div>
                 <select
                   className="inp"
                   value={editArea}
@@ -2390,7 +2390,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                 </select>
               </div>
               <div>
-                <div className="text-[14px] text-zinc-500 mb-1">Ngày nghỉ bảo vệ/tuần</div>
+                <div className="text-[12px] text-zinc-500 mb-1">Ngày nghỉ bảo vệ/tuần</div>
                 <input
                   type="number"
                   min={0}
@@ -2402,7 +2402,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
               </div>
             </div>
 
-            <div className="text-[14px] text-zinc-500 mb-1.5">Biểu tượng gợi ý</div>
+            <div className="text-[12px] text-zinc-500 mb-1.5">Biểu tượng gợi ý</div>
             <div className="flex flex-wrap gap-1.5 mb-3">
               {ICON_PRESETS.map((ic) => (
                 <button
@@ -2420,7 +2420,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
               ))}
             </div>
 
-            <div className="text-[14px] text-zinc-500 mb-1.5">Màu sắc Hoàn thành đủ (1đ)</div>
+            <div className="text-[12px] text-zinc-500 mb-1.5">Màu sắc Hoàn thành đủ (1đ)</div>
             <div className="flex flex-wrap items-center gap-2 mb-4">
               {COLOR_SWATCHES.map((c) => (
                 <button
@@ -2543,9 +2543,9 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                 width: 268,
                 transform: weeklyCellPop.placeAbove ? 'translateY(-100%)' : undefined,
               }}
-              className="z-[60] rounded-xl border border-[#E2E5EA] dark:border-[#333B47] bg-white dark:bg-[#21262E] shadow-2xl p-2 text-[14.5px]"
+              className="z-[60] rounded-xl border border-[#E2E5EA] dark:border-[#333B47] bg-white dark:bg-[#21262E] shadow-2xl p-2 text-[12.5px]"
             >
-              <div className="px-2 py-1.5 text-[14px] font-medium text-[#526071] dark:text-[#A0AEC0] border-b border-[#E2E5EA] dark:border-[#333B47] mb-1.5 whitespace-normal break-words">
+              <div className="px-2 py-1.5 text-[12px] font-medium text-[#526071] dark:text-[#A0AEC0] border-b border-[#E2E5EA] dark:border-[#333B47] mb-1.5 whitespace-normal break-words">
                 {h.n} · {dm(weeklyCellPop.date)}
               </div>
               <div className="max-h-60 overflow-y-auto space-y-0.5">
@@ -2571,7 +2571,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                         {item.label}
                       </span>
                       <span
-                        className={`text-[13.5px] tabular-nums shrink-0 ${
+                        className={`text-[11.5px] tabular-nums shrink-0 ${
                           isNeg
                             ? 'text-rose-500 dark:text-rose-400 font-semibold'
                             : 'text-[#526071] dark:text-[#A0AEC0]'
@@ -2579,7 +2579,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
                       >
                         {effectTag(item)}
                       </span>
-                      {isActive && <span className="text-[#6488B4] text-[13.5px] shrink-0">✓</span>}
+                      {isActive && <span className="text-[#6488B4] text-[11.5px] shrink-0">✓</span>}
                     </button>
                   );
                 })}
@@ -2602,7 +2602,7 @@ export const HabitTrackerView: React.FC<HabitTrackerViewProps> = ({
         aria-hidden="true"
         style={{
           textAlign: 'center',
-          fontSize: '14px',
+          fontSize: '12px',
           letterSpacing: '0.6em',
           color: '#CFC7B9',
           marginTop: '18px',

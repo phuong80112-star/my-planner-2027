@@ -131,7 +131,7 @@ export const InlineDueDateChip: React.FC<InlineDueDateChipProps> = ({
           if (next && wrapperRef.current?.contains(next)) return;
           commitDraft();
         }}
-        className="w-[74px] bg-transparent border-0 outline-none text-[13.5px] font-medium tabular-nums text-[#1E2530] dark:text-[#F3F4F6] placeholder:text-[#8E8579]"
+        className="w-[74px] bg-transparent border-0 outline-none text-[11.5px] font-medium tabular-nums text-[#1E2530] dark:text-[#F3F4F6] placeholder:text-[#8E8579]"
       />
       <span
         className="relative inline-flex items-center justify-center w-5 h-5 rounded hover:bg-[#EEF2F6] dark:hover:bg-[#2A323D] text-[#566170] dark:text-[#A0AEC0] hover:text-[#6488B4] shrink-0 cursor-pointer"

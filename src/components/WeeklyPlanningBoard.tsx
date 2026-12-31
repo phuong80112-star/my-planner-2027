@@ -1472,13 +1472,13 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
       {/* ZONE 1 (TOP): "Trọng tâm tuần" bar (flat open editorial section with indented hairline divider) */}
       <div className="flat-editorial-section relative min-h-[38px] space-y-2">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="text-[15.5px] font-semibold text-[#566170] dark:text-[#A0AEC0] whitespace-nowrap shrink-0 mr-1 inline-flex items-center">
+          <span className="text-[13.5px] font-semibold text-[#566170] dark:text-[#A0AEC0] whitespace-nowrap shrink-0 mr-1 inline-flex items-center">
             Trọng tâm tuần:
           </span>
           {(note.biggestGoal || '').trim().length > 0 && (
             <span
               title={(note.biggestGoal || '').trim()}
-              className="inline-flex items-center px-3 py-1.5 rounded-full border border-[#E2E5EA] dark:border-[#333B47] bg-[#FBF9F4] dark:bg-[#1B2027] text-[15.5px] font-medium text-[#182230] dark:text-[#E5E7EB] max-w-full"
+              className="inline-flex items-center px-3 py-1.5 rounded-full border border-[#E2E5EA] dark:border-[#333B47] bg-[#FBF9F4] dark:bg-[#1B2027] text-[13.5px] font-medium text-[#182230] dark:text-[#E5E7EB] max-w-full"
             >
               <span className="whitespace-normal break-words">{(note.biggestGoal || '').trim()}</span>
             </span>
@@ -1554,13 +1554,13 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
               }}
               className="weekly-guiding-chip inline-flex items-center px-3 py-1.5 border border-[#E2E5EA] dark:border-[#333B47] bg-[#F7F5F0] dark:bg-[#1B2027] max-w-full text-left cursor-pointer hover:brightness-[0.98] transition"
             >
-              <span className="text-[15.5px] font-medium text-[#182230] dark:text-[#E5E7EB] whitespace-normal break-words leading-snug">
+              <span className="text-[13.5px] font-medium text-[#182230] dark:text-[#E5E7EB] whitespace-normal break-words leading-snug">
                 {chip.label}
               </span>
             </button>
           ))}
           {guidingChips.length === 0 && (
-            <span className="text-[14.5px] text-[#526071]/75 dark:text-[#A0AEC0]/75">
+            <span className="text-[12.5px] text-[#526071]/75 dark:text-[#A0AEC0]/75">
               Chưa có action plan cho Tuần {safeWeek}
             </span>
           )}
@@ -1642,15 +1642,15 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                 padding: '4px 16px 4px 10px',
                 clipPath: 'polygon(0 0, 100% 0, calc(100% - 6px) 50%, 100% 100%, 0 100%)',
               }}
-              className="text-[15px] font-bold tracking-wider dark:!bg-[#2E3540] dark:!text-[#E2E8F0]"
+              className="text-[13px] font-bold tracking-wider dark:!bg-[#2E3540] dark:!text-[#E2E8F0]"
             >
               TASKS OF THE WEEK
             </h2>
-            <span className="text-[15px] font-medium text-[#6488B4] tabular-nums">
+            <span className="text-[13px] font-medium text-[#6488B4] tabular-nums">
               {userPoolEntries.length} việc chờ chia ngày
             </span>
           </div>
-          <span className="text-[14.5px] text-[#526071]/80">
+          <span className="text-[12.5px] text-[#526071]/80">
             Kéo thả thẻ việc xuống các cột T2–CN bên dưới
           </span>
         </div>
@@ -1659,7 +1659,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
         <div className="flex items-center gap-2 flex-wrap rounded-[12px] bg-[#FFFFFF] dark:bg-[#1A1F26] border border-[#E2E5EA] dark:border-[#333B47] px-3.5 py-2">
           <input
             type="text"
-            className="flex-1 min-w-[200px] bg-transparent border-0 focus:outline-none text-[15.5px] text-[#1F2937] dark:text-[#F3F4F6] placeholder:text-[#526071]/65 py-1"
+            className="flex-1 min-w-[200px] bg-transparent border-0 focus:outline-none text-[13.5px] text-[#1F2937] dark:text-[#F3F4F6] placeholder:text-[#526071]/65 py-1"
             placeholder="+ Vạch việc trong tuần, nhấn Enter..."
             value={newText}
             onChange={(e) => {
@@ -1731,7 +1731,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                         }
                       : undefined
                   }
-                  className={`group inline-flex items-center gap-2 px-3 py-2 rounded-[10px] border text-[15.5px] bg-[#FFFFFF] dark:bg-[#21262E] transition select-none max-w-full ${
+                  className={`group inline-flex items-center gap-2 px-3 py-2 rounded-[10px] border text-[13.5px] bg-[#FFFFFF] dark:bg-[#21262E] transition select-none max-w-full ${
                     isChipFlashed
                       ? ''
                       : isHighlighted
@@ -1762,7 +1762,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                     type="button"
                     onClick={() => handleCyclePriority(bucket, item)}
                     aria-label="Đổi mức ưu tiên"
-                    className={`shrink-0 rounded text-[13.5px] font-bold cursor-pointer transition ${
+                    className={`shrink-0 rounded text-[11.5px] font-bold cursor-pointer transition ${
                       q
                         ? `px-1.5 h-5 inline-flex items-center justify-center ${QUADRANT_STYLES[q].badgeCls}`
                         : 'px-1.5 h-5 inline-flex items-center justify-center bg-[#EEF2F6] text-[#526071]/70 opacity-60 hover:opacity-100'
@@ -1775,7 +1775,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                     <input
                       autoFocus
                       onFocus={(e) => e.target.select()}
-                      className="min-w-[120px] bg-transparent border-0 border-b border-[#6488B4] focus:outline-none text-[15.5px]"
+                      className="min-w-[120px] bg-transparent border-0 border-b border-[#6488B4] focus:outline-none text-[13.5px]"
                       value={editingVal}
                       onChange={(e) => setEditingVal(e.target.value)}
                       onKeyDown={(e) => {
@@ -1826,7 +1826,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                       title={item.text}
                     >
                       {formatCleanTimeLabel(item.startTime, item.endTime) && (
-                        <span className="mr-1.5 text-[14px] font-semibold text-[#6488B4] tabular-nums">
+                        <span className="mr-1.5 text-[12px] font-semibold text-[#6488B4] tabular-nums">
                           <span style={{ color: '#B9B0A2' }} className="font-normal mr-0.5">—</span>
                           {formatCleanTimeLabel(item.startTime, item.endTime)}
                         </span>
@@ -1942,7 +1942,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                   aria-expanded={false}
                   className="w-full flex items-center justify-between gap-2 text-left cursor-pointer"
                 >
-                  <span className="text-[14.5px] font-medium text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-normal break-words">
+                  <span className="text-[12.5px] font-medium text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-normal break-words">
                     {DN[idx]} {dm(dateStr)} · {doneCount}/{entries.length} xong
                   </span>
                   <ChevronRight className="w-4 h-4 text-[#8A94A3] shrink-0" />
@@ -2110,7 +2110,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                           className="flex items-center gap-1.5 min-w-0 cursor-pointer group/hdr text-left"
                         >
                           <span
-                            className={`text-[15.5px] font-semibold tabular-nums whitespace-nowrap group-hover/hdr:text-[#3B6291] transition ${
+                            className={`text-[13.5px] font-semibold tabular-nums whitespace-nowrap group-hover/hdr:text-[#3B6291] transition ${
                               isToday
                                 ? 'text-[#3B6291] dark:text-[#9EC0E2]'
                                 : 'text-[#111827] dark:text-[#F3F4F6]'
@@ -2223,7 +2223,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                             padding: '0 6px',
                             borderRadius: '4px',
                           }}
-                          className={`text-[15px] tabular-nums dark:!bg-[#1D222A] ${
+                          className={`text-[13px] tabular-nums dark:!bg-[#1D222A] ${
                             isOverloaded
                               ? 'font-semibold text-[#9A743B] dark:text-[#DFB974]'
                               : 'font-semibold text-[#526071] dark:text-[#A0AEC0]'
@@ -2315,7 +2315,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                             }, 120);
                           }}
                           placeholder={`+ Thêm việc ${DN[idx]}, Enter...`}
-                          className="weekly-day-quick-input flex-1 min-w-0 px-2.5 py-1.5 rounded-[8px] border border-[#6488B4]/70 bg-[#FFFFFF] dark:bg-[#21262E] text-[14.5px] text-[#1F2937] dark:text-[#F3F4F6] focus:outline-none focus:ring-1 focus:ring-[#6488B4]/40"
+                          className="weekly-day-quick-input flex-1 min-w-0 px-2.5 py-1.5 rounded-[8px] border border-[#6488B4]/70 bg-[#FFFFFF] dark:bg-[#21262E] text-[12.5px] text-[#1F2937] dark:text-[#F3F4F6] focus:outline-none focus:ring-1 focus:ring-[#6488B4]/40"
                         />
                         <RepeatTaskPopover
                           compact
@@ -2519,7 +2519,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                             }
                           }}
                           onBlur={() => handleDayCardCommit(bucket, item, dateStr, dailyId)}
-                          className="flex-1 min-w-0 bg-transparent border-0 border-b border-[#6488B4] focus:outline-none text-[16px] font-medium text-[#182230] dark:text-[#F3F4F6]"
+                          className="flex-1 min-w-0 bg-transparent border-0 border-b border-[#6488B4] focus:outline-none text-[13.5px] font-medium text-[#182230] dark:text-[#F3F4F6]"
                         />
                       ) : (
                         <span
@@ -2532,7 +2532,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                           style={{
                             flex: '1 1 160px',
                             minWidth: 'min(100%, 160px)',
-                            fontSize: '16px',
+                            fontSize: '13.5px',
                             lineHeight: 1.4,
                             whiteSpace: 'normal',
                             overflowWrap: 'break-word',
@@ -2556,7 +2556,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                       {cleanTime && !isEditingCard && (
                         <span
                           style={{
-                            fontSize: '14px',
+                            fontSize: '12px',
                             fontVariantNumeric: 'tabular-nums',
                             flexShrink: 0,
                             marginLeft: 'auto',
@@ -2690,7 +2690,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                           aria-hidden="true"
                           style={{
                             textAlign: 'center',
-                            fontSize: '12px',
+                            fontSize: '11px',
                             letterSpacing: '0.35em',
                             color: '#CFC7B9',
                             marginTop: '18px',
@@ -2709,7 +2709,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                       )}
 
                       {isDropTarget && (
-                        <div className="py-3 rounded-[10px] border border-dashed border-[#6488B4] text-center text-[14px] font-medium text-[#6488B4]">
+                        <div className="py-3 rounded-[10px] border border-dashed border-[#6488B4] text-center text-[12px] font-medium text-[#6488B4]">
                           Thả vào {DN[idx]}
                         </div>
                       )}
@@ -2726,7 +2726,7 @@ export const WeeklyPlanningBoard: React.FC<WeeklyPlanningBoardProps> = ({
                             }))
                           }
                           aria-expanded={isDoneExpanded}
-                          className="w-full flex items-center gap-1.5 px-2 py-1 rounded-[8px] text-[14px] font-medium text-[#526071] dark:text-[#A0AEC0] hover:bg-[#EEF2F6]/80 dark:hover:bg-[#2A323D] cursor-pointer transition"
+                          className="w-full flex items-center gap-1.5 px-2 py-1 rounded-[8px] text-[12px] font-medium text-[#526071] dark:text-[#A0AEC0] hover:bg-[#EEF2F6]/80 dark:hover:bg-[#2A323D] cursor-pointer transition"
                         >
                           {isDoneExpanded ? (
                             <ChevronDown className="w-3.5 h-3.5 shrink-0 text-[#8A94A3]" />

@@ -54,7 +54,7 @@ export const RecurringScopeBar: React.FC<RecurringScopeBarProps> = ({
       onPointerDown={(e) => e.stopPropagation()}
       onKeyDown={(e) => e.stopPropagation()}
       className={`w-full rounded-[10px] border border-[#6488B4]/35 dark:border-[#7CA0CC]/35 bg-[#FBF9F4] dark:bg-[#1E232B] shadow-xs flex flex-wrap items-center gap-1.5 ${
-        compact ? 'px-2 py-1.5 text-[13px]' : 'px-2.5 py-2 text-[13.5px]'
+        compact ? 'px-2 py-1.5 text-[11.5px]' : 'px-2.5 py-2 text-[11.5px]'
       }`}
       style={{ fontVariantNumeric: 'tabular-nums' }}
     >

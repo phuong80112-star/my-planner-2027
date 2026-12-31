@@ -99,7 +99,7 @@ export const RepeatTaskPopover: React.FC<RepeatTaskPopoverProps> = ({
         aria-expanded={open}
         title="Chọn các thứ lặp lại và số lần lặp"
         className={`inline-flex items-center gap-0.5 rounded-[7px] font-medium whitespace-nowrap cursor-pointer transition tabular-nums ${
-          compact ? 'px-1.5 py-0.5 text-[12.5px]' : 'px-2 py-1 text-[13.5px]'
+          compact ? 'px-1.5 py-0.5 text-[11px]' : 'px-2 py-1 text-[11.5px]'
         } ${
           hasRepeat
             ? 'bg-[#EEF2F6] text-[#3E5A7E] dark:bg-[#6488B4]/25 dark:text-[#9EC0E2] border border-[#6488B4]/45'
@@ -116,7 +116,7 @@ export const RepeatTaskPopover: React.FC<RepeatTaskPopoverProps> = ({
           onMouseDown={(e) => e.stopPropagation()}
         >
           <div className="space-y-1">
-            <div className="text-[12px] font-semibold text-[#526071] dark:text-[#A0AEC0]">
+            <div className="text-[11px] font-semibold text-[#526071] dark:text-[#A0AEC0]">
               Lặp vào các thứ
             </div>
             <div className="grid grid-cols-7 gap-1">
@@ -128,7 +128,7 @@ export const RepeatTaskPopover: React.FC<RepeatTaskPopoverProps> = ({
                     type="button"
                     onClick={() => toggleDay(idx)}
                     aria-pressed={active}
-                    className={`h-7 rounded-[6px] text-[12px] font-semibold cursor-pointer transition border ${
+                    className={`h-7 rounded-[6px] text-[11px] font-semibold cursor-pointer transition border ${
                       active
                         ? 'bg-[#6488B4] text-white border-[#6488B4]'
                         : 'bg-[#FBF9F4] dark:bg-[#252B35] text-[#526071] dark:text-[#CBD5E1] border-[#E2E5EA] dark:border-[#333B47] hover:border-[#6488B4]/60'
@@ -142,7 +142,7 @@ export const RepeatTaskPopover: React.FC<RepeatTaskPopoverProps> = ({
           </div>
 
           <div className="flex items-center justify-between gap-2 pt-1 border-t border-[#ECE6DA] dark:border-[#2E3642]">
-            <label className="text-[12.5px] font-medium text-[#526071] dark:text-[#CBD5E1] whitespace-nowrap">
+            <label className="text-[11px] font-medium text-[#526071] dark:text-[#CBD5E1] whitespace-nowrap">
               Số lần lặp
             </label>
             <input
@@ -155,19 +155,19 @@ export const RepeatTaskPopover: React.FC<RepeatTaskPopoverProps> = ({
                 const nextCount = Number.isFinite(raw) ? Math.max(1, Math.min(52, raw)) : 1;
                 onChange({ ...value, count: nextCount });
               }}
-              className="w-16 px-2 py-0.5 rounded-[6px] border border-[#E2E5EA] dark:border-[#333B47] bg-white dark:bg-[#21262E] text-[13px] font-medium text-[#1F2937] dark:text-[#F3F4F6] text-right tabular-nums focus:outline-none focus:border-[#6488B4]"
+              className="w-16 px-2 py-0.5 rounded-[6px] border border-[#E2E5EA] dark:border-[#333B47] bg-white dark:bg-[#21262E] text-[11.5px] font-medium text-[#1F2937] dark:text-[#F3F4F6] text-right tabular-nums focus:outline-none focus:border-[#6488B4]"
             />
           </div>
 
           {hasRepeat && (
             <div className="flex items-center justify-between gap-2 pt-0.5">
-              <span className="text-[11.5px] text-[#6488B4] tabular-nums">
+              <span className="text-[10.5px] text-[#6488B4] tabular-nums">
                 Tạo {value.days.length * value.count} buổi
               </span>
               <button
                 type="button"
                 onClick={() => onChange({ days: [], count: 1 })}
-                className="text-[11.5px] text-[#7A8494] hover:text-rose-500 cursor-pointer"
+                className="text-[10.5px] text-[#7A8494] hover:text-rose-500 cursor-pointer"
               >
                 Bỏ lặp
               </button>

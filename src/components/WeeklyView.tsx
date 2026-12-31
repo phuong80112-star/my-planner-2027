@@ -195,7 +195,7 @@ export const WeeklyView: React.FC<WeeklyViewProps> = ({
           </div>
 
           <select
-            className="inp !w-auto !py-1.5 !px-2.5 !text-[14.5px] font-medium cursor-pointer shrink-0"
+            className="inp !w-auto !py-1.5 !px-2.5 !text-[12.5px] font-medium cursor-pointer shrink-0"
             value={wm}
             onChange={(e) => onChangeWm(+e.target.value)}
             aria-label="Chọn tháng"
@@ -207,7 +207,7 @@ export const WeeklyView: React.FC<WeeklyViewProps> = ({
             ))}
           </select>
 
-          <span className="text-[14.5px] font-semibold text-[#526071] dark:text-[#A0AEC0] tabular-nums shrink-0">
+          <span className="text-[12.5px] font-semibold text-[#526071] dark:text-[#A0AEC0] tabular-nums shrink-0">
             {activeYear}
           </span>
 
@@ -215,7 +215,7 @@ export const WeeklyView: React.FC<WeeklyViewProps> = ({
             style={{
               fontFamily: '"Playfair Display", Georgia, serif',
               fontStyle: 'italic',
-              fontSize: '21px',
+              fontSize: '17px',
               lineHeight: 1,
               color: '#6488B4',
               fontVariantNumeric: 'tabular-nums',
@@ -241,7 +241,7 @@ export const WeeklyView: React.FC<WeeklyViewProps> = ({
                   key={wNum}
                   type="button"
                   onClick={() => setPlanWeek(wNum)}
-                  className={`px-3 py-1 rounded-full text-[14.5px] tabular-nums whitespace-nowrap shrink-0 transition cursor-pointer ${
+                  className={`px-3 py-1 rounded-full text-[12.5px] tabular-nums whitespace-nowrap shrink-0 transition cursor-pointer ${
                     isActive
                       ? 'bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5]'
                       : 'bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] font-medium hover:bg-[#E2E5EA]'
@@ -267,7 +267,7 @@ export const WeeklyView: React.FC<WeeklyViewProps> = ({
               border: '2px solid #B86B62',
               background: 'rgba(184, 107, 98, 0.08)',
               color: '#B86B62',
-              fontSize: '13.5px',
+              fontSize: '11.5px',
               fontWeight: 700,
               display: 'inline-flex',
               alignItems: 'center',

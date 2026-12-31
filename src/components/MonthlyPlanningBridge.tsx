@@ -64,10 +64,10 @@ export const MonthlyDensityCalendar: React.FC<MonthlyDensityCalendarProps> = ({
   return (
     <div className="card !p-4">
       <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-        <h2 className="text-[16px] font-semibold text-zinc-800 dark:text-zinc-100">
+        <h2 className="text-[13.5px] font-semibold text-zinc-800 dark:text-zinc-100">
           Mật độ hoàn thành · T{activeMonth}/{activeYear}
         </h2>
-        <div className="flex items-center gap-3 text-[13.5px] text-zinc-500 tabular-nums">
+        <div className="flex items-center gap-3 text-[11.5px] text-zinc-500 tabular-nums">
           <span className="inline-flex items-center gap-1.5">
             <span className="w-2 h-2 rounded-full bg-amber-400" /> &lt;45%
           </span>
@@ -80,7 +80,7 @@ export const MonthlyDensityCalendar: React.FC<MonthlyDensityCalendarProps> = ({
         </div>
       </div>
 
-      <div className="grid grid-cols-7 gap-1 text-center text-[13.5px] font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">
+      <div className="grid grid-cols-7 gap-1 text-center text-[11.5px] font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">
         {DN.map((dn) => (
           <div key={dn}>{dn}</div>
         ))}
@@ -99,7 +99,7 @@ export const MonthlyDensityCalendar: React.FC<MonthlyDensityCalendarProps> = ({
             <div
               key={d}
               title={titleParts.join('\n')}
-              className={`rounded-lg py-1.5 flex flex-col items-center justify-center text-[14px] tabular-nums min-h-[44px] transition-colors ${
+              className={`rounded-lg py-1.5 flex flex-col items-center justify-center text-[12px] tabular-nums min-h-[44px] transition-colors ${
                 isToday
                   ? 'border border-indigo-500 bg-indigo-50/70 dark:bg-indigo-950/40 font-semibold text-indigo-700 dark:text-indigo-200'
                   : inMonth
@@ -124,10 +124,10 @@ export const MonthlyDensityCalendar: React.FC<MonthlyDensityCalendarProps> = ({
 
       {dueEntries.length > 0 && (
         <div className="mt-3 pt-2.5 border-t border-zinc-200/60 dark:border-zinc-800 space-y-1.5">
-          <div className="text-[13.5px] font-medium text-zinc-500">Mốc hạn trong tháng</div>
+          <div className="text-[11.5px] font-medium text-zinc-500">Mốc hạn trong tháng</div>
           {dueEntries.map(([d, titles]) => (
-            <div key={d} className="text-[14.5px] text-zinc-600 dark:text-zinc-300 flex items-baseline gap-2">
-              <span className="font-mono text-[13.5px] text-amber-600 dark:text-amber-400 tabular-nums shrink-0">
+            <div key={d} className="text-[12.5px] text-zinc-600 dark:text-zinc-300 flex items-baseline gap-2">
+              <span className="font-mono text-[11.5px] text-amber-600 dark:text-amber-400 tabular-nums shrink-0">
                 {dm(d)}
               </span>
               <span className="whitespace-normal break-words">{titles.join(' · ')}</span>
@@ -207,10 +207,10 @@ export const MonthlyWeekStages: React.FC<MonthlyWeekStagesProps> = ({
   return (
     <div className="card !p-4">
       <div className="flex items-center justify-between gap-2 mb-2.5">
-        <h2 className="text-[16px] font-semibold text-zinc-800 dark:text-zinc-100">
+        <h2 className="text-[13.5px] font-semibold text-zinc-800 dark:text-zinc-100">
           Mốc các chặng tuần
         </h2>
-        <span className="text-[13.5px] text-zinc-500 tabular-nums">{realWeekCount} tuần</span>
+        <span className="text-[11.5px] text-zinc-500 tabular-nums">{realWeekCount} tuần</span>
       </div>
 
       <div className="divide-y divide-zinc-200/70 dark:divide-zinc-800">
@@ -225,7 +225,7 @@ export const MonthlyWeekStages: React.FC<MonthlyWeekStagesProps> = ({
               >
                 <div className="flex flex-wrap items-baseline gap-2 min-w-0">
                   <span
-                    className={`text-[14.5px] font-semibold shrink-0 ${
+                    className={`text-[12.5px] font-semibold shrink-0 ${
                       wk.isCurrent
                         ? 'text-indigo-600 dark:text-indigo-400'
                         : 'text-zinc-700 dark:text-zinc-200'
@@ -233,17 +233,17 @@ export const MonthlyWeekStages: React.FC<MonthlyWeekStagesProps> = ({
                   >
                     Tuần {wk.stageNum}
                   </span>
-                  <span className="text-[13.5px] text-zinc-500 tabular-nums shrink-0">
+                  <span className="text-[11.5px] text-zinc-500 tabular-nums shrink-0">
                     {dm(wk.monStr)}–{dm(wk.sunStr)}
                   </span>
                   {wk.isCurrent && (
-                    <span className="text-[13.5px] font-medium text-indigo-600 dark:text-indigo-400 shrink-0">
+                    <span className="text-[11.5px] font-medium text-indigo-600 dark:text-indigo-400 shrink-0">
                       · Hiện tại
                     </span>
                   )}
                   {!isOpen && (
                     <span
-                      className={`text-[14.5px] whitespace-normal break-words ml-1 ${
+                      className={`text-[12.5px] whitespace-normal break-words ml-1 ${
                         wk.text ? 'text-zinc-600 dark:text-zinc-300' : 'text-zinc-400 italic'
                       }`}
                     >
@@ -263,7 +263,7 @@ export const MonthlyWeekStages: React.FC<MonthlyWeekStagesProps> = ({
               {isOpen && (
                 <div className="mt-2">
                   <input
-                    className="inp !py-2 !text-[14.5px]"
+                    className="inp !py-2 !text-[12.5px]"
                     placeholder={`Mốc trọng tâm Tuần ${wk.stageNum} (${dm(wk.monStr)}–${dm(wk.sunStr)})…`}
                     value={wk.text}
                     onChange={(e) => handleChangeStage(wk.idx, e.target.value)}
@@ -347,14 +347,14 @@ export const MonthlyReviewBar: React.FC<MonthlyReviewBarProps> = ({
         className="w-full flex items-center justify-between gap-3 text-left cursor-pointer"
       >
         <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5 min-w-0">
-          <span className="text-[16px] font-semibold text-zinc-800 dark:text-zinc-100">
+          <span className="text-[13.5px] font-semibold text-zinc-800 dark:text-zinc-100">
             Tổng kết cuối tháng {activeMonth}
           </span>
-          <span className="text-[14px] text-zinc-500 tabular-nums">
+          <span className="text-[12px] text-zinc-500 tabular-nums">
             {summary.tasksDone} task xong · {summary.pomoSessions} phiên tập trung
           </span>
         </div>
-        <span className="text-[14px] text-zinc-500 inline-flex items-center gap-1 shrink-0 whitespace-nowrap">
+        <span className="text-[12px] text-zinc-500 inline-flex items-center gap-1 shrink-0 whitespace-nowrap">
           <span>{extra.reviewOpen ? 'Thu gọn' : 'Mở rộng'}</span>
           {extra.reviewOpen ? (
             <ChevronUp className="w-4 h-4" />
@@ -369,32 +369,32 @@ export const MonthlyReviewBar: React.FC<MonthlyReviewBarProps> = ({
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
             <div className="rounded-xl bg-zinc-50/70 dark:bg-zinc-800/40 px-4 py-3 flex items-center justify-between">
               <div>
-                <div className="text-[13.5px] text-zinc-500">Task hoàn thành</div>
+                <div className="text-[11.5px] text-zinc-500">Task hoàn thành</div>
                 <div className="text-2xl font-semibold tabular-nums text-zinc-800 dark:text-zinc-100">
                   {summary.tasksDone}
                 </div>
               </div>
-              <span className="text-[14px] text-emerald-600 dark:text-emerald-400 font-medium">
+              <span className="text-[12px] text-emerald-600 dark:text-emerald-400 font-medium">
                 T{activeMonth}
               </span>
             </div>
             <div className="rounded-xl bg-zinc-50/70 dark:bg-zinc-800/40 px-4 py-3 flex items-center justify-between">
               <div>
-                <div className="text-[13.5px] text-zinc-500">Phiên tập trung 25:00</div>
+                <div className="text-[11.5px] text-zinc-500">Phiên tập trung 25:00</div>
                 <div className="text-2xl font-semibold tabular-nums text-zinc-800 dark:text-zinc-100">
                   {summary.pomoSessions}
                 </div>
               </div>
-              <span className="text-[14px] text-indigo-600 dark:text-indigo-400 font-medium tabular-nums">
+              <span className="text-[12px] text-indigo-600 dark:text-indigo-400 font-medium tabular-nums">
                 {summary.pomoSessions * 25} phút
               </span>
             </div>
             <div className="rounded-xl bg-zinc-50/70 dark:bg-zinc-800/40 px-4 py-3">
-              <div className="text-[13.5px] text-zinc-500 mb-1.5">Thói quen bền bỉ nhất</div>
+              <div className="text-[11.5px] text-zinc-500 mb-1.5">Thói quen bền bỉ nhất</div>
               {summary.topHabits.length > 0 ? (
                 <div className="space-y-1">
                   {summary.topHabits.map((h) => (
-                    <div key={h.id} className="flex items-center justify-between text-[14px] gap-2">
+                    <div key={h.id} className="flex items-center justify-between text-[12px] gap-2">
                       <span className="truncate">
                         {h.icon ? `${h.icon} ` : ''}
                         {h.name}
@@ -406,19 +406,19 @@ export const MonthlyReviewBar: React.FC<MonthlyReviewBarProps> = ({
                   ))}
                 </div>
               ) : (
-                <p className="text-[14px] text-zinc-400">Chưa có thói quen.</p>
+                <p className="text-[12px] text-zinc-400">Chưa có thói quen.</p>
               )}
             </div>
           </div>
 
           {summary.unexpectedNotes.length > 0 && (
             <div className="rounded-xl border border-amber-200/70 dark:border-amber-900/50 bg-amber-50/35 dark:bg-amber-950/15 p-3.5">
-              <div className="text-[14.5px] font-semibold text-amber-800 dark:text-amber-300 mb-1.5">
+              <div className="text-[12.5px] font-semibold text-amber-800 dark:text-amber-300 mb-1.5">
                 Ghi chú phát sinh trong tháng
               </div>
               <div className="space-y-1">
                 {summary.unexpectedNotes.map((u) => (
-                  <div key={u.weekKey} className="text-[14.5px] text-zinc-700 dark:text-zinc-200">
+                  <div key={u.weekKey} className="text-[12.5px] text-zinc-700 dark:text-zinc-200">
                     <span className="font-medium text-amber-700 dark:text-amber-400 mr-1.5">
                       {u.weekLabel}:
                     </span>
@@ -431,24 +431,24 @@ export const MonthlyReviewBar: React.FC<MonthlyReviewBarProps> = ({
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <div>
-              <label className="block text-[14.5px] font-medium text-zinc-600 dark:text-zinc-300 mb-1.5">
+              <label className="block text-[12.5px] font-medium text-zinc-600 dark:text-zinc-300 mb-1.5">
                 Điều làm tốt nhất
               </label>
               <textarea
                 rows={2}
-                className="inp !text-[15px] resize-y"
+                className="inp !text-[13px] resize-y"
                 placeholder="Nhịp nào, quyết định nào đã tạo kết quả tốt tháng này…"
                 value={extra.reviewGood}
                 onChange={(e) => updateExtra((prev) => ({ ...prev, reviewGood: e.target.value }))}
               />
             </div>
             <div>
-              <label className="block text-[14.5px] font-medium text-zinc-600 dark:text-zinc-300 mb-1.5">
+              <label className="block text-[12.5px] font-medium text-zinc-600 dark:text-zinc-300 mb-1.5">
                 Điều cần bớt đi tháng sau
               </label>
               <textarea
                 rows={2}
-                className="inp !text-[15px] resize-y"
+                className="inp !text-[13px] resize-y"
                 placeholder="Việc ít giá trị, thói quen gây xao nhãng cần giảm…"
                 value={extra.reviewCut}
                 onChange={(e) => updateExtra((prev) => ({ ...prev, reviewCut: e.target.value }))}

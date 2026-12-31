@@ -226,7 +226,7 @@ const ProgressRing: React.FC<{ pct: number; color: string }> = ({ pct, color }) 
       </svg>
       <span
         style={{
-          fontSize: '11.5px',
+          fontSize: '10.5px',
           fontVariantNumeric: 'tabular-nums',
         }}
         className="absolute inset-0 flex items-center justify-center font-semibold text-[#334155] dark:text-[#CBD5E1] leading-none pointer-events-none"
@@ -874,7 +874,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                     <div className="space-y-1.5">
                       <div className="flex items-baseline gap-2 flex-wrap">
                         {showMonthTag && (
-                          <span className="inline-flex items-center px-2 py-0.5 rounded-[6px] bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] text-[13.5px] font-semibold tabular-nums whitespace-nowrap shrink-0">
+                          <span className="inline-flex items-center px-2 py-0.5 rounded-[6px] bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] text-[11.5px] font-semibold tabular-nums whitespace-nowrap shrink-0">
                             T{item.month}
                           </span>
                         )}
@@ -951,7 +951,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                           <span
                             key={stampNonce ? `stamp-${stampNonce}` : 'done'}
                             style={{ borderColor: accentColor, color: accentColor }}
-                            className={`inline-flex items-center px-2 py-0.5 rounded-full border text-[13.5px] font-semibold leading-none whitespace-nowrap shrink-0 bg-white dark:bg-[#21262E] ${
+                            className={`inline-flex items-center px-2 py-0.5 rounded-full border text-[11.5px] font-semibold leading-none whitespace-nowrap shrink-0 bg-white dark:bg-[#21262E] ${
                               stampNonce ? 'ink-stamp' : ''
                             }`}
                           >
@@ -960,7 +960,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                         )}
                         {goalPomoCount > 0 && (
                           <span
-                            className="inline-flex items-center px-2 py-0.5 rounded-[6px] bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] text-[13.5px] font-medium tabular-nums whitespace-nowrap shrink-0"
+                            className="inline-flex items-center px-2 py-0.5 rounded-[6px] bg-[#EEF2F6] dark:bg-[#2A323D] text-[#526071] dark:text-[#A0AEC0] text-[11.5px] font-medium tabular-nums whitespace-nowrap shrink-0"
                           >
                             {goalPomoCount} phiên
                           </span>
@@ -969,7 +969,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
 
                       {showBulletsBox && (
                         <div className="rounded-[8px] bg-[#F7F5F0] dark:bg-[#181C22]/80 border border-[#E2E5EA]/80 dark:border-[#333B47] p-2.5 space-y-1.5">
-                          <ul className="list-disc list-inside space-y-1 text-[15.5px] text-[#526071] dark:text-[#A0AEC0] leading-relaxed">
+                          <ul className="list-disc list-inside space-y-1 text-[13.5px] text-[#526071] dark:text-[#A0AEC0] leading-relaxed">
                             {unmatchedBullets.map((b, bi) => (
                               <li key={bi} className="break-words">
                                 {cleanDisplayTitle(b)}
@@ -991,7 +991,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                   }));
                                   handleUpdateSubtasksForItem(item, [...currentSubtasks, ...newSubtasks]);
                                 }}
-                                className="px-2.5 py-1 rounded bg-[#6488B4] text-white text-[13.5px] font-medium hover:opacity-90 transition cursor-pointer inline-flex items-center gap-1"
+                                className="px-2.5 py-1 rounded bg-[#6488B4] text-white text-[11.5px] font-medium hover:opacity-90 transition cursor-pointer inline-flex items-center gap-1"
                               >
                                 Tách thành ACTION STEPS
                               </button>
@@ -1008,14 +1008,14 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                   <ProgressRing pct={item.pct} color={accentColor} />
                   {item.kind === 'month' && (
                     <span
-                      className="text-[14px] text-[#566170] dark:text-[#A0AEC0] tabular-nums shrink-0"
+                      className="text-[12px] text-[#566170] dark:text-[#A0AEC0] tabular-nums shrink-0"
                       title={`Kiểu đo: ${TRACKING_MODE_LABELS[item.progress.mode]}`}
                     >
                       {item.progress.label}
                     </span>
                   )}
                   {item.kind === 'action' && (
-                    <span className="text-[14px] text-[#566170] dark:text-[#A0AEC0] tabular-nums shrink-0">
+                    <span className="text-[12px] text-[#566170] dark:text-[#A0AEC0] tabular-nums shrink-0">
                       {subtasks.length > 0
                         ? `${subDone}/${subtasks.length} việc`
                         : item.done
@@ -1044,7 +1044,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                             1
                           );
                         }}
-                        className="px-2 py-0.5 rounded border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6] dark:bg-[#2A323D] text-[13.5px] font-medium text-[#1F2937] dark:text-[#E5E7EB] hover:border-[#6488B4] hover:text-[#6488B4] cursor-pointer tabular-nums leading-none"
+                        className="px-2 py-0.5 rounded border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6] dark:bg-[#2A323D] text-[11.5px] font-medium text-[#1F2937] dark:text-[#E5E7EB] hover:border-[#6488B4] hover:text-[#6488B4] cursor-pointer tabular-nums leading-none"
                       >
                         +1
                       </button>
@@ -1068,7 +1068,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                       clipPath:
                         'polygon(0 0, 100% 0, 100% calc(100% - 4px), calc(100% - 4px) 100%, 0 100%)',
                     }}
-                    buttonClassName={`monthly-due-chip px-2 py-0.5 rounded-md text-[14px] tabular-nums whitespace-nowrap cursor-pointer transition ${
+                    buttonClassName={`monthly-due-chip px-2 py-0.5 rounded-md text-[12px] tabular-nums whitespace-nowrap cursor-pointer transition ${
                       item.due && dueDaysLeft !== null && dueDaysLeft <= 7 && dueDaysLeft >= 0
                         ? 'bg-amber-50 text-amber-700 dark:bg-amber-950/40 dark:text-amber-300 font-medium hover:brightness-95'
                         : item.due
@@ -1107,12 +1107,12 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                   </button>
 
                   {isMenuOpen && (
-                    <div className="absolute right-0 top-8 z-30 w-64 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 shadow-[var(--shadow-lift)] py-1.5 text-[14px]">
+                    <div className="absolute right-0 top-8 z-30 w-64 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 shadow-[var(--shadow-lift)] py-1.5 text-[12px]">
                       {item.kind === 'month' ? (
                         <>
                           {onUpdateMonthGoalTracking && (
                             <div className="px-3 py-2 space-y-2 border-b border-zinc-100 dark:border-zinc-800 mb-1">
-                              <div className="text-[13.5px] font-semibold uppercase tracking-wide text-zinc-400">
+                              <div className="text-[11.5px] font-semibold uppercase tracking-wide text-zinc-400">
                                 Kiểu đo tiến độ
                               </div>
                               <div className="inline-flex w-full rounded-md border border-zinc-200 dark:border-zinc-700 overflow-hidden bg-zinc-50 dark:bg-zinc-800">
@@ -1127,7 +1127,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                           trackingMode: modeOpt,
                                         })
                                       }
-                                      className={`flex-1 py-1.5 text-[13.5px] cursor-pointer transition ${
+                                      className={`flex-1 py-1.5 text-[11.5px] cursor-pointer transition ${
                                         active
                                           ? 'bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5]'
                                           : 'text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-100'
@@ -1145,7 +1145,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                     type="number"
                                     step="any"
                                     placeholder="Hiện tại"
-                                    className="inp !py-1 !px-2 !text-[13.5px] w-16 tabular-nums"
+                                    className="inp !py-1 !px-2 !text-[11.5px] w-16 tabular-nums"
                                     value={item.raw.metricCurrent ?? ''}
                                     onChange={(e) => {
                                       const prevVal =
@@ -1172,7 +1172,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                     type="number"
                                     step="any"
                                     placeholder="Đích"
-                                    className="inp !py-1 !px-2 !text-[13.5px] w-16 tabular-nums"
+                                    className="inp !py-1 !px-2 !text-[11.5px] w-16 tabular-nums"
                                     value={item.raw.metricTarget ?? ''}
                                     onChange={(e) => {
                                       const val =
@@ -1189,7 +1189,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                   <input
                                     type="text"
                                     placeholder="đơn vị"
-                                    className="inp !py-1 !px-2 !text-[13.5px] flex-1 min-w-0"
+                                    className="inp !py-1 !px-2 !text-[11.5px] flex-1 min-w-0"
                                     value={item.raw.metricUnit ?? ''}
                                     onChange={(e) =>
                                       onUpdateMonthGoalTracking(item.id, {
@@ -1208,7 +1208,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                     return (
                                       <label
                                         key={h.id}
-                                        className="flex items-center gap-1.5 px-1 py-0.5 rounded hover:bg-zinc-100 dark:hover:bg-zinc-800 cursor-pointer text-[13.5px]"
+                                        className="flex items-center gap-1.5 px-1 py-0.5 rounded hover:bg-zinc-100 dark:hover:bg-zinc-800 cursor-pointer text-[11.5px]"
                                       >
                                         <input
                                           type="checkbox"
@@ -1225,7 +1225,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                           className="accent-indigo-600 cursor-pointer"
                                         />
                                         <span className="truncate flex-1">{h.n}</span>
-                                        <span className="text-[13.5px] text-zinc-400 tabular-nums shrink-0">
+                                        <span className="text-[11.5px] text-zinc-400 tabular-nums shrink-0">
                                           {countDoneInYear(h, activeYear)}d
                                         </span>
                                       </label>
@@ -1298,7 +1298,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                 <span>Sửa tiêu đề</span>
                               </button>
                               <div className="px-3 py-2 space-y-1 border-b border-zinc-100 dark:border-zinc-800 mb-1">
-                                <div className="text-[13.5px] font-semibold uppercase tracking-wide text-zinc-400">
+                                <div className="text-[11.5px] font-semibold uppercase tracking-wide text-zinc-400">
                                   Đổi hạn ngày (dời tháng)
                                 </div>
                                 <input
@@ -1312,7 +1312,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                     }));
                                     setOpenMenuId(null);
                                   }}
-                                  className="inp w-full !py-1.5 !px-2 !text-[14px] tabular-nums"
+                                  className="inp w-full !py-1.5 !px-2 !text-[12px] tabular-nums"
                                 />
                               </div>
                             </>
@@ -1384,7 +1384,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                 return (
                   <div className="mt-2.5 pt-2.5 border-t border-zinc-200/70 dark:border-zinc-800 space-y-2 relative">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-[13.5px] font-bold uppercase tracking-wider text-[#526071] dark:text-[#A0AEC0]">
+                      <span className="text-[11.5px] font-bold uppercase tracking-wider text-[#526071] dark:text-[#A0AEC0]">
                         ACTION STEPS
                       </span>
                     </div>
@@ -1471,7 +1471,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                               <div className="flex items-baseline gap-1.5 min-w-0">
                                 <span
                                   style={isCurrentWeek ? { color: accentColor } : undefined}
-                                  className={`text-[13.5px] font-bold whitespace-nowrap ${
+                                  className={`text-[11.5px] font-bold whitespace-nowrap ${
                                     isCurrentWeek
                                       ? ''
                                       : colSubtasks.length > 0
@@ -1481,12 +1481,12 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                 >
                                   Tuần {wkNum}
                                 </span>
-                                <span className="text-[12px] text-[#7A8494] dark:text-[#94A3B8] tabular-nums whitespace-nowrap">
+                                <span className="text-[11px] text-[#7A8494] dark:text-[#94A3B8] tabular-nums whitespace-nowrap">
                                   {dm(monStr)}–{dm(sunStr)}
                                 </span>
                               </div>
                               {colSubtasks.length > 0 && (
-                                <span className="text-[12px] text-[#7A8494] dark:text-[#94A3B8] tabular-nums shrink-0">
+                                <span className="text-[11px] text-[#7A8494] dark:text-[#94A3B8] tabular-nums shrink-0">
                                   {colDone}/{colSubtasks.length}
                                 </span>
                               )}
@@ -1600,7 +1600,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                                 setEditingSubtaskText('');
                                               }
                                             }}
-                                            className="w-full min-w-0 bg-white dark:bg-[#21262E] border border-[#6488B4] rounded px-1 py-0.5 text-[14.5px] leading-[1.35] text-[#1E2530] dark:text-[#F3F4F6] focus:outline-none"
+                                            className="w-full min-w-0 bg-white dark:bg-[#21262E] border border-[#6488B4] rounded px-1 py-0.5 text-[12.5px] leading-[1.35] text-[#1E2530] dark:text-[#F3F4F6] focus:outline-none"
                                           />
                                         ) : (
                                           <button
@@ -1616,7 +1616,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                                 ? { color: '#8A8175', fontStyle: 'italic' }
                                                 : undefined
                                             }
-                                            className={`block w-full text-left text-[15px] leading-[1.4] break-words cursor-pointer hover:opacity-80 ${
+                                            className={`block w-full text-left text-[13px] leading-[1.4] break-words cursor-pointer hover:opacity-80 ${
                                               st.done
                                                 ? 'line-through dark:!text-[#A0AEC0]'
                                                 : 'text-[#1E2530] dark:text-[#E5E7EB]'
@@ -1634,7 +1634,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                                 activeYear={activeYear}
                                                 placeholderLabel="+ Hạn"
                                                 title="Chọn hoặc nhập hạn ngày cho bước này"
-                                                buttonClassName="px-1 py-0 rounded text-[11.5px] tabular-nums shrink-0 cursor-pointer bg-[#E6EEF7] text-[#3E5A7E] dark:bg-[#7CA0CC]/20 dark:text-[#9EC0E2] font-medium"
+                                                buttonClassName="px-1 py-0 rounded text-[10.5px] tabular-nums shrink-0 cursor-pointer bg-[#E6EEF7] text-[#3E5A7E] dark:bg-[#7CA0CC]/20 dark:text-[#9EC0E2] font-medium"
                                                 onChange={(nextDue) => {
                                                   const next = subtasks.map((x) =>
                                                     x.id === st.id ? { ...x, due: nextDue } : x
@@ -1645,14 +1645,14 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                             )}
                                             {stepStat && stepStat.total > 1 && (
                                               <span
-                                                style={{ fontSize: '11.5px', fontVariantNumeric: 'tabular-nums' }}
+                                                style={{ fontSize: '10.5px', fontVariantNumeric: 'tabular-nums' }}
                                                 className="text-[#566170] dark:text-[#A0AEC0] whitespace-nowrap"
                                               >
                                                 {stepStat.done}/{stepStat.total} task
                                               </span>
                                             )}
                                             {stepPomoCount > 0 && (
-                                              <span className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-nowrap">
+                                              <span className="text-[10.5px] text-[#526071] dark:text-[#A0AEC0] tabular-nums whitespace-nowrap">
                                                 {stepPomoCount} phiên
                                               </span>
                                             )}
@@ -1681,7 +1681,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                           }}
                                           title="Xóa việc"
                                           aria-label="Xóa việc"
-                                          className="text-[#526071] hover:text-rose-500 px-0.5 cursor-pointer font-bold text-[14px] leading-none"
+                                          className="text-[#526071] hover:text-rose-500 px-0.5 cursor-pointer font-bold text-[12px] leading-none"
                                         >
                                           ×
                                         </button>
@@ -1694,7 +1694,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
 
                             <input
                               type="text"
-                              className="mt-auto inp w-full !py-1 !px-2 !text-[14px] bg-white dark:bg-[#21262E] border-[#E2E5EA] dark:border-[#333B47] placeholder:text-[#7A8494]/80"
+                              className="mt-auto inp w-full !py-1 !px-2 !text-[12px] bg-white dark:bg-[#21262E] border-[#E2E5EA] dark:border-[#333B47] placeholder:text-[#7A8494]/80"
                               placeholder="+ Thêm việc, Enter..."
                               value={stepInputs[inputKey] || ''}
                               onChange={(e) => {
@@ -1752,7 +1752,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
               borderRadius: '0 0 13px 13px',
               fontFamily: '"Playfair Display", Georgia, serif',
               fontStyle: 'italic',
-              fontSize: '14px',
+              fontSize: '12px',
               color: '#7D6A52',
             }}
             className="text-center dark:!bg-[#2C261E] dark:!text-[#C7B398]"
@@ -1819,7 +1819,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
               style={{
                 fontFamily: '"Playfair Display", Georgia, serif',
                 fontStyle: 'italic',
-                fontSize: '24px',
+                fontSize: '20px',
                 lineHeight: 1,
                 color: '#4A353D',
                 fontVariantNumeric: 'tabular-nums',
@@ -1830,7 +1830,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
             </span>
             <span
               style={{
-                fontSize: '13.5px',
+                fontSize: '11.5px',
                 letterSpacing: '0.08em',
                 color: '#6E505B',
                 marginTop: '2px',
@@ -1853,13 +1853,13 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
             </h1>
           </div>
 
-          <span className="text-[14.5px] font-semibold text-[#526071] dark:text-[#A0AEC0] tabular-nums shrink-0">
+          <span className="text-[12.5px] font-semibold text-[#526071] dark:text-[#A0AEC0] tabular-nums shrink-0">
             {activeYear}
           </span>
         </div>
 
         {/* Right concise 1-line summary */}
-        <div className="relative z-[1] text-[14.5px] text-zinc-500 tabular-nums flex flex-wrap items-center gap-2 shrink-0">
+        <div className="relative z-[1] text-[12.5px] text-zinc-500 tabular-nums flex flex-wrap items-center gap-2 shrink-0">
           <span>
             Tiến độ năm <b className="text-zinc-800 dark:text-zinc-100">{yearProg}%</b>
           </span>
@@ -1887,7 +1887,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
               <button
                 type="button"
                 onClick={() => setFilterArea('all')}
-                className={`px-3.5 py-1 rounded-full text-[14.5px] whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+                className={`px-3.5 py-1 rounded-full text-[12.5px] whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
                   activeArea === 'all'
                     ? 'bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5]'
                     : 'font-medium text-[#526071] dark:text-[#A0AEC0] bg-[#EEF2F6] dark:bg-[#2A323D] hover:bg-[#E2E8F0] dark:hover:bg-[#364152]'
@@ -1902,7 +1902,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                     key={a.id}
                     type="button"
                     onClick={() => setFilterArea(a.id)}
-                    className={`inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[14.5px] whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+                    className={`inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[12.5px] whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
                       isSelected
                         ? 'bg-[#DCE7F3] text-[#284A70] font-semibold dark:bg-[#7CA0CC]/25 dark:text-[#DCE8F5]'
                         : 'font-medium text-[#526071] dark:text-[#A0AEC0] bg-[#EEF2F6] dark:bg-[#2A323D] hover:bg-[#E2E8F0] dark:hover:bg-[#364152]'
@@ -1918,14 +1918,14 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
 
           {/* Gentle overdue action strip (no stressful red warning) */}
           {overdueStats.total > 0 && (
-            <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl border border-zinc-200/80 dark:border-zinc-800 bg-zinc-50/70 dark:bg-zinc-900/50 text-[14.5px] text-zinc-600 dark:text-zinc-300">
+            <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl border border-zinc-200/80 dark:border-zinc-800 bg-zinc-50/70 dark:bg-zinc-900/50 text-[12.5px] text-zinc-600 dark:text-zinc-300">
               <span>
                 Còn <b className="tabular-nums text-zinc-800 dark:text-zinc-100">{overdueStats.total}</b> việc dở dang cần tiếp tục trong tháng {activeMonth}.
               </span>
               <button
                 type="button"
                 onClick={() => onPushOverdueToCurrentWeek(activeMonth)}
-                className="px-3 py-1 rounded-lg border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-[14px] font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0"
+                className="px-3 py-1 rounded-lg border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-[12px] font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0"
               >
                 Đẩy sang tuần này
               </button>
@@ -1937,17 +1937,17 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
             <div className="rounded-[12px] border border-[#E2E5EA] dark:border-[#333B47] bg-[#EEF2F6] dark:bg-[#2A323D] px-3.5 py-2.5">
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-baseline gap-2 min-w-0 flex-wrap">
-                  <span className="text-[15px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
+                  <span className="text-[13px] font-semibold text-[#1F2937] dark:text-[#F3F4F6]">
                     Gợi ý {activeQuarter} từ ACTION PLAN
                   </span>
-                  <span className="text-[14px] text-[#526071] dark:text-[#A0AEC0] tabular-nums">
+                  <span className="text-[12px] text-[#526071] dark:text-[#A0AEC0] tabular-nums">
                     {quarterSuggestions.length} bước chưa thêm vào Tháng {activeMonth}
                   </span>
                 </div>
                 <button
                   type="button"
                   onClick={() => setSuggestionsExpanded((prev) => !prev)}
-                  className="inline-flex items-center gap-1 text-[13.5px] font-medium text-[#526071] dark:text-[#A0AEC0] hover:text-[#6488B4] cursor-pointer shrink-0 whitespace-nowrap"
+                  className="inline-flex items-center gap-1 text-[11.5px] font-medium text-[#526071] dark:text-[#A0AEC0] hover:text-[#6488B4] cursor-pointer shrink-0 whitespace-nowrap"
                 >
                   <span>{suggestionsExpanded ? 'Thu gọn' : 'Mở rộng'}</span>
                   {suggestionsExpanded ? (
@@ -1966,10 +1966,10 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                       className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-3 py-2 rounded-[10px] border border-[#E2E5EA]/90 dark:border-[#333B47] bg-[#FFFFFF] dark:bg-[#21262E]"
                     >
                       <div className="min-w-0 flex-1">
-                        <div className="text-[15px] font-medium text-[#1F2937] dark:text-[#F3F4F6] break-words leading-snug">
+                        <div className="text-[13px] font-medium text-[#1F2937] dark:text-[#F3F4F6] break-words leading-snug">
                           {sg.stepText}
                         </div>
-                        <div className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0] whitespace-normal break-words mt-0.5">
+                        <div className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0] whitespace-normal break-words mt-0.5">
                           ↳ {fixGoalTitleTypo(sg.yearGoalTitle)}
                         </div>
                       </div>
@@ -1997,7 +1997,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                             });
                           }
                         }}
-                        className="shrink-0 px-3 py-1.5 rounded-lg bg-[#6488B4] hover:bg-[#5375A0] text-white text-[13.5px] font-medium cursor-pointer transition whitespace-nowrap self-start sm:self-center"
+                        className="shrink-0 px-3 py-1.5 rounded-lg bg-[#6488B4] hover:bg-[#5375A0] text-white text-[11.5px] font-medium cursor-pointer transition whitespace-nowrap self-start sm:self-center"
                       >
                         Thêm vào tháng
                       </button>
@@ -2012,11 +2012,11 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
               {/* Top 3 Focus Goals */}
               <div className="space-y-2.5">
                 <div className="flex items-baseline justify-between gap-2">
-                  <h2 className="text-[17px] font-semibold text-zinc-800 dark:text-zinc-100">
+                  <h2 className="text-[14.5px] font-semibold text-zinc-800 dark:text-zinc-100">
                     Trọng tâm tháng {activeMonth}
                   </h2>
                   {filteredActiveItems.length > 0 && (
-                    <span className="text-[14px] text-zinc-400 tabular-nums">
+                    <span className="text-[12px] text-zinc-400 tabular-nums">
                       {Math.min(filteredActiveItems.length, 3)} nổi bật
                       {otherGoals.length > 0 ? ` · ${otherGoals.length} khác` : ''}
                     </span>
@@ -2028,7 +2028,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                     {topThreeGoals.map((it) => renderGoalCard(it))}
                   </div>
                 ) : (
-                  <div className="card !p-6 text-center text-[15px] text-zinc-400">
+                  <div className="card !p-6 text-center text-[13px] text-zinc-400">
                     {`Chưa có mục tiêu nào cho tháng ${activeMonth}${
                       activeArea !== 'all' ? ' trong danh mục này' : ''
                     }. Hãy thêm mục tiêu đầu tiên bên dưới.`}
@@ -2042,7 +2042,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                   <button
                     type="button"
                     onClick={() => setOthersOpen((prev) => !prev)}
-                    className="w-full flex items-center justify-between px-3 py-2.5 rounded-xl border border-zinc-200/70 dark:border-zinc-800 bg-white/70 dark:bg-zinc-900/50 text-[14.5px] font-medium text-zinc-600 dark:text-zinc-300 hover:bg-zinc-50 dark:hover:bg-zinc-800/70 transition-colors cursor-pointer"
+                    className="w-full flex items-center justify-between px-3 py-2.5 rounded-xl border border-zinc-200/70 dark:border-zinc-800 bg-white/70 dark:bg-zinc-900/50 text-[12.5px] font-medium text-zinc-600 dark:text-zinc-300 hover:bg-zinc-50 dark:hover:bg-zinc-800/70 transition-colors cursor-pointer"
                   >
                     <span>Mục tiêu khác ({otherGoals.length})</span>
                     {othersOpen ? (
@@ -2074,7 +2074,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
             />
             <input
               type="text"
-              className="monthly-quick-add-input w-full text-[16px] text-[#526071] dark:text-[#A0AEC0] placeholder:text-[#8A94A3] focus:text-[#1F2937] dark:focus:text-[#F3F4F6] outline-none transition-colors border-0 border-b border-dashed border-[#D6DCE4] dark:border-[#3A4352] focus:border-[#6488B4] dark:focus:border-[#7CA0CC] bg-transparent rounded-none"
+              className="monthly-quick-add-input w-full text-[13.5px] text-[#526071] dark:text-[#A0AEC0] placeholder:text-[#8A94A3] focus:text-[#1F2937] dark:focus:text-[#F3F4F6] outline-none transition-colors border-0 border-b border-dashed border-[#D6DCE4] dark:border-[#3A4352] focus:border-[#6488B4] dark:focus:border-[#7CA0CC] bg-transparent rounded-none"
               style={{
                 background: 'transparent',
                 borderRadius: 0,
@@ -2106,14 +2106,14 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
             className="w-full flex items-center justify-between gap-3 text-left cursor-pointer"
           >
             <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5 min-w-0">
-              <span className="text-[16px] font-semibold text-zinc-800 dark:text-zinc-100">
+              <span className="text-[13.5px] font-semibold text-zinc-800 dark:text-zinc-100">
                 Xem toàn cảnh 12 tháng
               </span>
-              <span className="text-[14px] text-zinc-400 tabular-nums">
+              <span className="text-[12px] text-zinc-400 tabular-nums">
                 Năm {activeYear} · {allYearItemsByMonth.done}/{allYearItemsByMonth.total} mục tiêu xong
               </span>
             </div>
-            <span className="text-[14px] text-zinc-500 inline-flex items-center gap-1 shrink-0 whitespace-nowrap">
+            <span className="text-[12px] text-zinc-500 inline-flex items-center gap-1 shrink-0 whitespace-nowrap">
               <span>{yearOverviewOpen ? 'Thu gọn' : 'Mở rộng'}</span>
               {yearOverviewOpen ? (
                 <ChevronUp className="w-4 h-4" />
@@ -2236,7 +2236,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                       >
                         <div className="flex items-center gap-1.5 min-w-0 flex-wrap">
                           <span
-                            className={`text-[15px] font-semibold tabular-nums ${
+                            className={`text-[13px] font-semibold tabular-nums ${
                               isCurrentSelected
                                 ? 'text-[#3B6291] dark:text-[#9EC0E2]'
                                 : 'text-[#1F2937] dark:text-[#F3F4F6]'
@@ -2245,7 +2245,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                             T{n}
                           </span>
                           <span
-                            className="month-abbr-label text-[13.5px] text-[#9A9082] dark:text-[#8E96A4] leading-none"
+                            className="month-abbr-label text-[11.5px] text-[#9A9082] dark:text-[#8E96A4] leading-none"
                           >
                             {
                               [
@@ -2274,7 +2274,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                 ? { fontStyle: 'italic', opacity: 0.75 }
                                 : {}),
                             }}
-                            className="text-[13.5px] text-[#526071] dark:text-[#A0AEC0] dark:!bg-[#1D222A] tabular-nums"
+                            className="text-[11.5px] text-[#526071] dark:text-[#A0AEC0] dark:!bg-[#1D222A] tabular-nums"
                           >
                             {doneInM}/{ms.length}
                           </span>
@@ -2361,7 +2361,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                                 />
                                 <span
                                   style={{
-                                    fontSize: '14.5px',
+                                    fontSize: '12.5px',
                                     lineHeight: 1.4,
                                     whiteSpace: 'normal',
                                     overflowWrap: 'break-word',
@@ -2379,7 +2379,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                           })}
                         </div>
                       ) : (
-                        <div className="text-[13.5px] text-[#8A94A3] dark:text-[#6B7787]">
+                        <div className="text-[11.5px] text-[#8A94A3] dark:text-[#6B7787]">
                           Chưa có mục tiêu
                         </div>
                       )}
@@ -2396,12 +2396,12 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
       <section className="mt-[28px] pt-[20px] pb-[20px] border-t border-b border-[#EAE2D4] dark:border-[#333B47]">
         <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3.5">
           <div className="flex flex-wrap items-baseline gap-2.5">
-            <h3 className="font-serif italic text-[20px] font-semibold text-[#1E2530] dark:text-[#F3F4F6] tracking-[-0.01em] m-0">
+            <h3 className="font-serif italic text-[16px] font-semibold text-[#1E2530] dark:text-[#F3F4F6] tracking-[-0.01em] m-0">
               Reflection tháng {activeMonth}
             </h3>
             <span
               style={{ fontVariantNumeric: 'tabular-nums' }}
-              className="text-[14px] text-[#566170] dark:text-[#A0AEC0]"
+              className="text-[12px] text-[#566170] dark:text-[#A0AEC0]"
             >
               {monthReflections.length} ngày
             </span>
@@ -2410,7 +2410,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
             <button
               type="button"
               onClick={() => setShowAllReflections((prev) => !prev)}
-              className="text-[13.5px] font-medium text-[#566170] dark:text-[#A0AEC0] hover:text-[#284A70] dark:hover:text-[#93B4DC] bg-transparent border-0 p-0 cursor-pointer transition-colors"
+              className="text-[11.5px] font-medium text-[#566170] dark:text-[#A0AEC0] hover:text-[#284A70] dark:hover:text-[#93B4DC] bg-transparent border-0 p-0 cursor-pointer transition-colors"
             >
               {showAllReflections ? 'Thu gọn' : `Xem tất cả (${monthReflections.length})`}
             </button>
@@ -2418,7 +2418,7 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
         </div>
 
         {monthReflections.length === 0 ? (
-          <p className="text-[14.5px] text-[#8E8579] dark:text-[#8E9AA9] italic m-0">
+          <p className="text-[12.5px] text-[#8E8579] dark:text-[#8E9AA9] italic m-0">
             Chưa có ghi chép Reflection trong tháng này.
           </p>
         ) : (
@@ -2445,14 +2445,14 @@ export const MonthlyView: React.FC<MonthlyViewProps> = ({
                     )}
                     <span
                       style={{ fontVariantNumeric: 'tabular-nums' }}
-                      className="text-[14.5px] font-semibold text-[#566170] dark:text-[#A0AEC0] group-hover:text-[#284A70] dark:group-hover:text-[#93B4DC] group-hover:underline underline-offset-4 transition-colors"
+                      className="text-[12.5px] font-semibold text-[#566170] dark:text-[#A0AEC0] group-hover:text-[#284A70] dark:group-hover:text-[#93B4DC] group-hover:underline underline-offset-4 transition-colors"
                     >
                       {entry.ddmm}
                     </span>
                   </button>
                   <p
                     style={{
-                      fontSize: '15px',
+                      fontSize: '13px',
                       lineHeight: 1.6,
                       maxWidth: '68ch',
                       whiteSpace: 'pre-wrap',
