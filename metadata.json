@@ -1,0 +1,6 @@
+{
+  "name": "Personal Life OS 2027",
+  "description": "Minimalist personal life operating system with 2027 goals, monthly/weekly/daily planner, drag-and-drop scheduling, 2-way Habit Tracker, and Google Calendar sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

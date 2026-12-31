@@ -1,0 +1,1334 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Minimal Palette (Light) */
+  --bg-page: #E9E1D3;
+  --desk-bg: #E9E1D3;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #EEF2F6;
+  --border-subtle: #E2E5EA;
+
+  --color-accent: #6488B4;
+  --color-accent-hover: #52739C;
+  --color-accent-light: #E6EEF7;
+
+  --text-main: #1E2530;
+  --text-muted: #566170;
+  --text-faint: #8E8579;
+
+  --shadow-soft: 0 1px 2px rgba(31, 41, 55, 0.03), 0 2px 4px -1px rgba(31, 41, 55, 0.02);
+  --shadow-lift: 0 2px 4px rgba(31, 41, 55, 0.03), 0 6px 12px -2px rgba(31, 41, 55, 0.04);
+}
+
+.dark {
+  /* Minimal Palette (Dark) */
+  --bg-page: #181C22;
+  --bg-card: #21262E;
+  --bg-subtle: #2A323D;
+  --border-subtle: #333B47;
+
+  --color-accent: #7CA0CC;
+  --color-accent-hover: #94B4DC;
+  --color-accent-light: rgba(124, 160, 204, 0.16);
+
+  --text-main: #F3F4F6;
+  --text-muted: #A0AEC0;
+
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.22);
+  --shadow-lift: 0 4px 12px -2px rgba(0, 0, 0, 0.32);
+}
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-page: #F7F5F0;
+  --color-card: #FFFFFF;
+  --color-subtle: #EEF2F6;
+  --color-border: #E2E5EA;
+
+  --color-denim: #6488B4;
+  --color-denim-hover: #52739C;
+  --color-denim-light: #E6EEF7;
+
+  --color-text-main: #1F2937;
+  --color-text-muted: #526071;
+
+  /* Overwrite zinc / neutral color scales for automatic theme harmonization */
+  --color-zinc-50: #EEF2F6;
+  --color-zinc-100: #EEF2F6;
+  --color-zinc-200: #E2E5EA;
+  --color-zinc-300: #D3D8E2;
+  --color-zinc-400: #526071;
+  --color-zinc-500: #526071;
+  --color-zinc-600: #3E4A5B;
+  --color-zinc-700: #2B3542;
+  --color-zinc-800: #1F2937;
+  --color-zinc-900: #21262E;
+  --color-zinc-950: #181C22;
+
+  /* Overwrite indigo scale to replace purple with denim blue */
+  --color-indigo-50: #E6EEF7;
+  --color-indigo-100: #D8E4F3;
+  --color-indigo-200: #BED4ED;
+  --color-indigo-300: #9EC0E2;
+  --color-indigo-400: #7CA0CC;
+  --color-indigo-500: #6488B4;
+  --color-indigo-600: #52739C;
+  --color-indigo-700: #3E5A7E;
+  --color-indigo-800: #2D4360;
+  --color-indigo-900: #1E2E43;
+  --color-indigo-950: #141E2D;
+
+  /* Overwrite violet scale to harmonize with denim blue */
+  --color-violet-50: #E6EEF7;
+  --color-violet-100: #D8E4F3;
+  --color-violet-200: #BED4ED;
+  --color-violet-300: #9EC0E2;
+  --color-violet-400: #7CA0CC;
+  --color-violet-500: #6488B4;
+  --color-violet-600: #52739C;
+  --color-violet-700: #3E5A7E;
+  --color-violet-800: #2D4360;
+  --color-violet-900: #1E2E43;
+  --color-violet-950: #141E2D;
+
+  --shadow-soft: 0 1px 2px rgba(31, 41, 55, 0.03), 0 2px 4px -1px rgba(31, 41, 55, 0.02);
+  --shadow-lift: 0 2px 4px rgba(31, 41, 55, 0.03), 0 6px 12px -2px rgba(31, 41, 55, 0.04);
+}
+
+@layer components {
+  .card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 1rem;
+    padding: 1rem;
+    box-shadow: var(--shadow-soft);
+  }
+  .btn {
+    padding: 0.4375rem 0.875rem;
+    border-radius: 0.75rem;
+    font-size: 0.9375rem;
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+    transition: all 150ms ease;
+    cursor: pointer;
+  }
+  .btn:hover {
+    background-color: var(--bg-subtle);
+  }
+  .btn-p {
+    padding: 0.4375rem 0.875rem;
+    border-radius: 0.75rem;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    background-color: var(--color-accent);
+    color: #ffffff;
+    border: 1px solid transparent;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    transition: all 150ms ease;
+    cursor: pointer;
+  }
+  .btn-p:hover {
+    background-color: var(--color-accent-hover);
+  }
+  .btn-p:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  .inp {
+    width: 100%;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0.75rem;
+    padding: 0.4375rem 0.875rem;
+    font-size: 0.9375rem;
+    color: var(--text-main);
+    outline: none;
+    transition: all 150ms ease;
+  }
+  .inp::placeholder {
+    color: var(--text-muted);
+  }
+  .inp:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 2px var(--color-accent-light);
+  }
+  .lbl {
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.025em;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+  }
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+main {
+  scrollbar-gutter: stable;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--desk-bg, var(--bg-page));
+  transition: background-color 1.2s ease;
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+.dark body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums,
+[data-tabular="true"] {
+  font-variant-numeric: tabular-nums;
+}
+
+h1,
+.page-title {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+main h1::first-letter {
+  font-size: 1.18em;
+  color: #5678A3;
+  font-weight: 500;
+  padding-right: 1px;
+}
+
+.dark main h1::first-letter {
+  color: #7CA0CC;
+}
+
+input[type="checkbox"].accent-zinc-800,
+input[type="checkbox"] {
+  accent-color: var(--color-accent);
+}
+
+select option {
+  color: #18181b;
+  background-color: #ffffff;
+}
+
+.dark select option {
+  color: #f3f4f6;
+  background-color: #21262e;
+}
+
+@keyframes tickBounce {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.16); }
+  72% { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+
+.tick-bounce {
+  animation: tickBounce 280ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes taskStrikeDraw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.task-strike {
+  position: relative;
+  display: inline;
+  transition: color 350ms ease;
+}
+
+.task-strike::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 52%;
+  width: 100%;
+  height: 1px;
+  background-color: var(--strike-color, #8A94A3);
+  transform: scaleX(0);
+  transform-origin: left center;
+  pointer-events: none;
+  transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.task-strike-done {
+  color: #6B7686;
+  text-decoration-line: line-through;
+  text-decoration-style: wavy;
+  text-decoration-color: #B5ABA0;
+  text-decoration-thickness: 1px;
+}
+
+.task-strike-done::after {
+  display: none;
+}
+
+.task-strike-anim {
+  color: #6B7686;
+}
+
+.task-strike-anim::after {
+  background-color: var(--strike-color, #6488B4);
+  animation: taskStrikeDraw 350ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.dark .task-strike-done,
+.dark .task-strike-anim {
+  color: #8A94A3;
+}
+
+@keyframes inkStamp {
+  0% {
+    transform: scale(1.22);
+    opacity: 0.72;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.ink-stamp {
+  display: inline-flex;
+  transform-origin: center;
+  animation: inkStamp 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes moodWatercolorSplash {
+  0% {
+    transform: scale(0.55);
+    opacity: 0.24;
+  }
+  100% {
+    transform: scale(1.25);
+    opacity: 0.12;
+  }
+}
+
+.mood-watercolor-splash {
+  animation: moodWatercolorSplash 0.5s ease-out forwards;
+}
+
+@keyframes inkAbsorbCell {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.82;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.ink-absorb-cell {
+  animation: inkAbsorbCell 0.22s ease-out forwards;
+}
+
+.notebook-dot-grid {
+  background-color: #FAF8F3;
+  background-image: radial-gradient(rgba(138, 129, 117, 0.22) 0.75px, transparent 0.75px);
+  background-size: 16px 16px;
+}
+
+.dark .notebook-dot-grid {
+  background-color: #1D222A;
+  background-image: radial-gradient(rgba(160, 174, 192, 0.14) 0.75px, transparent 0.75px);
+}
+
+@keyframes pomoBreathRing {
+  0%, 100% {
+    transform: scale(0.97);
+    opacity: 0.16;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 0.34;
+  }
+}
+
+.pomo-breath-ring {
+  animation: pomoBreathRing 4s ease-in-out infinite;
+}
+
+.weekend-tea-paper {
+  background: #F5EDE0;
+  border-color: #E1D5C1;
+}
+
+.dark .weekend-tea-paper {
+  background: #1B1F26;
+  border-color: #333B47;
+}
+
+.notebook-goal-lift {
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.notebook-goal-lift:hover {
+  transform: translateY(-1px);
+  border-color: #D7CEBE;
+}
+
+.dark .notebook-goal-lift:hover {
+  border-color: #475569;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #DDD5C7 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #DDD5C7;
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #C8BFAE;
+}
+
+.dark * {
+  scrollbar-color: #3B4454 transparent;
+}
+
+.dark *::-webkit-scrollbar-thumb {
+  background: #3B4454;
+}
+
+.dark *::-webkit-scrollbar-thumb:hover {
+  background: #4A5568;
+}
+
+.month-overview-card .month-abbr-label {
+  font-family: var(--font-sans);
+  font-style: normal;
+  letter-spacing: 0.06em;
+  transition: letter-spacing 0.25s ease;
+}
+
+.month-overview-card:hover .month-abbr-label {
+  letter-spacing: 0.11em;
+}
+
+.weekly-guiding-chip {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.weekly-guiding-chip:hover {
+  transform: translateY(-0.5px);
+  box-shadow: 0 2px 6px rgba(100, 136, 180, 0.12);
+}
+
+.weekly-day-quick-input::placeholder {
+  font-family: var(--font-sans);
+  font-style: normal;
+  color: #A69D90;
+}
+
+.action-step-short-title {
+  transition: transform 0.2s ease;
+}
+
+.group:hover .action-step-short-title,
+.action-step-short-title:hover {
+  transform: translateX(2px);
+}
+
+.monthly-due-chip {
+  transition: color 0.2s ease;
+}
+
+.monthly-due-chip:hover {
+  color: #7C7469;
+}
+
+.monthly-quick-add-input:focus {
+  box-shadow: 0 4px 10px -6px rgba(100, 136, 180, 0.28);
+}
+
+.weekly-task-title {
+  transition: letter-spacing 0.2s ease;
+}
+
+.weekly-task-title:hover,
+.group\/card:hover .weekly-task-title {
+  letter-spacing: 0.01em;
+}
+
+.reflection-card:focus-within {
+  border: 1px dotted #B9C7D8;
+}
+
+.habit-grid-cell:hover {
+  box-shadow: 0 0 0 2px rgba(100, 136, 180, 0.24);
+  position: relative;
+  z-index: 2;
+}
+
+.vision-reflection-textarea::placeholder {
+  font-family: var(--font-sans);
+  font-style: normal;
+}
+
+.vision-slot-12 {
+  opacity: 0.9;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.vision-slot-12:hover {
+  opacity: 1;
+}
+
+.monthly-action-step-pending {
+  transition: padding-left 0.2s ease;
+}
+
+.monthly-action-step-pending:hover {
+  padding-left: 11px;
+}
+
+.weekly-task-card:active {
+  box-shadow: 0 1px 3px rgba(51, 65, 85, 0.05);
+}
+
+.weekly-day-stamp {
+  transition: opacity 0.25s ease;
+}
+
+.weekly-day-card:hover .weekly-day-stamp {
+  opacity: 0.06 !important;
+}
+
+@keyframes pomoColonBlink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.pomo-colon-running {
+  animation: pomoColonBlink 2s ease-in-out infinite;
+}
+
+.habit-row-name {
+  transition: letter-spacing 0.2s ease;
+}
+
+.habit-row-container:hover .habit-row-name,
+.habit-row-name:hover {
+  letter-spacing: 0.02em;
+}
+
+.notebook-sheet-frame {
+  position: relative;
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  margin: 10px 18px 20px;
+}
+
+@media (min-width: 1024px) {
+  .notebook-sheet-frame {
+    margin-right: 50px;
+  }
+}
+
+@media (max-width: 767px) {
+  .notebook-sheet-frame {
+    margin: 10px;
+  }
+}
+
+.notebook-open-sheet {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+  overflow-y: visible;
+  background: #FFFDF8;
+  border-radius: 18px;
+  border: 1px solid #E2D9C8;
+  box-shadow: 0 12px 34px rgba(84, 70, 52, 0.09), 0 2px 6px rgba(84, 70, 52, 0.04);
+  padding: 26px 30px;
+  margin: 0;
+}
+
+.notebook-open-sheet > * {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+}
+
+@media (min-width: 1100px) {
+  .notebook-open-sheet {
+    padding: 36px 44px;
+  }
+}
+
+@media (max-width: 767px) {
+  .notebook-open-sheet {
+    padding: 20px 16px;
+    border-radius: 14px;
+  }
+}
+
+.dark .notebook-open-sheet {
+  background: #1D222A;
+  border-color: #2E3642;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.28), 0 2px 6px rgba(0, 0, 0, 0.16);
+}
+
+.notebook-chapter-tabs {
+  display: none;
+  position: absolute;
+  top: 56px;
+  right: 0;
+  width: 0;
+  overflow: visible;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 4;
+}
+
+@media (min-width: 1024px) {
+  .notebook-chapter-tabs {
+    display: flex;
+  }
+}
+
+.notebook-chapter-tab {
+  position: relative;
+  left: 0;
+  width: 34px;
+  padding: 12px 0;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  border-radius: 0 10px 10px 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #3D4856;
+  border: 1px solid #DFD5C3;
+  border-left: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.04em;
+  box-shadow: 2px 2px 6px rgba(84, 70, 52, 0.06);
+  transition: transform 0.2s ease, width 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+  user-select: none;
+}
+
+.notebook-chapter-tab:hover {
+  transform: translateX(2px);
+}
+
+.notebook-chapter-tab--active {
+  width: 40px;
+  font-weight: 600;
+  filter: brightness(1.03) saturate(1.1);
+  box-shadow: 3px 3px 10px rgba(84, 70, 52, 0.13);
+}
+
+.dark .notebook-chapter-tab {
+  border-color: #3A4352;
+  color: #1F2937;
+  filter: brightness(0.84);
+}
+
+.dark .notebook-chapter-tab--active {
+  filter: brightness(0.96);
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.32);
+}
+
+.vision-washi-strip {
+  position: absolute;
+  width: 68px;
+  height: 14px;
+  pointer-events: none;
+  z-index: 6;
+  clip-path: polygon(2% 0, 98% 0, 100% 50%, 98% 100%, 2% 100%, 0 50%);
+  box-shadow: 0 1px 3px rgba(72, 60, 44, 0.08);
+}
+
+.vision-washi-tl {
+  top: -6px;
+  left: 18px;
+  transform: rotate(-18deg);
+  background: rgba(232, 198, 208, 0.68);
+}
+
+.vision-washi-tr {
+  top: -6px;
+  right: 18px;
+  transform: rotate(16deg);
+  background: rgba(196, 218, 202, 0.68);
+}
+
+.dark .vision-washi-tl {
+  background: rgba(232, 198, 208, 0.36);
+}
+
+.dark .vision-washi-tr {
+  background: rgba(196, 218, 202, 0.34);
+}
+
+.daily-tearoff-calendar {
+  width: 92px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #FFFDF8;
+  border: 1px solid #E2D9C8;
+  box-shadow: 0 6px 14px rgba(84, 70, 52, 0.09);
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.dark .daily-tearoff-calendar {
+  background: #21262E;
+  border-color: #333B47;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28);
+}
+
+.habit-name-wash {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--habit-plus-one, #D5E2F0) 36%, #FFFDF8) 0%, #FFFDF8 92%);
+}
+
+.dark .habit-name-wash {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--habit-plus-one, #4A6482) 22%, #21262E) 0%, #21262E 92%);
+}
+
+.watercolor-wash {
+  position: absolute;
+  left: -10px;
+  top: -8px;
+  width: 260px;
+  height: 48px;
+  border-radius: 999px;
+  filter: blur(18px);
+  opacity: 0.75;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.dark .watercolor-wash {
+  opacity: 0.18;
+}
+
+.vision-polaroid {
+  background: #FFFFFF;
+  padding: 6px 6px 14px;
+  border-radius: 4px;
+  border: 1px solid #E7E0D3;
+  box-shadow: 0 5px 14px rgba(72, 60, 44, 0.11);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+}
+
+.dark .vision-polaroid {
+  background: #21262E;
+  border-color: #333B47;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.35);
+}
+
+.vision-polaroid:hover {
+  transform: rotate(0deg) translateY(-3px) !important;
+  z-index: 5;
+  box-shadow: 0 9px 22px rgba(72, 60, 44, 0.16);
+}
+
+.goal-paper-tint {
+  background: color-mix(in srgb, var(--goal-accent, #6488B4) 7%, #FFFDF8);
+  border: 1px solid color-mix(in srgb, var(--goal-accent, #6488B4) 24%, #E4DCCE);
+  border-left: 4px solid var(--goal-accent, #6488B4);
+}
+
+.dark .goal-paper-tint {
+  background: color-mix(in srgb, var(--goal-accent, #7CA0CC) 9%, #21262E);
+  border-color: color-mix(in srgb, var(--goal-accent, #7CA0CC) 28%, #333B47);
+  border-left-color: var(--goal-accent, #7CA0CC);
+}
+
+.weekly-weekday-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E5EA;
+}
+
+.dark .weekly-weekday-card {
+  background: #21262E;
+  border-color: #333B47;
+}
+
+.weekly-today-card {
+  background: #F2F7FC;
+  border: 1.5px solid #6488B4;
+}
+
+.dark .weekly-today-card {
+  background: #1E2A38;
+  border-color: #7CA0CC;
+}
+
+/* 1. Goals silk ribbon */
+.goals-silk-ribbon {
+  position: absolute;
+  top: -2px;
+  right: 42px;
+  width: 18px;
+  height: 44px;
+  background: linear-gradient(180deg, #9BB6D6 0%, #7B9BC2 100%);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  box-shadow: 0 3px 6px rgba(60, 82, 110, 0.18);
+  pointer-events: none;
+  z-index: 6;
+}
+
+/* 2. Goals yearly keyword cream card */
+.yearly-keyword-card {
+  background: #FFF8EC !important;
+  border: 1px solid #E4D8C3 !important;
+  border-radius: 8px !important;
+  padding: 12px 14px !important;
+  transform: rotate(-1.2deg);
+  box-shadow: 0 4px 12px rgba(84, 70, 52, 0.08);
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-style: italic;
+  font-size: 20px !important;
+  color: #3B5576 !important;
+}
+
+.dark .yearly-keyword-card {
+  background: #28241E !important;
+  border-color: #463E31 !important;
+  color: #9EC0E2 !important;
+}
+
+/* 5. Goals 100% blush graph paper */
+.goal-card-100-blush {
+  background-color: #FDF7F9 !important;
+  background-image:
+    linear-gradient(to right, rgba(214, 172, 186, 0.25) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(214, 172, 186, 0.25) 1px, transparent 1px) !important;
+  background-size: 18px 18px !important;
+}
+
+.dark .goal-card-100-blush {
+  background-color: #2A2126 !important;
+  background-image:
+    linear-gradient(to right, rgba(214, 172, 186, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(214, 172, 186, 0.14) 1px, transparent 1px) !important;
+  background-size: 18px 18px !important;
+}
+
+/* 6. July ACTION PLAN ticket notches */
+.july-ticket-notch {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #FFFDF8;
+  border: 1px solid #DFD5C3;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.dark .july-ticket-notch {
+  background: #1D222A;
+  border-color: #3A4352;
+}
+
+/* 7. Monthly cover badge */
+.monthly-cover-badge {
+  width: 62px;
+  height: 62px;
+  background: #EEDCE2;
+  border: 1px solid #DFC6CF;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(120, 86, 98, 0.1);
+  flex-shrink: 0;
+}
+
+.dark .monthly-cover-badge {
+  background: #36282E;
+  border-color: #543D47;
+}
+
+/* 9. Monthly honey tape */
+.monthly-honey-tape {
+  position: absolute;
+  top: -6px;
+  right: 16px;
+  width: 44px;
+  height: 12px;
+  background: rgba(235, 206, 152, 0.78);
+  transform: rotate(4deg);
+  clip-path: polygon(2% 0, 98% 0, 100% 50%, 98% 100%, 2% 100%, 0 50%);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.dark .monthly-honey-tape {
+  background: rgba(235, 206, 152, 0.44);
+}
+
+/* 10. Monthly lined notebook action steps */
+.monthly-lined-steps {
+  line-height: 32px;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 31px, #E6DEC8 31px 32px);
+}
+
+.dark .monthly-lined-steps {
+  background-image: repeating-linear-gradient(to bottom, transparent 0 31px, rgba(230, 222, 200, 0.12) 31px 32px);
+}
+
+/* 13. Weekly brass clipboard clip */
+.weekly-clipboard-clip {
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 64px;
+  height: 16px;
+  border-radius: 6px 6px 3px 3px;
+  background: linear-gradient(180deg, #D5BE96 0%, #B09467 100%);
+  border: 1px solid #967B50;
+  box-shadow: 0 2px 5px rgba(84, 70, 52, 0.18);
+  pointer-events: none;
+  z-index: 4;
+}
+
+/* 14. Weekly day header tinted bands */
+.weekly-day-hdr-band {
+  margin: -16px -18px 12px;
+  padding: 10px 18px;
+  border-radius: 13px 13px 0 0;
+}
+
+/* 21. Daily kraft reflection card */
+.reflection-kraft-card {
+  background: #F7F1E5 !important;
+  border: 1px solid #E2D5BE !important;
+  border-radius: 14px !important;
+  padding: 14px 16px !important;
+}
+
+.dark .reflection-kraft-card {
+  background: #27231C !important;
+  border-color: #413A2F !important;
+}
+
+/* 24. First unscheduled sticky note task */
+.daily-sticky-note {
+  background: #FBF3DC !important;
+  border: 1px solid #E7D8B4 !important;
+  position: relative;
+}
+
+.dark .daily-sticky-note {
+  background: #302A1E !important;
+  border-color: #4D432F !important;
+}
+
+.daily-sticky-tape {
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: 34px;
+  height: 10px;
+  background: rgba(232, 194, 206, 0.72);
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* 22 & 23. Sidebar 108px circular Pomodoro dial */
+.pomo-clock-dial {
+  width: 108px;
+  height: 108px;
+  border-radius: 999px;
+  background: #FFFDF8;
+  border: 2px solid #D7C3A0;
+  box-shadow: 0 6px 16px rgba(84, 70, 52, 0.09);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.dark .pomo-clock-dial {
+  background: #21262E;
+  border-color: #8A7A5F;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* 28. Habit Tracker insight callout box */
+.habit-insight-callout {
+  background: #FBF4E6;
+  border-left: 3px solid #C29B61;
+  padding: 8px 14px;
+  border-radius: 0 10px 10px 0;
+  color: #4A3F32;
+}
+
+.dark .habit-insight-callout {
+  background: #28231B;
+  border-left-color: #C29B61;
+  color: #E2D9C8;
+}
+
+/* 30. Habit Tracker sticky day header */
+.habit-sticky-day-hdr {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #FAF5EC;
+  box-shadow: 0 4px 10px rgba(84, 70, 52, 0.06);
+}
+
+.dark .habit-sticky-day-hdr {
+  background: #1D222A;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Editorial masthead typography (all 5 tabs) */
+.editorial-masthead {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(40px, 4.4vw, 54px) !important;
+  line-height: 1.04 !important;
+  letter-spacing: -0.025em;
+  font-weight: 500 !important;
+}
+
+.editorial-masthead-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Goal card title scale */
+.goal-card-title {
+  font-size: clamp(21px, 1.6vw, 22px) !important;
+  font-weight: 600 !important;
+  line-height: 1.35 !important;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+.monthly-goal-card-title {
+  font-size: clamp(20px, 1.5vw, 21px) !important;
+  font-weight: 600 !important;
+  line-height: 1.35 !important;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+/* Subtle 3% Mood wash on Daily tab paper sheet */
+html:not(.dark) .notebook-open-sheet.daily-paper-mood-wash {
+  background-color: color-mix(in srgb, var(--selected-mood-color, #FFFDF8) 3%, #FFFDF8);
+  transition: background-color 0.8s ease;
+}
+
+.dark .notebook-open-sheet.daily-paper-mood-wash {
+  background-color: color-mix(in srgb, var(--selected-mood-color, #1D222A) 4%, #1D222A);
+  transition: background-color 0.8s ease;
+}
+
+/* Daily timeline vertical light temperature gradient (06:00–23:00) */
+.daily-timeline-temp-bg {
+  background: linear-gradient(180deg, #FFF9F0 0%, #FFFDF9 24%, #FFFDF9 59%, #FBF2E3 76%, #F1F3F8 100%);
+  border-radius: 10px;
+}
+
+.dark .daily-timeline-temp-bg {
+  background: linear-gradient(180deg, rgba(58, 50, 40, 0.25) 0%, rgba(33, 38, 46, 0.1) 28%, rgba(33, 38, 46, 0.1) 60%, rgba(62, 52, 40, 0.22) 78%, rgba(36, 44, 58, 0.35) 100%);
+}
+
+/* Habit Tracker sticky left column (name + monthly score pill) */
+.habit-sticky-col {
+  position: sticky;
+  left: 0;
+  z-index: 6;
+  background-color: #FFFDF8;
+}
+
+.dark .habit-sticky-col {
+  background-color: #1D222A;
+}
+
+.habit-sticky-col.habit-name-wash {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--habit-plus-one, #D5E2F0) 36%, #FFFDF8) 0%, #FFFDF8 92%);
+}
+
+.dark .habit-sticky-col.habit-name-wash {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--habit-plus-one, #4A6482) 22%, #21262E) 0%, #21262E 92%);
+}
+
+/* Cross-fade + 8px vertical glide on tab/date change */
+@keyframes notebookPageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.notebook-page-transition {
+  animation: notebookPageEnter 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .notebook-page-transition {
+    animation: none !important;
+  }
+}
+
+/* Comfortable 68ch reading measure */
+.reading-measure {
+  max-width: 68ch;
+  line-height: 1.62 !important;
+}
+
+/* Lock 3 unified warm ink tokens on light #FFFDF8 notebook paper */
+html:not(.dark) .notebook-open-sheet {
+  color: #1E2530;
+}
+
+html:not(.dark) .notebook-open-sheet .text-\[\#1F2937\],
+html:not(.dark) .notebook-open-sheet .text-\[\#111827\],
+html:not(.dark) .notebook-open-sheet .text-zinc-900 {
+  color: #1E2530;
+}
+
+html:not(.dark) .notebook-open-sheet .text-\[\#526071\],
+html:not(.dark) .notebook-open-sheet .text-zinc-500 {
+  color: #566170;
+}
+
+html:not(.dark) .notebook-open-sheet .text-\[\#8A94A3\],
+html:not(.dark) .notebook-open-sheet .text-zinc-400,
+html:not(.dark) .notebook-open-sheet ::placeholder {
+  color: #8E8579;
+}
+
+/* 2027 Goals 3-column parallel areas grid */
+.goals-areas-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 1119px) {
+  .goals-areas-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 759px) {
+  .goals-areas-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* 2027 Goals ACTION PLAN vertical stack inside column cards */
+.goals-action-plan-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* Monthly 12-month overview grid (3 cols × 4 rows wide, 2 cols < 960px, 1 col < 620px) */
+.monthly-overview-grid-12 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 959px) {
+  .monthly-overview-grid-12 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 619px) {
+  .monthly-overview-grid-12 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Sticky left timeline on wide Daily view */
+@media (min-width: 1100px) {
+  .daily-timeline-sticky {
+    position: sticky;
+    top: 18px;
+    align-self: start;
+  }
+}
+
+/* Flat editorial section divider replacing nested 4-sided card boxes */
+.flat-editorial-section {
+  position: relative;
+  margin-bottom: 22px;
+  padding-bottom: 18px;
+}
+
+.flat-editorial-section::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 0;
+  border-bottom: 1px solid #EAE2D4;
+  pointer-events: none;
+}
+
+.dark .flat-editorial-section::after {
+  border-bottom-color: #333B47;
+}
+
+/* Monthly Goals 3-tier Tuần 1–5 columns */
+.monthly-week-col {
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 0 0 10px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.monthly-week-col-header {
+  padding: 8px 11px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid rgba(30, 37, 48, 0.06);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.monthly-week-col--current {
+  background-color: #FFFFFF;
+  border: 1.5px solid color-mix(in srgb, var(--goal-accent, #6488B4) 48%, #DFD7C8);
+}
+
+.monthly-week-col--current .monthly-week-col-header {
+  background-color: color-mix(in srgb, var(--goal-accent, #6488B4) 15%, #FFFDF8);
+}
+
+.monthly-week-col--filled {
+  background-color: #FFFDF8;
+  border: 1px solid #DFD7C8;
+  border-top: 3px solid var(--goal-accent, #6488B4);
+}
+
+.monthly-week-col--filled .monthly-week-col-header {
+  background-color: #F7F3EB;
+}
+
+.monthly-week-col--empty {
+  background-color: #F4F1EA;
+  border: 1px dashed #DCD4C5;
+}
+
+.monthly-week-col--empty .monthly-week-col-header {
+  background-color: #EEEAE0;
+}
+
+.dark .monthly-week-col-header {
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+.dark .monthly-week-col--current {
+  background-color: #1F242D;
+  border-color: color-mix(in srgb, var(--goal-accent, #6488B4) 55%, #333B47);
+}
+
+.dark .monthly-week-col--current .monthly-week-col-header {
+  background-color: color-mix(in srgb, var(--goal-accent, #6488B4) 22%, #1F242D);
+}
+
+.dark .monthly-week-col--filled {
+  background-color: #1B2027;
+  border-color: #333B47;
+  border-top-color: var(--goal-accent, #6488B4);
+}
+
+.dark .monthly-week-col--filled .monthly-week-col-header {
+  background-color: #232933;
+}
+
+.dark .monthly-week-col--empty {
+  background-color: #161A20;
+  border-color: #2E3642;
+}
+
+.dark .monthly-week-col--empty .monthly-week-col-header {
+  background-color: #1C2129;
+}
+
